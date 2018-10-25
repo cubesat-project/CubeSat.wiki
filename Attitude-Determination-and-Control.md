@@ -16,5 +16,10 @@ The ADCS will provide accuracy and stability to the spacecraft to ensure mission
 ------------------------------------------------------------------------------------------------------------------
 
 **Current Tasks:** 
-- Selection of preliminary sensors and actuators to provide information to Structural/Thermal teams and EPS.
+- Selected preliminary sensors and actuators:
+     - Precision Navigation & Pointing Gyroscope (3): 
+          - https://www.siliconsensing.com/media/1160/crm200-00-0100-132_rev_9.pdf
+     - Magnetorquer Rod (3)
+          - https://www.cubesatshop.com/product/nctr-m002-magnetorquer-rod/
+
 - Development of a model to simulate the CubeSat Attitude Determination and Control System during the detumbling operation mode.
