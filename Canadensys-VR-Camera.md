@@ -1,7 +1,6 @@
 ## Introduction
 The primary payload for the CubeSat will be provided by Canadenys. Nominally, the CubeSat will carry 2 of these 'deep space nano AR/VR' cameras. Each camera provides 180 degree semi-spherical field-of-view (FOV); therefore, 2 cameras at opposition will provide 360 degree spherical FOV for immersive VR images and video. The mounting locations on the CubeSat will be dependent upon the placement of the antenna (S-Band patch antenna vs deployed dipole antennae).
 
-
 ***
 ## Camera Specs
 **NOTE: Per Camera**
