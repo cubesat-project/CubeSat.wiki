@@ -18,7 +18,7 @@
 
            Heat pipes
 
-- Thermistors for temperature measurement and control
+- Thermistors/thermocouples will be used for temperature measurement and control
 
 ### Vibrations
 
