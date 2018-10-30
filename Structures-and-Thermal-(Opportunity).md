@@ -23,7 +23,7 @@ The following is a list of our Capstone Goals:
 
 ***
 
-### **Current Status:** 10/30/2018
+### **Current Status :** 10/30/2018
 * Working on concept generation and CAD Model
 * Evaluation and screening of all devices for thermal regulation
 * Looking into getting a 2U model 3D printed
@@ -112,7 +112,7 @@ Thermistors/thermocouples will be used for temperature measurement and control
 
 ### Other Stuff
 
-**Camera Specs**
+### Camera Specs
 * 190 degrees field of view
 * Mass = 150g
 * Power = <0.5 W; 3W while processing
