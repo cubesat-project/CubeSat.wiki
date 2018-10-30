@@ -1,3 +1,5 @@
+Last Updated :   10/30/2018
+
 The Structures and Thermal (Opportunity) Team is tasked with designing and manufacturing the preliminary structure for the CubeSat.
 
 The following is a list of our Capstone Goals:
@@ -23,13 +25,15 @@ The following is a list of our Capstone Goals:
 
 ***
 
-### **Current Status :** 10/30/2018
+### Current Status
 * Working on concept generation and CAD Model
 * Evaluation and screening of all devices for thermal regulation
 * Looking into getting a 2U model 3D printed
 
 **Recently Completed:**
 * Research Literature and initial project planning
+
+
 
 ## **Statistics**
 * CubeSat mission is considered successful if it is able to operate for 90 days or longer
