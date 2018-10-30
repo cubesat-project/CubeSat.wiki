@@ -16,10 +16,14 @@ The following is a list of our Capstone Goals:
 4. [Mass Allocation](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Mass-Allocation)
 
 
+***
+
 ### **Current Status:**
 * Working on concept generation and CAD Model
 * Evaluation and screening of all devices for thermal regulation
 * Looking into getting a 2U model 3D printed
+
+***
 
 ### Thermal Regulation
 
@@ -43,11 +47,15 @@ The following is a list of our Capstone Goals:
 
 - Thermistors/thermocouples will be used for temperature measurement and control
 
+***
+
 ### Vibrations
 
 - We will only be using sliding or locking connectors to avoid threaded connections possibly becoming loose during launch
 
 - Other CubeSats have used internal payload for secondary structural elements 
+
+***
 
 ### Mass Allocation
 
