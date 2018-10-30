@@ -9,6 +9,13 @@ The following is a list of our Capstone Goals:
 * Produce detailed design documentation for the CubeSat structure
 * Manufacture the CubeSat structure
 
+**Contents**
+1. [Current Status](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#current-status)
+2. [Thermal Regulation](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Thermal-Regulation)
+3. [Vibrations](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Vibrations)
+4. [Mass Allocation](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Mass-Allocation)
+
+
 ### **Current Status:**
 * Working on concept generation and CAD Model
 * Evaluation and screening of all devices for thermal regulation
@@ -42,7 +49,7 @@ The following is a list of our Capstone Goals:
 
 - Other CubeSats have used internal payload for secondary structural elements 
 
-### Planning
+### Mass Allocation
 
 - Mass budget is 3.6 kg although we are aiming for a 20% margin so about 2.88 kg (6.3 lbs)
 
