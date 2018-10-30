@@ -1,3 +1,19 @@
+The Structures and Thermal (Opportunity) Team is tasked with designing and manufacturing the preliminary structure for the CubeSat.
+
+The following is a list of our Capstone Goals:
+* Design and 3D model the structure to house the CubeSat subsystems from CubeSat system requirements
+* Model the configuration of all CubeSat components and mechanical interfaces to ensure all components satisfy the volume requirements
+* Perform vibration modeling and analysis to the specifications as provided by the launch provider
+* Perform thermal modeling and analysis of the CubeSat and its subsystem components for worst- case hot and worst-case cold conditions
+* Perform multiple design and analysis iterations as required through concurrent design principles
+* Produce detailed design documentation for the CubeSat structure
+* Manufacture the CubeSat structure
+
+### **Current Status:**
+* Working on concept generation and CAD Model
+* Evaluation and screening of all devices for thermal regulation
+* Looking into getting a 2U model 3D printed
+
 ### Thermal Regulation
 
 - We need: ****Operating and Survival temperature ranges of all components panning to be used****
