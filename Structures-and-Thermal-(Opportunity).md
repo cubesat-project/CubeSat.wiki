@@ -9,57 +9,94 @@ The following is a list of our Capstone Goals:
 * Produce detailed design documentation for the CubeSat structure
 * Manufacture the CubeSat structure
 
-**Contents**
-1. [Current Status](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#current-status)
-2. [Thermal Regulation](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Thermal-Regulation)
-3. [Vibrations](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Vibrations)
-4. [Mass Allocation](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Mass-Allocation)
-
 
 ***
 
-### **Current Status:**
+**Contents**
+1. [Current Status](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#current-status)
+2. [Statistics](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Statistics)
+3. [Structural](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Structural)
+4. [Thermal Regulation](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Thermal-Regulation)
+5. [Mass Allocation](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Mass-Allocation)
+6. [Other Stuff](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Other-Stuff)
+           <br>6.1 [Camera Specs](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Camera-Specs)
+
+***
+
+### **Current Status:** 10/30/2018
 * Working on concept generation and CAD Model
 * Evaluation and screening of all devices for thermal regulation
 * Looking into getting a 2U model 3D printed
 
-***
+**Recently Completed:**
+* Research Literature and initial project planning
 
-### Thermal Regulation
+## **Statistics**
+* CubeSat mission is considered successful if it is able to operate for 90 days or longer
+* 875 Cubesats successfully deployed
+* missions led by academia have an average success rate of 45% due to lack of system-level functional testing
 
-- We need: ****Operating and Survival temperature ranges of all components panning to be used****
 
-- How can we position the components to best evenly distribute possible dissipated heat from operations? The cameras will be a unique heat source
 
-- Thermal regulation can be achieved by :
+## Structural
 
-           Multilayer insulation (MLI) blankets
-	   
-           Radiators - flat-plate radiators on the side of satellite
-	
-           Coatings- certain materials can act as thermal control surfaces 
-		
-           Solar reflectors, solar absorbers, flat reflectors, and flat absorbers
-	
-           Heaters- patch heater with control switchcoatings or insulation blankets 
-
-           Heat pipes
-
-- Thermistors/thermocouples will be used for temperature measurement and control
-
-***
-
-### Vibrations
-
-- We will only be using sliding or locking connectors to avoid threaded connections possibly becoming loose during launch
-
+### Structure 
 - Other CubeSats have used internal payload for secondary structural elements 
 
-***
+### Vibrations
+* Structure must be able to withstand random vibrations (Frequency range of 20-2000 Hz)
+* We will only be using sliding or locking connectors to avoid threaded connections possibly becoming loose during launch
+*Vibration tests will be done on a shaker table
 
-### Mass Allocation
+### Nanoracks
+* The CubeSat will be launched from a NRCSD, and must have an XYZ coordinate system that matches that of the NRCSD. The positive Z-face of the CubeSat will enter the NRCSD first.
+* The CubeSat will have continuous rails in each of its four corners running along the Z-axis. These will be the only interface with the NRCSD. The rails will be designed as follows:
+* The rails will have a width of 6mm
+* Rounded edges with a radius of 0.5mm ± 0.1mm
+* 2U length of 227mm. 
+* The rails will extend in the Z direction a minimum of 2mm beyond the ± Z faces of the CubeSat
+* The rail ends will be coplanar with a tolerance of ±0.1mm. 
+* The rails will have a hardness equal to or greater than Hard Anodized Aluminum (Rockwell C 65-70). See Figure 1 for an example of the rails.
+* The rails will have a roughness equal to or less than 0.6 micron 
+* The XY face of the CubeSat will have dimensions as outlined in Figure 2.
+* The CubeSat will have a mass less than the 2U mass requirement of 3.6 kilograms
+* The CubeSat will have a center of mass that is within the following range relative to its geometric center: ±2mm in the X- and Y-direction, ±4mm in the Z-direction.
+* The CubeSat shall withstand a deployment velocity of 0.5 to 2 m/s upon ejection from the NRCSD, and a tipoff rate of up to 5 deg./sec/axis.
+* The CubeSat shall withstand a 1200N force across all rail ends in the Z-axis
+* The CubeSat shall have deployment switches embedded in the -Z faces of the rails
 
-- Mass budget is 3.6 kg although we are aiming for a 20% margin so about 2.88 kg (6.3 lbs)
+
+
+## Thermal Regulation
+
+We need: ****Operating and Survival temperature ranges of all components panning to be used****
+
+> Temperature Range stated by the CSA is -20˚C to +50˚C 
+
+Components must be positioned in a way that heat energy is evenly distributed
+
+
+**Thermal Regulation Devices:**
+<br>Micro-Cryogenic Coolers<br>
+Thermal Louvers<br>
+Heat exchangers<br>
+Deployable radiators<br> 
+Heat Pipes<br>
+Thermal Straps<br> 
+Paint/Thermal Coatings<br>
+Heat Storage Unit (composite material, air, wax, water)<br> 
+Deployable sunshields<br>
+MLI<br>
+radiators<br>
+Misc. Components with waste heat<br>   
+
+Thermistors/thermocouples will be used for temperature measurement and control
+
+
+
+## Mass Allocation
+
+- Mass budget is **3.6 kg** although we are aiming for a 20% margin so about 2.88 kg (6.3 lbs)
 
 - We want to try and ballpark what percent of the mass budget each team will need 
 
@@ -70,5 +107,21 @@ The following is a list of our Capstone Goals:
             - The cameras may not fit with the assembly kit 
 
             - If machining is needed in order to have the cameras fit then additional support may be needed to strengthen the structure 
+
+***
+
+### Other Stuff
+
+**Camera Specs**
+* 190 degrees field of view
+* Mass = 150g
+* Power = <0.5 W; 3W while processing
+* Onboard Storage = 2GB + Onboard Processing/Compressing
+* USB, RS422 Data Interface
+*Camera will also be a unique source of heat
+
+**Miscellaneous Information**
+* each 1U CubeSat is 10x10x10cm with a mass of approximately 1-1.33kg
+* Ex-Alta 1 and SwissCube will be used as example CubeSats for comparisons
 
 
