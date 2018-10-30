@@ -114,7 +114,7 @@ Thermistors/thermocouples will be used for temperature measurement and control
 
 ***
 
-### Other Stuff
+## Other Stuff
 
 ### Camera Specs
 * 190 degrees field of view
@@ -124,8 +124,10 @@ Thermistors/thermocouples will be used for temperature measurement and control
 * USB, RS422 Data Interface
 *Camera will also be a unique source of heat
 
-**Miscellaneous Information**
+### Miscellaneous Information
 * each 1U CubeSat is 10x10x10cm with a mass of approximately 1-1.33kg
 * Ex-Alta 1 and SwissCube will be used as example CubeSats for comparisons
+
+### Bibliography
 
 
