@@ -27,4 +27,4 @@
 * Developing an alert system to notify of data values exceeding the nominal limits
 * Developing an automated anomaly logging system
 
-![CubeSat Interaction Diagram](https://drive.google.com/file/d/1LWpN9IF0Nl5tfu6YKTqzyEgaTpC9s_A8/view?usp=sharing)
+Link to CubeSat Interaction Diagram: https://drive.google.com/file/d/1LWpN9IF0Nl5tfu6YKTqzyEgaTpC9s_A8/view?usp=sharing
