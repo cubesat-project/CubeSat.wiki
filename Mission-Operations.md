@@ -26,3 +26,5 @@
     * An admin user should be able to update the list of available telecommands
 * Developing an alert system to notify of data values exceeding the nominal limits
 * Developing an automated anomaly logging system
+
+https://drive.google.com/file/d/1_i1jzv40IVJPXK33agrG0oY0aUQfD8iI/view?usp=sharing
