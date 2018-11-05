@@ -1,4 +1,5 @@
-Last Updated :   10/30/2018
+Last Updated :   November 4, 2018          
+[**Current Mass of CubeSat**](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Mass-Allocation)
 
 The Structures and Thermal (Opportunity) Team is tasked with designing and manufacturing the preliminary structure for the CubeSat.
 
@@ -100,9 +101,14 @@ Thermistors/thermocouples will be used for temperature measurement and control
 
 ## Mass Allocation
 
-- Mass budget is **3.6 kg** although we are aiming for a 20% margin so about 2.88 kg (6.3 lbs)
+- **Maximum Mass is 3.6 kg** although we are aiming for a 20% margin so about 2.88 kg (6.3 lbs)
 
-- We want to try and ballpark what percent of the mass budget each team will need 
+- **Mass Budget V1.0** available in Github Code Section
+
+- **We need:**  
+     -List of components to be used for each subsystem
+     <br> -Dimensions & mass [kg] of components
+     <br>-Operating Conditions / Heat Transfer Characteristics
 
 - Post and panel assembly seems to be the cheaper and easier way to assemble the exterior structure
          
