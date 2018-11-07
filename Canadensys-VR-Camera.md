@@ -11,7 +11,8 @@ The primary payload for the CubeSat will be provided by Canadenys. Nominally, th
 * 2 GB onboard flash storage
 * Resolution: 0.07 degrees / pixel (average)
 * Video: 1080p @ 30 FPS
-* Onboard compression and processing
+* 13.5 MB per image (lossless compression)
+* Onboard compression and processing (up to 15x compression)
 * USB + RS-422 data connection
 * Thermal: -25 to +35 degrees C Operating; -210 to +60 degrees C Survival
 * Radiation: Not susceptible to destructive SEE 
