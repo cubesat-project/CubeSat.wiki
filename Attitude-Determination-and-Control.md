@@ -18,7 +18,8 @@ The ADCS will provide accuracy and stability to the spacecraft to ensure mission
 **Current Tasks:** 
 - Selected preliminary sensors:
      - Normal Operation:
-          - Will be using sun sensor during normal operation; sensor data sheet will be posted soon
+          - New Space Sun Sensor (1):
+               - http://www.newspacesystems.com/wp-content/uploads/2018/02/NewSpace-Sun-Sensor_6a.pdf
      - During Eclipse:
           - Precision Navigation & Pointing Gyroscope (3): 
                - https://www.siliconsensing.com/media/1160/crm200-00-0100-132_rev_9.pdf
