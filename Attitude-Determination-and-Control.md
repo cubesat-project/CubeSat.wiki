@@ -27,6 +27,6 @@ The ADCS will provide accuracy and stability to the spacecraft to ensure mission
                - https://www.rohm.com/datasheet/BM1422AGMV/bm1422agmv-e
 - Selected preliminary actuators:
      - Magnetorquer Rod (3):
-          - https://www.cubesatshop.com/product/nctr-m002-magnetorquer-rod/
+          - https://www.cubesatshop.com/wp-content/uploads/2016/06/NewSpace-Magnetorquer-Rod_7b.pdf
 
 - Development of a model to simulate the CubeSat Attitude Determination and Control System during the detumbling operation mode.
