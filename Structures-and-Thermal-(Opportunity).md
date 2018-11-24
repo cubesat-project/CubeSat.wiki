@@ -1,5 +1,6 @@
-Last Updated :   November 4, 2018          
+Last Updated :   November 24, 2018 <br>
 [**Current Mass of CubeSat**](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Mass-Allocation)
+
 
 The Structures and Thermal (Opportunity) Team is tasked with designing and manufacturing the preliminary structure for the CubeSat.
 
@@ -10,30 +11,31 @@ The following is a list of our Capstone Goals:
 * Perform thermal modeling and analysis of the CubeSat and its subsystem components for worst- case hot and worst-case cold conditions
 * Perform multiple design and analysis iterations as required through concurrent design principles
 * Produce detailed design documentation for the CubeSat structure
-* Manufacture the CubeSat structure
-
+* Manufacture the CubeSat structure </font>
 
 ***
 
 **Contents**
 1. [Current Status](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#current-status)
 2. [Statistics](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Statistics)
-3. [Structural](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Structural)
-4. [Thermal Regulation](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Thermal-Regulation)
-5. [Mass Allocation](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Mass-Allocation)
-6. [Other Stuff](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Other-Stuff)
-           <br>6.1 [Camera Specs](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Camera-Specs)
+3. [Interaction Diagram](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Interaction-Diagram)
+4. [Structural Design](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Structural-Design)
+5. [Thermal Regulation](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Thermal-Regulation)
+6. [Mass Allocation](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Mass-Allocation)
+7. [Other Stuff](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Other-Stuff)
+           <br>7.1 [Camera Specs](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Camera-Specs)
 
 ***
 
 ### Current Status
-* Working on concept generation and CAD Model
-* Evaluation and screening of all devices for thermal regulation
-* Looking into getting a 2U model 3D printed
+* Finishing up structural CAD Model
+* Doing calculations for component integrity and thermal model
+* 
 
 **Recently Completed:**
 * Research Literature and initial project planning
-
+* Final Design concept
+* Updated Camera Specs
 
 
 ## **Statistics**
@@ -41,9 +43,11 @@ The following is a list of our Capstone Goals:
 * 875 Cubesats successfully deployed
 * missions led by academia have an average success rate of 45% due to lack of system-level functional testing
 
+## **Interaction Diagram**
 
+![alt text](https://github.com/cubesat-project/CubeSat/blob/master/STRU%20--%20Opportunity/STRU%20-%20Opportunity%20Interaction%20Diagram.PNG "Logo Title Text 1")
 
-## Structural
+## Structural Design
 
 ### Structure 
 - Other CubeSats have used internal payload for secondary structural elements 
@@ -77,8 +81,10 @@ The following is a list of our Capstone Goals:
 We need: ****Operating and Survival temperature ranges of all components panning to be used****
 
 > Temperature Range stated by the CSA is -20˚C to +50˚C 
+* Surface Temperatures on the satellite can reach +150˚C and higher in worse case scenarios
 
-Components must be positioned in a way that heat energy is evenly distributed
+* Components must be positioned in a way that heat energy is evenly distributed
+* Satellite must roll at a speed that will keep surface exposure even (like a space rotisserie chicken)
 
 
 **Thermal Regulation Devices:**
@@ -103,21 +109,20 @@ Thermistors/thermocouples will be used for temperature measurement and control
 
 - **Maximum Mass is 3.6 kg** although we are aiming for a 20% margin so about 2.88 kg (6.3 lbs)
 
-- **Mass Budget V1.0** available in Github Code Section
+- **Mass Budget V1.1** available in Github Code Section
 
-- **We need:**  
-     -List of components to be used for each subsystem
-     <br> -Dimensions & mass [kg] of components
-     <br>-Operating Conditions / Heat Transfer Characteristics
+<u>Mass Allocation by Subsystem</u>
 
-- Post and panel assembly seems to be the cheaper and easier way to assemble the exterior structure
-         
-            - Now there are many off-the-shelf assembly kits available to buy that have pre-drilled holes for some degree of customization
+| Subsystem     | Current Mass  | Allowable Mass  |
+| --- |:-------------:| -----:|
+| ACDS      | - - -  | .432kg |
+| COMMS-UHF      | - - -      |   .288kg |
+| OBDH | - - -      |    .288kg |
+| Payload      | .300kg | .432kg |
+| EPS-UHF      | - - -      |  .720kg  |
+| STRU-UHF | - - -       |    .720kg |
 
-            - The cameras may not fit with the assembly kit 
-
-            - If machining is needed in order to have the cameras fit then additional support may be needed to strengthen the structure 
-
+See latest Mass Budget (in code section) or the [Bill of Materials Google Sheet](https://docs.google.com/spreadsheets/d/1WRK4MRE6Tskb0bNPGkQrNDYuIwRfyuizsDTeti0TYX4/edit?usp=sharing) for more information.
 ***
 
 ## Other Stuff
