@@ -1,10 +1,37 @@
-Information on the Electrical Power System for _Opportunity_
+Information on the Electrical Power System for Opportunity
 
-Components:
+# Current Status
+* [Power Model](https://github.com/cubesat-project/CubeSat/tree/master/EPS%20--%20Opportunity) is being iterated
+* [Power Budget](https://github.com/cubesat-project/CubeSat/tree/master/EPS%20--%20Opportunity) iterations being made as new data is sent in 
 
-1. Solar Panels - https://cdn5.endurosat.com/modules-datasheets/Solar-Panel_1U_User_Manual_Rev1_5.pdf?fbclid=IwAR1ou6TspWIHuNfzwL2b905v_pi7o193VKCsXUj6App899TBLMAUjISv73c
-        *Regular x7, one panel having RBF when looking at the spec sheet
+***
 
-2. EPS Board with Batteries Included - https://cdn4.endurosat.com/modules-datasheets/EPS_User_Manual_Rev1.2.pdf?fbclid=IwAR16ief9wC0X8B3IGDzNao46ZtdYAXD_1In4VRBQMbXZvTFkPfq9X5uXR7U
-        *EPS with 2 Battery Packs when looking at the spec sheet
+# Parts List
+## Solar Panels
+[**[Solar Panel](https://cdn5.endurosat.com/modules-datasheets/Solar-Panel_1U_User_Manual_Rev1_5.pdf?fbclid=IwAR1ou6TspWIHuNfzwL2b905v_pi7o193VKCsXUj6App899TBLMAUjISv73c) Specifications**]
+
+### General Info 
+* Each panel has two solar cells on it, and a total of 16 cells will be used. Therefore, 8 panels will be used on the CubeSat. Of the 8 panels, 7 will be regular X/Y panels, and 1 will be X/Y RBF (it contains the release before flight pin) 
+* Power Generation: Each Panel can generate a maximum of 2.4 W. At best case, we would have 4 panels facing the sun at a 45o angle and this would generate 6.788 W
+* Weight: 44g (for X/Y Panel) 45 g (for X/Y RBF Panel) 
+* Total Weight: 353 g
+* Temperature Range: -55oC to 125 oC
+* Size: 86.2 x 98 mm 
+
+## EPS Board (PCB and Battery)
+[**[EPS Board](https://cdn4.endurosat.com/modules-datasheets/EPS_User_Manual_Rev1.2.pdf?fbclid=IwAR16ief9wC0X8B3IGDzNao46ZtdYAXD_1In4VRBQMbXZvTFkPfq9X5uXR7U) Specifications**]
+
+### General Info
+* Mass: 198 g (including one battery pack – 278 g including two battery packs)
+* Temperature limits: -40oC to 150 oC
+* Battery: 10.4 Wh (for one battery pack) 
+* Bus Voltage: 3.3 or 5 V
+* Size: 90.2 x 95.9 x 21.2 mm 
+
+***
+
+***Note:** As teams come up with design details, it is important to consult with the EPS team to ensure enough power can be delivered to the device under consideration. The factors going into this are **Wattage** needed, **Time** the device is on (whether that be nominal state, or other), and the **Voltage** required for use.
+
+
+
 
