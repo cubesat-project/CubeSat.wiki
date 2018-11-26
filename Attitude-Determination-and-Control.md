@@ -18,15 +18,16 @@ The ADCS will provide accuracy and stability to the spacecraft to ensure mission
 **Current Tasks:** 
 - Selected preliminary sensors:
      - Normal Operation:
-          - New Space Sun Sensor (6):
+          - New Space Sun Sensor - NCSS-SA05 (6):
                - http://www.newspacesystems.com/wp-content/uploads/2018/02/NewSpace-Sun-Sensor_6a.pdf
      - During Eclipse:
-          - Precision Navigation & Pointing Gyroscope (3): 
+          - Precision Navigation & Pointing Gyroscope - 400046-0300 (3):
+            *please note that this model contains all three gyroscopes on one board*
                - https://www.siliconsensing.com/media/1160/crm200-00-0100-132_rev_9.pdf
           - 3-Axis Digital Magnetometer IC (1):
                - https://www.rohm.com/datasheet/BM1422AGMV/bm1422agmv-e
 - Selected preliminary actuators:
-     - Magnetorquer Rod (3):
+     - Magnetorquer Rod - NCTR-M002(3):
           - https://www.cubesatshop.com/wp-content/uploads/2016/06/NewSpace-Magnetorquer-Rod_7b.pdf
 
 - Development of a model to simulate the CubeSat Attitude Determination and Control System during the detumbling operation mode.
