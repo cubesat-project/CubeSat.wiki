@@ -22,7 +22,7 @@ The ADCS will provide accuracy and stability to the spacecraft to ensure mission
                - http://www.newspacesystems.com/wp-content/uploads/2018/02/NewSpace-Sun-Sensor_6a.pdf
      - During Eclipse:
           - Precision Navigation & Pointing Gyroscope - 400046-0300 (3):
-            *please note that this model contains all three gyroscopes on one board*
+            ***please note that this model contains all three gyroscopes on one board***
                - https://www.siliconsensing.com/media/1160/crm200-00-0100-132_rev_9.pdf
           - 3-Axis Digital Magnetometer IC (1):
                - https://www.rohm.com/datasheet/BM1422AGMV/bm1422agmv-e
