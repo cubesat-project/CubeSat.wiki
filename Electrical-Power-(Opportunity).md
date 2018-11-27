@@ -23,7 +23,7 @@ Information on the Electrical Power System for Opportunity
 
 ### General Info
 * Mass: 198 g (including one battery pack – 278 g including two battery packs)
-* Temperature limits: -40oC to 150 oC
+* Temperature limits: -40 C to 150 C
 * Battery: 10.4 Wh (for one battery pack) 
 * Bus Voltage: 3.3 or 5 V
 * Size: 90.2 x 95.9 x 21.2 mm 
