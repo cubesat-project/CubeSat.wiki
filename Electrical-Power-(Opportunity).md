@@ -15,7 +15,7 @@ Information on the Electrical Power System for Opportunity
 * Power Generation: Each Panel can generate a maximum of 2.4 W. At best case, we would have 4 panels facing the sun at a 45o angle and this would generate 6.788 W
 * Weight: 44g (for X/Y Panel) 45 g (for X/Y RBF Panel) 
 * Total Weight: 353 g
-* Temperature Range: -55oC to 125 oC
+* Temperature Range: -55 C to 125 C
 * Size: 86.2 x 98 mm 
 
 ## EPS Board (PCB and Battery)
