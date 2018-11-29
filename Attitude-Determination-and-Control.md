@@ -27,7 +27,7 @@ The ADCS will provide accuracy and stability to the spacecraft to ensure mission
           - 3-Axis Digital Magnetometer IC (1):
                - https://www.rohm.com/datasheet/BM1422AGMV/bm1422agmv-e
 - Selected preliminary actuators:
-     - Magnetorquer Rod - NCTR-M002(3):
+     - Magnetorquer Rod - NCTR-M002 (3):
           - https://www.cubesatshop.com/wp-content/uploads/2016/06/NewSpace-Magnetorquer-Rod_7b.pdf
 
 - Development of a model to simulate the CubeSat Attitude Determination and Control System during the detumbling operation mode.
