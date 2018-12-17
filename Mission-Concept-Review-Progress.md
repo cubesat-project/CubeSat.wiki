@@ -20,7 +20,7 @@
 ## Space Segment _Opportunity_
 
 * [+] EPS
-* [-] COMM
+* [+] COMM
 * [+] STRU
 
 ## Space Segment _Spirit_
