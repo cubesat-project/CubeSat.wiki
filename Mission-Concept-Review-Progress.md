@@ -8,7 +8,7 @@
 
 ## Ground Segment
 
-* [-] Orbit
+* [+] Orbit
 * [+] Mission Control
 * [+] Ground Station
 
