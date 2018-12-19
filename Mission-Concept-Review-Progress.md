@@ -15,7 +15,7 @@
 ## Space Segment Common
 
 * [+] ADCS
-* [-] OBDH
+* [+] OBDH
 
 ## Space Segment _Opportunity_
 
