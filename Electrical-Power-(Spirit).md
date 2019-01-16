@@ -30,7 +30,10 @@
 
 
 ## **Interaction Diagram**
-* 
+
+The following is a high-level flowchart of the interactions between subsystems in the Spirit CubeSat. 
+
+![flowchart of subsystem interactions](https://github.com/cubesat-project/CubeSat/blob/master/EPS%20--%20Spirit/flowchart.png)
 
 ## **EPS Components**
 * 
