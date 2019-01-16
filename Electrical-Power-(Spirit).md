@@ -39,8 +39,8 @@ The following is a high-level flowchart of the interactions between subsystems i
 ***
 
 ## **Power Budget**
-
-|  SubSystem | Voltage (V) | Active Current (mW) | Active Power (mW)  |
+The following is a brief summary of the power each subsystem uses while active on the CubeSat. The power generation varies while in sunlight due rotation but the estimated range is between **3.45W - 5.75**.
+|  Subsystem | Voltage (V) | Active Current (mW) | Active Power (mW)  |
 | :---: | :---: | :---: | :---: |
 | OBDH | 3.3 | 167 | 550 |
 | ADCS| 5.0 | 69 | 343 |
