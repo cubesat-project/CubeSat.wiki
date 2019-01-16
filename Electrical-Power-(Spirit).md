@@ -39,7 +39,10 @@ The following is a high-level flowchart of the interactions between subsystems i
 * 
 
 ### **Solar Panels**
-* 
+|  Components | BOL Efficiency | Power Rating |   Mass (g)  | Dimensions (mm) | Operating Temperature (deg C) |
+| ------------| -------------  |
+| Content Cell| Content Cell   |
+| Content Cell| Content Cell   |
 
 ### **Battery**
 * 
