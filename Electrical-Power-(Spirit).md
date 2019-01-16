@@ -23,7 +23,10 @@
 
 
 ## **Current Focus**
-* Modelling the Power Generation
+* Investigating BOL & EOL efficiencies and their effects on power generation over time
+* Operating temperature affect on battery
+* Decaying orbit of CubeSat and Orientation after detumbling
+* Solar panel (customized vs pre-purchased design)
 
 
 ## **Interaction Diagram**
