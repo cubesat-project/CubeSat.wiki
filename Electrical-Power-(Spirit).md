@@ -8,11 +8,11 @@
 
 [3. EPS Component Facts](#EPS-Component-Facts)
 
-[     3.1 Solar Panels](#Solar-Panels)
+[3.1 Solar Panels](#Solar-Panels)
 
-[     3.2 Battery](#Battery)
+[3.2 Battery](#Battery)
 
-[     3.3 Power Management Unit](#Power-Management-Unit)
+[3.3 Power Management Unit](#Power-Management-Unit)
 
 [4. Power Budget](#Power-Budget)
 
@@ -26,10 +26,26 @@
 * Modelling the Power Generation
 
 
-## **EPS Deliverables**
-* Tentative Power Budget will be released for different operational modes 
-* Preliminary Solar Panel Options 
+## **Interaction Diagram**
+* 
 
-## **Needs**
-* Voltage & Current ratings for on-board computer, payload, communication system, attitude control components(**High Priority**)
-* Orbit path for worst case scenario i.e. incident angle from sun for each panel face, time spent facing sun, time in eclipse (**Low Priority**)
+## **EPS Components**
+* 
+
+### **Solar Panels**
+* 
+
+### **Battery**
+* 
+
+### **Power Management Unit**
+* 
+
+## **Power Budget**
+* 
+
+## **Operational Mode Power Demands**
+* 
+
+### **Power Profile**
+* 
