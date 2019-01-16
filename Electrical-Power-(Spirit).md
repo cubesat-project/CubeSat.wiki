@@ -8,12 +8,6 @@
 
 [3. EPS Component Facts](#EPS-Component-Facts)
 
-[3.1 Solar Panels](#Solar-Panels)
-
-[3.2 Battery](#Battery)
-
-[3.3 Power Management Unit](#Power-Management-Unit)
-
 [4. Power Budget](#Power-Budget)
 
 [5. Operational Mode Power Demands](#Operational-Mode-Power-Demands)
