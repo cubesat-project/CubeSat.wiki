@@ -39,7 +39,13 @@ The following is a high-level flowchart of the interactions between subsystems i
 ***
 
 ## **Power Budget**
-* 
+
+|  SubSystem | Voltage (V) | Active Current (mW) | Active Power (mW)  |
+| :---: | :---: | :---: | :---: |
+| OBDH | 3.3 | 167 | 550 |
+| ADCS| 5.0 | 69 | 343 |
+| COMM | 5.0 | 1190 | 5950 |
+| Payload | 3.3 | 1818 | 6000 |
 
 ## **Operational Mode Power Demands**
 * 
