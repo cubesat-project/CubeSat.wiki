@@ -58,9 +58,9 @@ The following is a summary of the power each subsystem uses while active on the 
 | [Sun Sensor](http://www.newspacesystems.com/wp-content/uploads/2018/02/NewSpace-Sun-Sensor_6a.pdf) | 130 | 130 | 130 | 0  |  0  | 
 | [Magneometer](https://www.rohm.com/datasheet/BM1422AGMV/bm1422agmv-e) | 1  |  1  |  1  |  0  |  0  | 
 | [Gyroscope](https://www.siliconsensing.com/media/1160/crm200-00-0100-132_rev_9.pdf)  | 0  | 12  | 12  |  0  |  0  | 
-| Camera 1   | 500 | 500 | 3000 | 0  | 500 |  
-| Camera 2   | 500 | 500 | 3000 | 0  | 500 |  
-| **Total**   | **2231** | **6893** | **7443** | **1100** | **1550** |  
+| [Camera 1](https://github.com/cubesat-project/CubeSat/wiki/Canadensys-VR-Camera)  | 500 | 500 | 3000 | 0  | 500 |  
+| [Camera 2](https://github.com/cubesat-project/CubeSat/wiki/Canadensys-VR-Camera)  | 500 | 500 | 3000 | 0  | 500 |  
+| **Total**  | **2231** | **6893** | **7443** | **1100** | **1550** |  
 
 
 ### **Power Profile**
