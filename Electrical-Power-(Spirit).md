@@ -65,4 +65,4 @@ The following are the peak power demands based on the operational mode of the Cu
 
 
 ### **Power Profile**
-* 
+* In the process of modelling the selected battery.
