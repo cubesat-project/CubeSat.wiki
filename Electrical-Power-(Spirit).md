@@ -51,7 +51,7 @@ The following is a summary of the power each subsystem uses while active on the 
 ## **Operational Mode Power Demands**
 
 |    | **Nominal** | **COMM**  | **Imaging**  | **Safe** |  **Eclipse**  |  |  |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: || :---: |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Transciever | 550 | 5000 | 550 |  550  |  0  | https://www.satlab.com/products/srs-3/ |[x] |
 | On-board Computer | 550 | 550 | 550 |  550  |  550 | https://www.cubesatshop.com/product/isis-on-board-computer/  |
 | Magnetorquer | 0 | 200 | 200 | 0  |  0  |  https://www.cubesatshop.com/wp-content/uploads/2016/06/NewSpace-Magnetorquer-Rod_7b.pdf | [x] |
