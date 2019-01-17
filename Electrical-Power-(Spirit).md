@@ -39,17 +39,28 @@ The following is a high-level flowchart of the interactions between subsystems i
 ***
 
 ## **Power Budget**
-The following is a brief summary of the power each subsystem uses while active on the CubeSat. The power generation varies while in sunlight due rotation but the estimated range is between **3.45W - 5.75W**.
+The following is a summary of the power each subsystem uses while active on the CubeSat. The power generation varies while in sunlight due rotation but the estimated range is between **3.45W - 5.75W**.
 
 |  Subsystem | Voltage (V) | Active Current (mW) | Active Power (mW)  |
 | :---: | :---: | :---: | :---: |
 | OBDH | 3.3 | 167 | 550 |
 | ADCS| 5.0 | 69 | 343 |
-| COMM | 5.0 | 1190 | 5950 |
+| COMM | 5.0 | 1000 | 5000 |
 | Payload | 3.3 | 1818 | 6000 |
 
 ## **Operational Mode Power Demands**
-* 
+
+|    | **Nominal** | **COMM**  | **Imaging**  | **Safe** |  **Eclipse**  |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Transciever | 550 | 5000 | 550 |  550  |  0  |
+| On-board Computer | 550 | 550 | 550 |  550  |  550 |
+| Magnetorquer | 0 | 200 | 200 | 0  |  0  |
+| Sun Sensor | 130 | 130 | 130 | 0  |  0  | 
+| Magnemeter | 1  |  1  |  1  |  0  |  0  | 
+| Gyroscope  | 0  | 12  | 12  |  0  |  0  |
+| Camera 1   | 500 | 500 | 3000 | 0  | 500 |
+| Camera 2   | 500 | 500 | 3000 | 0  | 500 |
+
 
 ### **Power Profile**
 * 
