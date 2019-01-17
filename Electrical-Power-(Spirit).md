@@ -60,6 +60,7 @@ The following is a summary of the power each subsystem uses while active on the 
 | Gyroscope  | 0  | 12  | 12  |  0  |  0  |
 | Camera 1   | 500 | 500 | 3000 | 0  | 500 |
 | Camera 2   | 500 | 500 | 3000 | 0  | 500 |
+| Total   | 2231 | 6893 | 7443 | 1100 | 1550 |
 
 
 ### **Power Profile**
