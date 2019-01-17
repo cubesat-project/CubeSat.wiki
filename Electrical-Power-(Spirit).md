@@ -33,7 +33,7 @@ The following is a high-level flowchart of the interactions between subsystems i
 
 |  Components | Composition | BOL Efficiency | Power Rating   |  Mass (g) | Dimensions (mm) |  Operating Temperature (deg C) |  Operating Voltage (V)  |  Cost ($CAD)  | Product Link  |  Notes  |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |  :---: |  :---: | :---: |
-| Solar Panels | GaAs  | 30%  | 4.6 W  | 100 x2 (2U) 40 x4 (1U)  | 82.5 x 196 x 2.4  | -55 to 125  |  3.0   |  $5,900  | https://www.cubesatshop.com/product/single-cubesat-solar-panels/ |           |
+| Solar Panels | GaAs  | 30%  | 4.6 W  | 360  | 82.5 x 196 x 2.4  | -55 to 125  |  3.0   |  $5,900  | https://www.cubesatshop.com/product/single-cubesat-solar-panels/ |           |
 | Battery  | Lithium Ion  | 95%  | 40.0 Whr  | 335  | 95 x 90 x 17.25  |  Charging: 0 to 45/ Discharging: -20 to 60  |  7.6  |  $3,900  | https://www.clyde.space/products/49-40whr-cubesat-battery  |  5200 mAh Capacity  |
 | Power Management Unit  | Cu, Radiation hardened  | 90-95%  | 3Ah , 11Wh for battery  | 80  | 96 x 90 x 13  |  -40 to 85  |  3.3, 3.7 , 5.0, 12.0  |  $6,700  |  https://www.cubesatshop.com/product/crystalspace-p1u-vasik/  |  Power consumption 11 mWh
 ***
