@@ -51,7 +51,7 @@ The following is a summary of the power each subsystem uses while active on the 
 ## **Operational Mode Power Demands**
 The following are the peak power demands based on the operational mode of the CubeSat. Currently neglects any power required by the electrical power system on its own.
 
-|    | **Nominal** | **COMM**  | **Imaging**  | **Safe** |  **Eclipse**  |
+|    | **Nominal (mW)** | **COMM (mW)**  | **Imaging (mW)**  | **Safe (mW)** |  **Eclipse (mW)**  |
 | :---: | :---: | :---: | :---: | :---: | :---: | 
 | [Transciever](https://www.satlab.com/products/srs-3/)| 550 | 5000 | 550 |  550  |  0  | 
 | [On-board Computer](https://www.cubesatshop.com/product/isis-on-board-computer/) | 550 | 550 | 550 |  550  |  550 | 
