@@ -49,6 +49,7 @@ The following is a summary of the power each subsystem uses while active on the 
 | Payload | 3.3 | 1818 | 6000 |
 
 ## **Operational Mode Power Demands**
+The following are the peak power demands based on the operational mode of the CubeSat. Currently neglects any power required by the electrical power system on its own.
 
 |    | **Nominal** | **COMM**  | **Imaging**  | **Safe** |  **Eclipse**  |
 | :---: | :---: | :---: | :---: | :---: | :---: | 
