@@ -50,17 +50,17 @@ The following is a summary of the power each subsystem uses while active on the 
 
 ## **Operational Mode Power Demands**
 
-|    | **Nominal** | **COMM**  | **Imaging**  | **Safe** |  **Eclipse**  |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| Transciever | 550 | 5000 | 550 |  550  |  0  |
-| On-board Computer | 550 | 550 | 550 |  550  |  550 |
-| Magnetorquer | 0 | 200 | 200 | 0  |  0  |
-| Sun Sensor | 130 | 130 | 130 | 0  |  0  | 
-| Magnemeter | 1  |  1  |  1  |  0  |  0  | 
-| Gyroscope  | 0  | 12  | 12  |  0  |  0  |
-| Camera 1   | 500 | 500 | 3000 | 0  | 500 |
-| Camera 2   | 500 | 500 | 3000 | 0  | 500 |
-| **Total**   | **2231** | **6893** | **7443** | **1100** | **1550** |
+|    | **Nominal** | **COMM**  | **Imaging**  | **Safe** |  **Eclipse**  |  |  |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: || :---: |
+| Transciever | 550 | 5000 | 550 |  550  |  0  | https://www.satlab.com/products/srs-3/ |[x] |
+| On-board Computer | 550 | 550 | 550 |  550  |  550 | https://www.cubesatshop.com/product/isis-on-board-computer/  |
+| Magnetorquer | 0 | 200 | 200 | 0  |  0  |  https://www.cubesatshop.com/wp-content/uploads/2016/06/NewSpace-Magnetorquer-Rod_7b.pdf | [x] |
+| Sun Sensor | 130 | 130 | 130 | 0  |  0  | http://www.newspacesystems.com/wp-content/uploads/2018/02/NewSpace-Sun-Sensor_6a.pdf  | [x] |
+| Magneometer | 1  |  1  |  1  |  0  |  0  | https://www.rohm.com/datasheet/BM1422AGMV/bm1422agmv-e | [x] |
+| Gyroscope  | 0  | 12  | 12  |  0  |  0  | https://www.siliconsensing.com/media/1160/crm200-00-0100-132_rev_9.pdf | [x] |
+| Camera 1   | 500 | 500 | 3000 | 0  | 500 | [x] |
+| Camera 2   | 500 | 500 | 3000 | 0  | 500 | [x] |
+| **Total**   | **2231** | **6893** | **7443** | **1100** | **1550** | |
 
 
 ### **Power Profile**
