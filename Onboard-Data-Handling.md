@@ -15,8 +15,10 @@ An onboard computer that is compatible with both spirit and opportunity has been
 Chosen hardware: [Endurosat OBC](https://www.endurosat.com/products/cubesat-onboard-computer-obc/)
 
 Current prototyping (capstone) hardware: [NUCLEO-F429ZI](https://os.mbed.com/platforms/ST-Nucleo-F429ZI/)
-Set up development environment on MacOS: https://medium.com/@zlt1213/develop-stm32f4-discovery-board-on-mac-os-part-1-dca644816e5
-Set up development environment on Windows: https://www.riuson.com/blog/post/setup-eclipse-stm32cubemx-on-windows-v2
+
+[Set up development environment on MacOS](https://medium.com/@zlt1213/develop-stm32f4-discovery-board-on-mac-os-part-1-dca644816e5)
+
+[Set up development environment on Windows](https://www.riuson.com/blog/post/setup-eclipse-stm32cubemx-on-windows-v2)
 
 # Current Challenges
 * Getting familiar with the prototype hardware's SDK
