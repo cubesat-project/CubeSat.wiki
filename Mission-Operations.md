@@ -21,8 +21,7 @@
 1. On the right of the navigation bar at the top of the screen, click your name to view the drop-down menu.
 2. Select “Manage Users”.
 3. Click “Add New User” at the top right.
-4. Fill out the required information, and specify if this user account will have administrator
-privileges or not. This is modifiable later on.
+4. Fill out the required information, and specify if this user account will have administrator privileges or not. This is modifiable later on.
 5. Click “Create” or “Cancel” once complete.
 
 ###### Edit user or force password reset
@@ -35,12 +34,8 @@ b. Edit any fields or change their admin privileges.
 ###### Manage system inputs
 1. On the right of the navigation bar at the top of the screen, click your name to view the drop-down menu.
 2. Select “Manage System Inputs”.
-3. Select a predefined system, component, component telemetry, or telemetry type to edit
-or delete it. Note that all children of a system and component will be deleted if you delete the parent; i.e. if you delete “ADCS” all of its components and all of the component telemetries of each component will be deleted as well.
-4. To add a system, component, or component telemetry, navigate to its respective position in which you’d like to add it (i.e. if you want to add component telemetry X to
-88
-component Y and system Z, you’ll need to select system Z and then component Y) and
-then specify its lower and upper bound (if applicable), and it’s telemetry type.
+3. Select a predefined system, component, component telemetry, or telemetry type to edit or delete it. Note that all children of a system and component will be deleted if you delete the parent; i.e. if you delete “ADCS” all of its components and all of the component telemetries of each component will be deleted as well.
+4. To add a system, component, or component telemetry, navigate to its respective position in which you’d like to add it (i.e. if you want to add component telemetry X to component Y and system Z, you’ll need to select system Z and then component Y) and then specify its lower and upper bound (if applicable), and it’s telemetry type.
 5. To add a telemetry type, simply select “Add” under the telemetry types listing and specify the name and unit associated with the type.
 
 #### General User Functionalities
@@ -175,26 +170,26 @@ npm install
 * After setting up the application repository locally, you may proceed with starting the application.
 * Open two instances of Terminal (Mac/Linux) or Git Bash (Windows).
 * In the first instance:
-··* Navigate to the backend directory by entering the following command:
+    * Navigate to the backend directory by entering the following command:
 
-···· ```bash
+    ```bash
 cd ~/[your directory here]/CubeSat/MC/backend/cubesat-appserver
 ```
 
-··* Start the backend server by entering the following command:
+    * Start the backend server by entering the following command:
 
-···· ```bash
+    ```bash
 node server.js
 ```
 
 * In the second instance:
-··* Navigate to the frontend directory by running the following command:
-····```bash
+    * Navigate to the frontend directory by running the following command:
+    ```bash
 cd ~/[your directory here]/CubeSat/MC/frontend/mission-ops
 ```
 
-··* Start the frontend application by entering the following command, which will also open the application in a browser window:
-····```bash
+    * Start the frontend application by entering the following command, which will also open the application in a browser window:
+    ```bash
 ng serve -o
 ```
 
@@ -207,7 +202,7 @@ ng serve -o
 ##### Setting up Node.js on the Pi
 * Open an instance of the Terminal application.
 * Type ```uname -m``` to verify the chipset that the Pi is based on.
-··* This application requires at least Node version 11, which can only run on ARMv7 or later.
+    * This application requires at least Node version 11, which can only run on ARMv7 or later.
 * If the chipset is compatible with the Node server that will be running on the Pi, we can retrieve an installation of Node version 11 by entering:
 
 ```bash
@@ -238,6 +233,99 @@ or
 
 ```bash
 ln -s /usr/local/bin/nodejs /usr/local/bin/node
+```
+
+##### Initializing the server on the Pi
+* Once Node.js has been installed on the Pi, the Git repository containing the ground station needs to be added to the device.
+* Open a Terminal instance and run the following command to be in the Desktop directory:
+
+```bash
+cd ~/Desktop
+```
+
+* Once in the Desktop directory, clone the Git repository into a folder on the Desktop by running the following command:
+
+```bash
+git clone https://github.com/cubesat-project/CubeSat.git
+```
+
+* Once the repository is cloned, navigate to the ground station server code by entering the following command:
+
+```bash
+cd CubeSat/MC/ground_station
+```
+
+* Now in the ground station server code, you will need to install server dependencies before being able to start the server. Node makes this very easy through the _package.json_ file and the npm module. Running the following command will install all dependencies automatically:
+
+```bash
+npm install
+```
+
+* Once this command has completed, the Pi will have all of the necessary Node modules to run the server. Still in the ground_station directory in Terminal, run the following command to __start the server__:
+
+```bash
+node server.js
+```
+
+###### Troubleshooting
+* _‘Cannot find module inotify’_: this means that a server dependency was missed on the initial install. This module handles the filesystem events. To install this dependency, run the following command:
+
+```bash
+npm install dev
+```
+
+##### Simulating a data dump from the CubeSat
+* Start the server (see above instructions).
+* In the _ground_station/test_ directory in the CubeSat Git repository, there is a committed file called _sample_dump.json_. Open this file and modify the dates of each item to correspond with a legitimate date for the pass you will be simulating. (i.e. The date times must be between the last “past” pass actual date-time and the first “future” pass estimated date-time.)
+* Copy this file to the clipboard.
+* In the _ground_station_ directory, there is a file called constants.js which will contain the directory that is being watched by the server, denoted by _DATA_DUMP_WATCH_DIR_. Open the directory defined by that constant in a Files window.
+* Paste the _sample_dump.json_ file into this directory. This will start the simulation.
+     * Outcomes: the _sample_dump.json_ file should be saved to the _DATA_DUMP_BACKUP_DIR_ in a folder denoted by the date-time stamp the simulation occurred at. Texts should be sent to the subscribed users if there are anomalies in the sample. The first “future” pass should now be marked as a “past” pass, and the telemetry and anomalies (if any) should be available in the Anomalies and Telemetry pages.
+
+##### Connecting the ground station server to the application server
+###### Ground station to application
+* Determine the application server IP address.
+    * This can just be the deployed server URL if deployed, or if you are running the server locally via localhost, you can navigate to your System Preferences/Settings to find your current IP address.
+* Within the _ground_station_ directory in the CubeSat Git repository, there is a file named _constants.js_. This file includes all of the constant path values and addresses the server uses. Open this file in a text editor on the Pi.
+* Locate the _APP_SERVER_HOST_ constant definition in the file. The constant should be associated with some IP address as a string. Replace the current IP address with the application server IP address determined above.
+* Locate the _APP_SERVER_PORT_ constant definition in the file. The constant should be associated with some port number as a string. Ensure that the port the application server is running on matches the port defined here.
+* Start the server (see above instructions) and simulate a data dump (see above instructions) to ensure this connection is functioning properly.
+
+###### Application to ground station
+* Determine the ground station server IP address.
+    * This can be found on the Raspberry Pi by opening a Terminal window and running the following command:
+
+    ```bash
+ifconfig
+```
+
+    * Note the IP address listed at _wlan0_ or _eth0_; this will be the IP address of the server.
+
+* Within the _frontend/environments_ directory in the CubeSat Git repository, there is a file names _environments.ts_. This file includes global system constants. Open this file in a text or code editor.
+* Locate the _groundStationIP_ constant value in the file. The constant should be a URL with a port number as a string (ex. ‘http://10.0.0.8:3700’). Replace the current IP address in the string (the ‘10.0.0.8’ part) with the IP address of the ground station server determined previously.
+* If the ground station server is running on another port, you will have to change the port number in the string as well (the ‘3700’ part). To check this, navigate to the _ground_station_ directory and to the _constants.js_ file, and check the value assigned to _PORT_. Make sure the port number at the end of the _groundStationIP_ string and the number at _PORT_ are the same.
+* Start the server (see the above instructions) and save a transmission queue to check if the connection works properly.
+    * Saving a transmission queue is through the front-end of the application. Navigate to the Queue tab and click on any Pass listed under Future in that page. Once a Pass is clicked, the Transmission Queue will appear with a ‘Save to Ground Station’ button. Click this button to send a queue object (it will still send if it is empty).
+
+#### Application API Documentation
+##### Generating API documentation
+* Open an instance of Terminal (Mac/Linux) or Git Bash (Windows).
+* Navigate to the frontend directory by running the following command:
+
+```bash
+cd ~/[your directory here]/CubeSat/MC/frontend/mission-ops
+```
+
+* The API documentation generator, Compodoc, is a development dependency. To install development dependencies, run the following command:
+
+```bash
+npm install dev
+```
+
+* Generate the documentation by running the following command, which will open the documentation in a browser window:
+
+```bash
+compodoc -s -o
 ```
 
 Link to CubeSat Interaction Diagram: https://drive.google.com/file/d/1LWpN9IF0Nl5tfu6YKTqzyEgaTpC9s_A8/view?usp=sharing
