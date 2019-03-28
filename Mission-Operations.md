@@ -172,24 +172,26 @@ npm install
 * In the first instance:
     * Navigate to the backend directory by entering the following command:
 
-    ```bash
+```bash
 cd ~/[your directory here]/CubeSat/MC/backend/cubesat-appserver
 ```
 
     * Start the backend server by entering the following command:
 
-    ```bash
+```bash
 node server.js
 ```
 
 * In the second instance:
     * Navigate to the frontend directory by running the following command:
-    ```bash
+
+```bash
 cd ~/[your directory here]/CubeSat/MC/frontend/mission-ops
 ```
 
     * Start the frontend application by entering the following command, which will also open the application in a browser window:
-    ```bash
+
+```bash
 ng serve -o
 ```
 
@@ -295,7 +297,7 @@ npm install dev
 * Determine the ground station server IP address.
     * This can be found on the Raspberry Pi by opening a Terminal window and running the following command:
 
-    ```bash
+```bash
 ifconfig
 ```
 
