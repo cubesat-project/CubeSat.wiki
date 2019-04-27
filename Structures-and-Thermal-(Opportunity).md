@@ -1,10 +1,6 @@
-Last Updated :   November 24, 2018 <br>
-[**Current Mass of CubeSat**](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Mass-Allocation)
+The **Structures and Thermal (Opportunity) Team** is tasked with designing the preliminary structural design, thermal management system, and manufacturing of a functional prototype for Western University's CubeSat Project. The mission objective is to transmit satellite imagery from Western's CubeSat back to Earth using dual cameras provided by Canadensys. Western Engineering has tasked its senior engineering undergrads with making a CubeSat and fulfilling this mission. A trade-off study is to be conducted from Sept-April 2019 to determine whether S-Band (***Spirit***) or UHF (***Opportunity***) Communications and designs will be used for the CubeSat Project.
 
-
-The Structures and Thermal (Opportunity) Team is tasked with designing and manufacturing the preliminary structure for the CubeSat.
-
-The following is a list of our Capstone Goals:
+The following is a list of UHF-Opportunity's Capstone Goals:
 * Design and 3D model the structure to house the CubeSat subsystems from CubeSat system requirements
 * Model the configuration of all CubeSat components and mechanical interfaces to ensure all components satisfy the volume requirements
 * Perform vibration modeling and analysis to the specifications as provided by the launch provider
@@ -27,15 +23,17 @@ The following is a list of our Capstone Goals:
 
 ***
 
-### Current Status
-* Finishing up structural CAD Model
-* Doing calculations for component integrity and thermal model
-* 
+## **Current Status**
+* Capstone is complete!
+* Doing some final updates to the Wiki
 
-**Recently Completed:**
-* Research Literature and initial project planning
-* Final Design concept
-* Updated Camera Specs
+## **Background**
+### **History of CubeSat**
+CubeSat began in 1999 as a collaborative effort between California Polytechnic State University and Stanford University. The goal was to promote skills and interest in space initiatives by developing the framework of small-scale satellite deployment and missions. Through partnerships with NASA, CSA, and other space agencies, universities were given access to space at an affordable cost. NASA generously offered to cover the transportation and deployment costs for the satellites in exchange for valuable data and mission reports. The smaller scale and development costs make CubeSat Projects ideal for conducting multiple high risk and single-purpose missions. CubeSat Projects are also ideal learning experiences for students who plan on progressing their career in the space-systems engineering field[8].
+
+### **What is a CubeSat?**
+CubeSats are small spacecraft’s designed to specifications established by Cal Poly and Stanford. Like the name suggests, CubeSats are satellites comprised of cube units referred to as 1U’s (one unit). Each 1U CubeSat is 10 cm x 10cm x 10cm with a mass of approximately 1 to 1.33kg (see Figure 1). This design specification reduces the cost by standardizing components to a size that is cheaper to transport and deploy. Established standards also help ensure that all satellites will be compatible with NASA’s third-party payload dispensers. CubeSats can be composed of multiple 1Us presenting a variety of possibilities in terms of structural design (see Figure 2). The naming convention of CubeSats are also based on the number of 1Us in the structure [9].
+
 
 
 ## **Statistics**
