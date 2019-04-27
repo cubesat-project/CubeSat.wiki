@@ -45,17 +45,23 @@ Figure 1- Size of a 1U CubeSat
 Page 15 of 148
 the CCP CubeSat is the NRCSD. NanoRacks has launched 14 CubeSats as of July 13th, 2018, with 9 of them being sent into Low-Earth Orbit (LEO) [7].
 
-![alt text](https://github.com/cubesat-project/CubeSat/blob/master/STRU%20--%20Opportunity/Stage%201%20-%20Specification%20Design/Deployer%201.jpg "Nanoracks Deployer")
+![alt text](https://github.com/cubesat-project/CubeSat/blob/master/STRU%20--%20Opportunity/Stage%201%20-%20Specification%20Design/Deployer%202.jpg "Nanoracks Deployer")
 
 #### **Review of Previous CubeSat Projects**
 ##### Ex-Alta 1
 The CSA collaborated and funded a CubeSat project with students at the University of Alberta, making it their first ever CubeSat, illustrated in Figure 0-4. The Ex-Alta 1 CubeSat was successfully deployed on May 26th, 2017 with the mission to collect information on space weather. Refer to Appendix A-3 for mission details. This marked one of the first Canadian University student teams to launch a CubeSat into space [10]. The University of Alberta was able to provide students with hands on experience and the ability to send their own designs into space primarily through the CSA’s contributions, similar to the recent opportunity given to Western University students [11].
 
+![alt text](https://github.com/cubesat-project/CubeSat/blob/master/STRU%20--%20Opportunity/Stage%201%20-%20Specification%20Design/ExAlta.PNG "Ex-Alta 1")
+
 ##### SwissCube
 In September, 2009, SwissCube became the first successful satellite ever launched by Switzerland, illustrated in Figure 0-5 [12]. Designed by École Polytechnique Fédérale de Lausanne in collaboration with the European Space Agency, the Swisscube’s primary objective was to photograph a phenomenon known as “nightglow”, which exists 100 km above Earth’s surface [13]. Refer to Appendix A-3 for mission details. With an initial expected lifespan of 1 year, the Swisscube has now been added to a program called “CleanSpace One”, launched by the Swiss Space Center. This project is tasked with collecting space debris, most notably the SwissCube, which is still in orbit and active in 2018 (now commanded by amateur radio enthusiasts) [12].
 
+![alt text](https://github.com/cubesat-project/CubeSat/blob/master/STRU%20--%20Opportunity/Stage%201%20-%20Specification%20Design/SwissCube.PNG "SwissCube")
+
 #### **Mission Failures**
 A study of the first 100 CubeSat’s deployed showed that the majority of CubeSat failures have been through university-led missions [15]. Mission failures can result from power supply, communications, software, radiation control, or mechanical interface design flaws. As shown in Figure 0-6 below, failures from a mechanical cause account for 8% of all CubeSat failures from 2000 to 2012. It can also be inferred that many of the electrical breakdowns or system failures result from radiation related causes. Commercial off-the-shelf electronics and inadequate thermal design contribute to missions not meeting their potential lifespan.
+
+![alt text](https://github.com/cubesat-project/CubeSat/blob/master/STRU%20--%20Opportunity/Stage%201%20-%20Specification%20Design/stats.PNG "Mission Failures")
 
 Most of these errors can be attributed to a lack of system-level functional tests performed on the CubeSat once fully constructed. The issue of time constraints makes it difficult for students to allocate enough time for adequate testing. Michael Swartwout states that “more time needs to be devoted to system-level functional testing rather than mechanical, thermal, and radiation issues.” [15]
 
@@ -128,6 +134,10 @@ Page 21 of 148
 * The CubeSat shall withstand a 1200N force across all rail ends in the Z-axis
 * The CubeSat shall have deployment switches embedded in the -Z faces of the rails
 
+![alt text](https://github.com/cubesat-project/CubeSat/blob/master/STRU%20--%20Opportunity/Stage%201%20-%20Specification%20Design/NRCSD1.PNG "Nanoracks Dimensions 1")
+
+![alt text](https://github.com/cubesat-project/CubeSat/blob/master/STRU%20--%20Opportunity/Stage%201%20-%20Specification%20Design/NRCSD2.PNG "Nanoracks Dimensions 2")
+
 #### **Launch Environments**
 This subsection outlines requirements pertaining to the forces and atmospheric burdens that the CubeSat must withstand. These requirements will impact all components of the CubeSat, however as stated previously, the focus of this report is on the Structural and Thermal subsystems:
 
@@ -138,6 +148,7 @@ This subsection outlines requirements pertaining to the forces and atmospheric b
 * The CubeSat shall be capable of withstanding a temperature range from -20 to 50 degree Celsius [2]. This value is taken from the CCP, as it is more conservative.
 * The CubeSat shall withstand an airlock pressure of 104.8 kpa and a depressurization rate of 1 kpa/sec.
 
+![alt text](https://github.com/cubesat-project/CubeSat/blob/master/STRU%20--%20Opportunity/Stage%201%20-%20Specification%20Design/Formula%201.PNG "Maximum Effective Vent Ratio")
 
 #### **Operational Requirements**
 * The CubeSat shall have a minimum lifetime of 3 months
