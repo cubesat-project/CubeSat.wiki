@@ -271,6 +271,27 @@ See latest Mass Budget (in code section) or the [Bill of Materials Google Sheet]
 * each 1U CubeSat is 10x10x10cm with a mass of approximately 1-1.33kg
 * Ex-Alta 1 and SwissCube will be used as example CubeSats for comparisons
 
-### Bibliography
+### References
+## Stage 1 References
+1. PreJean, Tristan. “NanoRacks CubeSat Deployer (NRCSD) Interface Definition Document (IDD).” NanoRacks Interface Control Documents, 29 May 2018, nanoracks.com/resources/documents/.
+2. “CCP-CSA-00011-MIS-SP Rev P- Design Specifications” Canadian CubeSat Project Design Specification, 21 September 2018, asc-csa.gc.ca/eng/satellites/cubesat/default.
+3. “Labs and Research Facilities”. (n.d.). Retrieved October 19, 2018, from https://www.uwo.ca/earth/research/research_facilities/index.html
+4. Stevenson Soler Chisabas, Roy. “Method for CubeSat Thermal-Vacuum Cycling Test Specification” 47th International Conference on Environmental Systems, 20 July 2018, https://ttu-ir.tdl.org/handle/2346/72925.
+5. “Canadian CubeSat Project: Selected CubeSat Teams” Canadian Space Agency, 04 May. 2018, http://www.asc-csa.gc.ca/eng/satellites/cubesat/selected-teams.asp
+6. “CubeSat 101: Basic Concepts and Processes for First-Time CubeSat Developers” National Aeronautics and Space Administration, October, 2017.
+7. “What is a CubeSat?” Canadian Space Agency, 12 December 2017, http://asc-csa.gc.ca/eng/satellites/cubesat/what-is-a-cubesat.asp
+8. “Ex-Alta 1: University of Alberta's first CubeSat”. 06 June, 2017.
+http://www.asc-csa.gc.ca/eng/satellites/cubesat/ex-alta-1.asp
+9. “Lift Off Alberta: Launching Alberta’s First Cube Satellite” University of Alberta, 03 February 2014, https://albertasat.ca/lift-off-alberta-launching-albertas-first-cube-satellite/
+10. “What is SwissCube?” École Polytechnique Fédérale de Lausanne, October 2011. http://swisscube.epfl.ch/index.php
+11. “ESA Announces Vega CubeSat Selection” European Space Agency, 07 June 2008, https://web.archive.org/web/20080718231058/http://www.esa.int/esaED/SEM2BPUG3HF_index_0.html
+12. “SwissCube Structural Design and Flight System Configuration: Phase B” École Polytechnique Fédérale de Lausanne, October 2007 http://escgesrv1.epfl.ch/09%20-%20Structures%20and%20configuration/S3-B-STRU-1-4-StructureConfiguration.pdf
+13. Swartwout, M. “The First One Hundred CubeSats: A Statistical Look.” January 2015, https://www.jossonline.com/Papers9f99.html.
+14. “Canadian CubeSat Project: Announcement of Opportunity” Canadian Space Agency, 20 Dec. 2017,www.asc-csa.gc.ca/eng/funding-programs/funding-opportunities/ao/2017-canadian-cubesat-project.asp.
+Page 26 of 148
+15. “Canadian CubeSat Project: Selected CubeSat Teams” Canadian Space Agency, 04 May. 2018, http://www.asc-csa.gc.ca/eng/satellites/cubesat/selected-teams.asp
+16. Kulu, Erik, “Nanosatellite Database”, 11 August 2018, https://www.nanosats.eu/index.html?fbclid=IwAR0ndJo-kmMpvAgetA-HiaAcTJff1xsACHJtup1zVORwRcAIgL7M2MU6EIY#info
+17. Venturini, C.C., “Improving Mission Success of CubeSats” Aerospace Report No. TOR-2017-01689, Space and Missile Systems Center, El Segundo, CA.
+https://www.nasa.gov/sites/default/files/atoms/files/improving_mission_success_of_cubesats_-_tor-2017-01689.pdf
 
 
