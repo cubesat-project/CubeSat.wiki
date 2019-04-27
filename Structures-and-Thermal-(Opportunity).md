@@ -35,9 +35,9 @@ CubeSat began in 1999 as a collaborative effort between California Polytechnic S
 #### **What is a CubeSat?**
 CubeSats are small spacecraft’s designed to specifications established by Cal Poly and Stanford. Like the name suggests, CubeSats are satellites comprised of cube units referred to as 1U’s (one unit). Each 1U CubeSat is 10 cm x 10cm x 10cm with a mass of approximately 1 to 1.33kg (see Figure 1). This design specification reduces the cost by standardizing components to a size that is cheaper to transport and deploy. Established standards also help ensure that all satellites will be compatible with NASA’s third-party payload dispensers. CubeSats can be composed of multiple 1Us presenting a variety of possibilities in terms of structural design (see Figure 2). The naming convention of CubeSats are also based on the number of 1Us in the structure [9].
 
-![alt text](https://raw.githubusercontent.com/cubesat-project/CubeSat/AdrianPanique-patch-1/STRU%20--%20Opportunity/What%20is%20a%20CubeSat%201.jpg "Logo Title Text 1")
+![alt text](https://github.com/cubesat-project/CubeSat/blob/master/STRU%20--%20Opportunity/Stage%201%20-%20Specification%20Design/What%20is%20a%20CubeSat%201.jpg "How heavy is a satellite?")
 
-![alt text](https://github.com/cubesat-project/CubeSat/blob/AdrianPanique-patch-1/STRU%20--%20Opportunity/What%20is%20a%20CubeSat%202.jpg "Logo Title Text 1")
+![alt text](https://github.com/cubesat-project/CubeSat/blob/master/STRU%20--%20Opportunity/Stage%201%20-%20Specification%20Design/What%20is%20a%20CubeSat%202.jpg "Dimensions")
 
 #### **CubeSat Deployer**
 When the CubeSats are ready for transport into space, they are loaded into dispensers and fastened to the launch vehicle. Dispensers hold the CubeSats during travel and eject them into space on command. CubeSat dispensers come in various designs to accommodate for different CubeSat sizes. Each dispenser also has specified constraints which the CubeSat must adhere to. The designated dispenser for deploying
@@ -45,7 +45,7 @@ Figure 1- Size of a 1U CubeSat
 Page 15 of 148
 the CCP CubeSat is the NRCSD. NanoRacks has launched 14 CubeSats as of July 13th, 2018, with 9 of them being sent into Low-Earth Orbit (LEO) [7].
 
-![alt text](https://github.com/cubesat-project/CubeSat/blob/AdrianPanique-patch-1/STRU%20--%20Opportunity/What%20is%20a%20CubeSat%202.jpg "Logo Title Text 1")
+![alt text](https://github.com/cubesat-project/CubeSat/blob/master/STRU%20--%20Opportunity/Stage%201%20-%20Specification%20Design/Deployer%201.jpg "Nanoracks Deployer")
 
 #### **Review of Previous CubeSat Projects**
 ##### Ex-Alta 1
