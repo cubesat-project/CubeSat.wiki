@@ -181,15 +181,130 @@ Incorporate two cameras to create a complete 360 degree video or photograph from
 After an in-depth literature review of the requirements and constraints, as well as successful and unsuccessful past launches, a general direction for further project phases and milestones has been developed. From reviewing past launches, the trends indicate that almost all designs chose either a post and panel modular structure design, or a Monobloc style structure design with panels, with most groups using some form of aluminum alloy. This review also indicated that it is standard practice to employ passive thermal controls, due to space and power constraints.
 
 The next steps in the design process will include concept generation, evaluation and selection. This will require a review of available materials and their feasibility, evaluation of fasteners including epoxy and mechanical fasteners, and also an evaluation of the machining techniques available in the student machine shop, UMS and off-campus service providers. Concept generation will also require research into available thermal regulation techniques, including possible proprietary techniques being developed at Western.
-## **Statistics**
+
+## **Stage 2 - Conceptual Design**
+
+### Introduction
+The state of the art literature review performed previously for interim report 1 resulted in a large list of potential structural and thermal control features to be considered for the CubeSat Opportunity. The features must all interface with each other, requiring a thorough evaluation and selection process, which will be presented in this report.
+
+As outlined in interim report 1, Opportunity is a 2U CubeSat. As per the NanoRacks IDD, a 2U CubeSat has maximum outer dimensions of 10 cm x 10 cm x 22.7 cm, and maximum mass of 3.6 kg [18]. All CubeSats must also interface with the NRCSD strictly with rails, no other contact can be made including communications. The unique payload of this CubeSat is a pair of cameras that will create an immersive 360 degree VR/AR viewing experience.
+
+The design of a CubeSat is an iterative process due to the strict specifications and testing requirements. Along with these requirements, the CubeSat must be designed well enough that it can survive the extreme environment of both rocket launch and space. These environments present many challenges to designers. The CubeSat must endure high vibration and acceleration loads applied by the rocket during takeoff. These forces can cause parts to come loose, causing issues such as communication failure or power failure. Designing a structure to withstand these loads involves analyzing the forces themselves and the direction of their application, and using geometric designs to distribute loads evenly. Designers must avoid stress concentration or flaws that can cause stress fractures, especially where fasteners are used. Once in space, new challenges emerge, primarily in the form of thermal control. With temperatures plummeting as low as -150 degrees Celsius when the satellite enters the eclipse, and then rising as high as 100 degrees Celsius in direct sunlight, maintaining an operational temperature can be difficult, but there are many tools to choose from.
+
+There are hundreds of possible combinations of thermal controls, and these present many more challenges. Designers must have a strong understanding of the thermal control interfaces and functionality to ensure the CubeSat does not leave the survival temperature range of any parts onboard. Both active and passive features must be considered, as well as the inherent thermal energy in the CubeSat from the onboard equipment.
+
+The following report will provide a detailed technical analysis of the various thermal and structural design options available, as well as an examination of the complete concept generation, evaluation and selection process for the CubeSat Opportunity. A final conceptual design must be chosen, and all structural and thermal aspects evaluated for feasibility before moving into the detailed design phase of the project. This will be accomplished using a go/no-go screening, decision matrix and Failure Mode Effects Analysis.
+
+### Background
+
+#### **Statistics**
 * CubeSat mission is considered successful if it is able to operate for 90 days or longer
 * 875 Cubesats successfully deployed
 * missions led by academia have an average success rate of 45% due to lack of system-level functional testing
 
-## **Interaction Diagram**
+#### **Interaction Diagram**
 
 ![alt text](https://github.com/cubesat-project/CubeSat/blob/master/STRU%20--%20Opportunity/STRU%20-%20Opportunity%20Interaction%20Diagram.PNG "Logo Title Text 1")
 
+#### **Quality Functional Deployment (QFD)**
+##### (refer to Appendix B-1)
+
+The Quality Functional Deployment (QFD) technique was used to identify the relationship between Engineering Specifications and Customer Requirements. A ranking system from 1-9 was used to measure the relevance of engineering specifications when compared to each other, and weightings of importance were established. The specifications of competing CubeSats (SwissCube and Exalta) were also ranked and used to help determine some of the final design target values. While this is an excellent tool for identifying design targets, the nature of the CubeSat project has rendered it somewhat redundant because said target values were already set by NASA and the CSA. Target values marked as “Variable” in the QFD will be determined in the detailed design phase once sufficient information has been received from the other subsystem groups.
+
+Target Values:
+* Mass: ≤ 3.60 kg
+* Volume: ≤ 2.27e-3 m3
+* Rotational Speed: 0.83 RPM / Axis
+* Cost: < $30,000
+
+#### **Functional Decomposition and Morphological Analysis**
+##### (refer to Appendix B-2)
+The Function Decomposition Technique was used to break down complex objectives into simpler, essential functions. In this case, two flow charts were made to address the structural and thermal aspects of the design. Once the essential functions have been determined, the Morphological Analysis technique was used to further decompose said functions into specific solutions.
+
+In terms of structural design, the essential function was structural integrity. This was further broken down into specific assembly properties and structural configurations. In terms of thermal design, the essential function was thermal regulation. This was also broken down into potential thermal devices and methods. The result was a variety of potential design implementations and features.
+
+The results of the Functional Decomposition and Morphological Analysis provided a wide array of devices and methods to be analyzed for use in the design of Opportunity. The analysis of these devices is covered in Section 2.3 – Section 2.5. The individual structures and thermal devices are examined, as well as some of the scientific theory involved in the thermal devices.
+
+#### **Structure**
+##### Monoblock
+The monoblock structure design is very simple in nature, and very effective. It is manufactured by machining the structure design from a single block of material. This type of structure was used in the design of the SwissCube, utilizing electrical discharge machining (EDM) [18]. This type of machining allows the designer to finish with squared corners, instead of round corners that result from more common manufacturing methods, such as a lathe or mill [19]. Once complete, holes can be tapped for fastening as needed, and panels attached to enclose the internal features or mount solar panels.
+Due to the monoblock’s manufacturing method, it can also take advantage of space between and outside the rails, something that is difficult to do with the post and panel assembly. As seen in Figure 9 below, this space allows the monoblock to increase its XY dimensions from 10cm x 10cm to 11.9cm x 11.9cm. This adds a large amount of internal volume that is typically missed in modular CubeSat designs.
+
+##### Post and Panel
+Post and panel (P&P) assembly is the most commonly used structural design for CubeSats due to its simplicity for construction and adaptability for various mounting configurations. The idea of P&P is to have the external loads carried by the posts (rails) to try and maximize the available internal volume inside the CubeSat. This is beneficial, considering a common problem with CubeSats is the limited volume for necessary payload and required components. There are many different post and panel designs that each offer different locations of pre-drilled holes for mounting solar panels and internal components. The designs can be optimized to reduce excess material, which also influences the base mass for the CubeSat.
+Some P&P structures are available off the shelf from suppliers such as CubeSatShop and Innovative Solutions in Space (ISIS). Many P&P assemblies come pre-built, and some are designed to fit universally into a range of dispensers such as P-POD, ISIPOD, and NRSCD, while others are designed to fit into a single deployer [20].
+
+#### Heat Transfer
+The Law of conservation of energy states that energy cannot be created or destroyed. Energy can however be transferred by a system interfacing with its surroundings in the form of heat and work. There are three means of heat transfer: conduction, convection, and radiation [21].
+##### Conduction
+The most common mode of heat transfer is conduction. Conduction is the transfer of heat via a transfer of energy between particles or groups of particles through a solid or stationary fluid at the atomic level. Fourier’s law of thermal conduction is used to find the heat flux [21]:
+
+[heat flux image goes here]
+
+The negative sign is placed to show that the heat transfer always travels in the direction of decreasing temperature gradient. In orbit, the CubeSat will specifically face transient conduction since the temperature difference that drives the process is always changing. The orbit of the Earth around the Sun follows an elliptical path and therefore the radiation absorbed by the CubeSat will vary between a maximum and minimum value depending on its distance from the Sun. This absorbed radiation will heat up the CubeSat and in turn initiate the temperature gradient required for conduction to take place.
+
+##### Convection
+Convection is the transfer of energy (in addition to conduction) between a fluid in motion and generally a pipe, duct, or along a surface. The transfer of heat is highly dependent on the nature of the flow. There are two types of convection: natural convection and forced convection. Natural convection involves the motion in a fluid due to gravity and a density gradient whereas forced convection takes place when the motion in the fluid is caused by a fan or pump. The simplified convection equation is presented in Equation 3 [20]:
+
+[convection eqn goes here]
+
+The CubeSat will not have to face any type of external convection due to the fact that space is a vacuum and has no medium for convection to take place. With the CubeSat also having a vent (as required by NanoRacks) to depressurize the interior in order to create a vacuum within the structure, the only internal convection would be introduced by heat pipes, which are discussed in Section 2.5.2.
+
+##### Radiation
+The third mode of heat transfer – radiation, is the transfer of thermal energy by electromagnetic waves. Radiation, unlike conduction and convection, does not require a material medium and in fact is most efficient when a vacuum is the medium. The net transfer of energy by radiation between two surfaces can be found using the simplified Equation 4:
+
+[radiation picture goes here]
+
+There are three sources of radiation that the CubeSat will experience, making radiation the most dominant mode of heat transfer when compared to convection and conduction. Those sources of radiation are direct sunlight, sunlight reflected by the Earth (Albedo), and IR energy emitted from the Earth.
+
+The thermal radiation energy that falls on a surface is subject to one of three actions; absorption, reflection, and transmission [22]. They can each be represented as a fraction of the total radiation fallen on the surface and their resulting sum must equal to one. Therefore it is expressed as shown in Equation 5:
+
+[radiation picture 2 goes here]
+
+The CubeSat itself may also radiate thermal energy as a method of cooling. In order to take advantage of this, it is important to analyze the emissivity of different materials, and compare it to the purpose of the surface the material will represent. A material with a high emissivity (an ideal radiator has an emissivity of 1 and is called a black body), is very efficient at emitting thermal energy. Emissivity can be calculated using the Stefan - Boltzmann equation, as follows in Equation 6 [23]:
+
+[stefan-boltzmann equation goes here]
+
+J=Energy radiated per unit area of a black body per unit time [Jm-2s-1]
+=Stefan-Boltzmann Constant [5.67x10-8 Js-1m-2K-4]
+T=Absolute temperature [K]
+
+The total energy absorbed by the surface can be determined using the cosine law, as follows in Equation 7:
+
+[cosine law eqn goes here]
+
+Qa = power absorbed [W]
+So = Solar Constant [1367 Wm-2]
+ = Absorptivity
+ = Angle of incidence
+
+#### Thermal Devices
+##### Thermistors
+A thermistor, or Thermally Sensitive Resistor (their original name) are semiconductors in which the resistance of the material changes with temperature. They have many uses, however their primary application is as a temperature sensor. There are two types of thermistor, Negative Temperature Coefficient (NTC) and Positive Temperature Coefficient (PTC). NTC thermistors are used as temperature sensors and as such will be employed on the CubeSat Opportunity. Thermistors can be made of various materials, each with different benefits and drawbacks. An example of a copper wire thermistor is presented below, in Fig. 10. They also have coatings such as glass or epoxy, which are used as a shield from humidity, corrosion and physical damage [25]. The resistance of the thermistor is what determines the effective temperature range that it can sense, typically +/- 50 degree Celsius [26]. For this reason, it can be beneficial to have various thermistor types for the temperate ranges experienced in space.
+
+[thermistor image goes here]
+
+Other temperature measuring devices include resistance temperature detectors (RTD’s) and integrated circuits, however these are more expensive and less sensitive and stable. Due to the effectiveness of thermistors, their consistent use on other CubeSat’s, and their low cost, no other temperature measuring devices will be evaluated in detail.
+
+##### Heat Pipes
+The function of a heat pipe is a passive liquid-vapor cycle influenced by a capillary pressure force. The construction of a heat pipe consists of a casing, a wick structure, and contains a saturated liquid and its vapor. When heat is applied to one end of a heat pipe that end becomes the evaporator and the other end in turn becomes the condenser. The saturated liquid vaporizes at the evaporator and leads to a decrease in pressure for the remaining liquid and an increase in vapor pressure at the evaporator. The increase in pressure causes the vapor to travel towards the condenser where it then drops in temperature and becomes a saturated liquid again. The saturated liquid is then moved from the condenser back towards the evaporator through the wick structure and the cycle is completed [27].
+The casing is usually a highly conductive metal such as copper or aluminum. The working fluids most commonly used for heat pipes are water, ammonia, and methanol as these three have the highest heat flux densities. Certain working fluids are more beneficial than others for certain applications. To elaborate, water has a freezing point of 0 Celsius and therefore wouldn’t work for temperatures lower than that. However ammonia can be used for temperatures as low as -70 Celsius [27]. Heat pipes also come in different types such as axial grooved, meshed, and sintered cross-sections, presented in Fig. 11, below. The axial grooved design has been shown to be more reliable and efficient than the other two based on the concept of increased surface area for conduction to take place. Heat pipes are also very functional due to their ability to be shaped and formed to any configuration to fit the available space which is a key benefit for CubeSats.
+
+[heat pipe picture goes here]
+
+##### Thermal Storage Unit
+A thermal storage unit is a phase change material enclosed in a casing. The phase change material cycles between solid and liquid phase. When the temperature of the material is increased it begins to melt and absorb heat energy. When the temperature starts to drop the material begins to solidify again and releases energy to the surroundings. This cycle repeats as the temperature increases and decreases. The thermal storage unit can act as a sink or source, and as such it must be connected to any sinks or sources that require a storage unit by a thermal strap (discussed later in this section).
+
+##### Electric Heater
+A thermal device that converts electrical energy to heat. A standard electric heater used for CubeSats consists of a foil element (typically copper or another highly conductive element) covered with a thin film of Kapton, as seen below in Fig. 12. Current is run through the element and converted to heat energy that can be transferred to components through thermal straps. Electric heaters are often used in conjunction with temperature sensors to keep battery temperatures in the operating range [28]. They are great for precise temperature control.
+
+[electric heater picture here]
+
+##### Thermal Straps
+Thermal straps are a simple, tidy and effective way to connect heat sources to heat sinks, allowing thermal energy to be transferred via conduction in a controlled manner [20]. Today’s thermal straps are often manufactured to be flexible braids or foil, allowing ease of implementation [29]. The most common materials used for thermal straps are copper and aluminum, however some manufacturers offer more uncommon materials such as carbon, graphite fibre and graphene. Examples of thermal straps made of copper, aluminum and graphene foils are presented in Fig. 13, below. Thermal straps have a conductivity range from 225 W/m.K for aluminum, up to 3500 W/m.K for graphene [30]. Due to their passive nature,
+they can be any size, which makes them a good thermal control for CubeSats, where space is limited.
+
+_________________________________
 ## Structural Design
 
 ### Structure 
