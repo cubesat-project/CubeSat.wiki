@@ -22,6 +22,6 @@ The Preliminary Design Review (PDR) will be hosted at Western University on 10-1
 # PDR 
 * PDR PowerPoint Presentation
 
-# PDR Documentation for CSA (PDR + 2 Weeks)
+# PDR Documentation for CSA (PDR + 3 Weeks)
 * Revised draft BOM
 * Revised draft SDP
