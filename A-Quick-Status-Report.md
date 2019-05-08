@@ -10,6 +10,7 @@
 1. Apply for licenses
 2. Apply for waiver
 3. Organize requirements review
+4. Organize Preliminary Design Review
 
 # Near Term Programmatic Activities
 1. CubeSat club
@@ -17,13 +18,13 @@
 
 # Current CubeSat Schedule
 
-## Preliminary Design Definition 
+## Preliminary Design Definition
 * Summer of CubeSat Preliminary Definition Completion **Summer 2019**
-* Requirements Review with McMaster and York
+* Requirements Review with McMaster and York **Summer 2019**
 * Preliminary Design Review October 10-11
 * Western / Nunavut Arctic College Fall Workshop **TBC**
 
-## Detailed Design Definition 
+## Detailed Design Definition
 * CubeSat system detailed design study **Sep 2019 - Aug 2020**
 * Western CPSX Space Day Presentations **Apr 2020**
 * Summer of CubeSat Detailed Definition Completion **Summer 2020**
