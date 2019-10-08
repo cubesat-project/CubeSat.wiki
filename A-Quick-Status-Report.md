@@ -1,10 +1,6 @@
 # Near Term Technical Activities
-1. Define requirements
-2. Develop orbital analysis models
-3. Define interfaces
-4. Maintain system budgets
-5. Maintain configuration
-6. Develop Mission Operations Concept
+1. PDR RIDs
+2. Phase C Kick-Off
 
 # Near Term Management Activities
 1. Apply for licenses
@@ -16,11 +12,9 @@
 1. CubeSat club
 2. Outreach
 
-# Current CubeSat Schedule
+# Current Ukpik-1 Schedule
 
 ## Preliminary Design Definition
-* Summer of CubeSat Preliminary Definition Completion **Summer 2019**
-* Requirements Review with McMaster and York **Summer 2019**
 * Preliminary Design Review October 10-11
 * Western / Nunavut Arctic College Fall Workshop **TBC**
 
@@ -39,4 +33,4 @@
 ## Operations
 * Operations Training **Following Delivery**
 * Nominal Spaceflight Operations **TBD Following Launch**
-* Western / Nunavut Arctic College Operations Workshop **TBD**
+* Ukpik-1 Operations Workshop **TBD**
