@@ -1,4 +1,4 @@
-The CubeSat Project is currently in its **Preliminary Design Phase**. The Preliminary Design Phase featured two parallel system designs, _Spirit_ and _Opportunity_, that were traded off in May 2019. _Opportunity_ was selected to proceed forward towards the preliminary design review. The current focus of work is completing a preliminary design ahead of the PDR on 10 October 2019.
+The CubeSat Project is currently in its **Preliminary Design Phase**. The Preliminary Design Phase featured two parallel system designs, _Spirit_ and _Opportunity_, that were traded off in May 2019. _Opportunity_ was selected to proceed forward towards the preliminary design review. The current focus of work is completing a preliminary design of _Ukpik-1_ ahead of the PDR on 10 October 2019.
 
 ***
 # Project Members
