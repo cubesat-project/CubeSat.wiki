@@ -5,8 +5,6 @@
 # Near Term Management Activities
 1. Apply for licenses
 2. Apply for waiver
-3. Organize requirements review
-4. Organize Preliminary Design Review
 
 # Near Term Programmatic Activities
 1. CubeSat club
