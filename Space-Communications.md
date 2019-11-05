@@ -31,11 +31,6 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
     <td>dBm</td>
   </tr>
   <tr>
-    <td>Total transmission line losses</td>
-    <td>0.40</td>
-    <td>dB</td>
-  </tr>
-  <tr>
     <td>Antenna Gain</td>
     <td>13.3</td>
     <td>dBi</td>
@@ -49,16 +44,6 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
     <th colspan="3">Uplink Path Losses</th>
   </tr>
   <tr>
-    <td>GS antenna pointing losses</td>
-    <td>0.30</td>
-    <td>dB</td>
-  </tr>
-  <tr>
-    <td>GS-to-Sat. antenna polarization losses</td>
-    <td>0.23</td>
-    <td>dB</td>
-  </tr>
-  <tr>
     <td>Path losses</td>
     <td>150.50</td>
     <td>dB</td>
@@ -66,16 +51,6 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
   <tr>
     <td>Atmospheric losses</td>
     <td>1.862453476</td>
-    <td>dB</td>
-  </tr>
-  <tr>
-    <td>Ionospheric Losses</td>
-    <td>0.5</td>
-    <td>dB</td>
-  </tr>
-  <tr>
-    <td>Rain Losses</td>
-    <td>0.00</td>
     <td>dB</td>
   </tr>
   <tr>
@@ -87,19 +62,9 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
     <th colspan="3">Satellite (SNR Method)</th>
   </tr>
   <tr>
-    <td>Satellite antenna pointing loss</td>
-    <td>0.30</td>
-    <td>dB</td>
-  </tr>
-  <tr>
     <td>Satellite antenna gain</td>
     <td>1.5</td>
     <td>dBi</td>
-  </tr>
-  <tr>
-    <td>Satellite total T.L losses</td>
-    <td>0.4</td>
-    <td>dB</td>
   </tr>
   <tr>
     <td>Satellite effective noise temperature</td>
@@ -112,19 +77,9 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
     <td>dB/K</td>
   </tr>
   <tr>
-    <td>Signal Power at satellite LNA Input</td>
-    <td>-139.69</td>
-    <td>dBW</td>
-  </tr>
-  <tr>
     <td>Satellite Receiver Bandwidth</td>
-    <td>25000</td>
-    <td>Hz</td>
-  </tr>
-  <tr>
-    <td>Satellite Receiver Noise Power</td>
-    <td>-159.40</td>
-    <td>dBW</td>
+    <td>25</td>
+    <td>KHz</td>
   </tr>
   <tr>
     <td>Signal-to-Noise Power Ratio at G.S. Rcvr:</td>
@@ -145,19 +100,9 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
     <th colspan="3">Satellite (Eb/No Method)</th>
   </tr>
   <tr>
-    <td>Satellite antenna pointing loss</td>
-    <td>0.30</td>
-    <td>dB</td>
-  </tr>
-  <tr>
     <td>Satellite antenna gain</td>
     <td>1.5</td>
     <td>dBi</td>
-  </tr>
-  <tr>
-    <td>Satellite total transmission line loss</td>
-    <td>0.20</td>
-    <td>dB</td>
   </tr>
   <tr>
     <td>Satellite effective noise temperature</td>
@@ -168,26 +113,6 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
     <td>Satellite figure of merit (G/T)</td>
     <td>-23.92</td>
     <td>dB/K</td>
-  </tr>
-  <tr>
-    <td>Satellite signal-to-noise power density (S/No)</td>
-    <td>63.89</td>
-    <td>dBHz</td>
-  </tr>
-  <tr>
-    <td>System desired data rate</td>
-    <td>9600</td>
-    <td>bps</td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>39.82</td>
-    <td>dBHz</td>
-  </tr>
-  <tr>
-    <td>Telemetry system Eb/No for the downlink</td>
-    <td>24.07</td>
-    <td>dB</td>
   </tr>
   <tr>
     <td>System allowed BER</td>
@@ -206,11 +131,6 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
   </tr>
   <tr>
     <th colspan="3">Data Rates</th>
-  </tr>
-  <tr>
-    <td>Theoretical channel capacity</td>
-    <td>87025.90</td>
-    <td>bps</td>
   </tr>
   <tr>
     <td>Actual data rate</td>
