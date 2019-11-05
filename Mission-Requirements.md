@@ -243,5 +243,8 @@
   </tr>
 </table>
 
-# Children Requirements Page
+# Children Requirements
 [System Requirements](https://github.com/cubesat-project/CubeSat/wiki/System-Requirements)
+
+# Requirements Document
+[Rev 0](https://github.com/cubesat-project/CubeSat/blob/master/Systems/Requirements/Requirements_WAC_Rev0.xlsx)
