@@ -1,4 +1,4 @@
-Information on the Electrical Power System for Opportunity
+1. 1. Information on the Electrical Power System for Opportunity
 # Budget
 
 * Nominal
