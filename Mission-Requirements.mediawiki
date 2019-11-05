@@ -6,11 +6,11 @@
 **May:** Denotes a goal requirement 
 
 {| class="wikitable"
-| Mission Requirements ||  ||  || 
+!colspan="6"| Mission Requirements  
 |-
-| Programmatic Requirements  ||  ||  || 
+!colspan="6"| Programmatic Requirements 
 |-
-| Requirement # || Requirement  || Parent Req ID || Verification Strategy
+| Requirement Number || Requirement  || Parent Req ID || Verification Strategy
 |-
 | MR-PR01 || The CubeSat program shall provide experiential learning opportunities in spacecraft systems throughout the project life || N/A || Training workshops, webinars, industry exert advising
 |-
@@ -30,7 +30,7 @@
 |-
 | MR-PR09 || The CubeSat program shall facilitate student engagement with the Nunavut Arctic College on the CubeSat project || N/A || Nunavut Arctic College (NAC) CubeSat naming,  NAC local workshops, NAC students participating in operations
 |-
-| Science and Outreach Requirements  ||  || N/A || 
+!colspan="6"| Science and Outreach Requirements  
 |-
 | MR-SC01 || The CubeSat shall integrate an immersive VR camera as a primary science and outreach payload || N/A || By design, by inspection
 |-
@@ -58,7 +58,7 @@
 |-
 | MR-SC13 || The CubeSat may image the atmosphere as a goal || N/A || By design, by inspection
 |-
-| Operational Requirements ||  ||  || 
+!colspan="6"| Operational Requirements
 |-
 | MR-OP01 || The CubeSat must operate in a Low Earth Orbit as determined by the launch provider || N/A || By design, inspection, and review
 |-
@@ -88,3 +88,4 @@
 |-
 | MR-OP14 || The CubeSat shall log telemetry for mission operators || N/A || By design, inspection, and review
 |}
+
