@@ -478,5 +478,8 @@
 </table>
 
 # Parent Requirements Page
-[Mission Requirements](https://github.com/cubesat-project/CubeSat/wiki/Mission-Requirements/_edit)ts
+[Mission Requirements](https://github.com/cubesat-project/CubeSat/wiki/Mission-Requirements)
+
+# Children Requirements Page
+
 
