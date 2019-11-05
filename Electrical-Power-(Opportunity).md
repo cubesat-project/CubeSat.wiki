@@ -7,14 +7,58 @@ Subsystem | Component | Power [mW] | Time [h] | Energy [mWh]
 -----|------|-----|-----|-----
 COMMS | Transceiver | 82.5 | 0.85 | 70 |
 C&DH | OB  | 700 | 0.85 | 594 |
-ADCS | Magnetorquer x3 | 600 | 0.85 | 0.85 | 509 |
+ADCS | Magnetorquer x3 | 600 | 0.85 | 509 |
 ADCS | Gyroscope x3 | 12 | 0.85 | 10 |
 Payload | Camera x2  | 3000 | 0.00 | 0 |
 Power | EPS | 75 | 0.85 | 64 |
 Power | Solar Panels (Production) | 5631 | 0.85 | 4786.35 |
-| | |**Consumed** | 1247
-| | |**Produced** | 3350
-       
+| | | |**Consumed** | 1247
+| | | |**Produced** | 3350
+
+* Transmitting
+
+Subsystem | Component | Power [mW] | Time [h] | Energy [mWh] 
+-----|------|-----|-----|-----
+COMMS | Transceiver | 1362 | 0.15 | 172.5 |
+C&DH | OB  | 700 | 0.15 | 105 |
+ADCS | Magnetorquer x3 | 600 | 0.15 | 90 |
+ADCS | Gyroscope x3 | 12 | 0.15 | 1.8 |
+Payload | Camera x2  | 3000 | 0.00 | 0 |
+Power | EPS | 75 | 0.15 | 11 |
+Power | Solar Panels (Production) | 5631 | 0.15 | 591.3 |
+| | | |**Consumed** | 380
+| | | |**Produced** | 413
+
+* Imaging
+
+Subsystem | Component | Power [mW] | Time [h] | Energy [mWh] 
+-----|------|-----|-----|-----
+COMMS | Transceiver | 82.5 | 0.001 | 0.0825 |
+C&DH | OB  | 700 | 0.001 | 0.7 |
+ADCS | Magnetorquer x3 | 600 | 0.001 | 0.6 |
+ADCS | Gyroscope x3 | 12 | 0.001 | 0.012 |
+Payload | Camera x2  | 3000 | 0.001 | 3 |
+Power | EPS | 75 | 0.001 | 0.075 |
+Power | Solar Panels (Production) | 5631 | 0.001 | 5.631 |
+| | | |**Consumed** | 4.47
+| | | |**Produced** | 3.94
+
+* Eclipse
+
+Subsystem | Component | Power [mW] | Time [h] | Energy [mWh] 
+-----|------|-----|-----|-----
+COMMS | Transceiver | 82.5 | 0.35 | 28.8 |
+C&DH | OB  | 700 | 0.35 | 245 |
+ADCS | Magnetorquer x3 | 600 | 0.35 | 210 |
+ADCS | Gyroscope x3 | 12 | 0.35 | 4.2 |
+Payload | Camera x2  | 3000 | 0.00 | 0 |
+Power | EPS | 75 | 0.35 | 26 |
+Power | Solar Panels (Production) | 5631 | 0.00 | 0 |
+| | | |**Consumed** | 514
+| | | |**Produced** | 0
+
+
+
 # Current Status
 * [Power Model](https://github.com/cubesat-project/CubeSat/tree/master/EPS%20--%20Opportunity) is being iterated
 * [Power Budget](https://github.com/cubesat-project/CubeSat/tree/master/EPS%20--%20Opportunity) iterations being made as new data is sent in 
