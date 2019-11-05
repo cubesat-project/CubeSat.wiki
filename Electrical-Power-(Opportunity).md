@@ -78,7 +78,7 @@ Power | Solar Panels (Production) | 5631 | 0.00 | 0 |
 * Size: 86.2 x 98 mm 
 
 ## EPS Board (PCB and Battery)
-[**[EPS Board](https://cdn4.endurosat.com/modules-datasheets/EPS_User_Manual_Rev1.2.pdf?fbclid=IwAR16ief9wC0X8B3IGDzNao46ZtdYAXD_1In4VRBQMbXZvTFkPfq9X5uXR7U) Specifications**]
+[**[EPS Board](https://www.endurosat.com/cubesat-store/cubesat-power-modules/eps-power-module-i-plus/) Specifications**]
 
 ### General Info
 * Mass: 198 g (including one battery pack – 278 g including two battery packs)
