@@ -81,11 +81,11 @@ Power | Solar Panels (Production) | 5631 | 0.00 | 0 |
 [**[EPS Board](https://www.endurosat.com/cubesat-store/cubesat-power-modules/eps-power-module-i-plus/) Specifications**]
 
 ### General Info
-* Mass: 198 g (including one battery pack – 278 g including two battery packs)
+* Mass: 208 g (including one battery pack – 292 g including two battery packs)
 * Temperature limits: -40 C to 150 C
-* Battery: 10.4 Wh (for one battery pack) 
+* Battery: 10.2 Wh (for one battery pack) 
 * Bus Voltage: 3.3 or 5 V
-* Size: 90.2 x 95.9 x 21.2 mm 
+* Size: 91.5 x 95.9 x 21.2 mm 
 
 ***
 
