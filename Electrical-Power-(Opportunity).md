@@ -1,7 +1,8 @@
 Information on the Electrical Power System for Opportunity
 # Budget
-
-Subsystem | Component | Power [mW]
+|Nominal|
+|----------------------------------------------------------|
+Subsystem | Component | Power [mW] | Time [h] | Energy [mWh] 
 ----|------|----
 foo | foo  | foo
 bar | bar  | bar
