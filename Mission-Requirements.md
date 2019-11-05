@@ -242,3 +242,6 @@
     <td class="tg-0pky">By design, inspection, and review</td>
   </tr>
 </table>
+
+# Children Requirements Page
+[System Requirements](https://github.com/cubesat-project/CubeSat/wiki/System-Requirements)
