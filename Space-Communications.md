@@ -272,6 +272,25 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
   </tr>
 </table>
 
+# Communication Protocol 
+## AX.25 
+* Modulo 8
+* 7 frames of information before an acknowledge is required 
+* Information per packet: 776 bits (84.35%) 
+* Overhead: 144 bits (15.65%) 
+* Network Protocol --> not implemented 
+
+## Frame Structure
+![Packet Structure](https://d3jh33bzyw1wep.cloudfront.net/s3/W1siZiIsIjIwMTkvMDEvMjQvMTUvMTAvMTQvODgzL2NvZGUxLlBORyJdXQ)
+
+n = 97 for Endurosat Transceiver
+
+## Transmit / Receive Diagrams 
+### Video Aquisition 
+
+
+### Firmware update 
+
 # Equipment
 [Antenna](https://gomspace.com/shop/subsystems/communication-systems/nanocom-ant430.aspx)
 
