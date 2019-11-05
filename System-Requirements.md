@@ -479,7 +479,15 @@
 
 # Parent Requirements Page
 [Mission Requirements](https://github.com/cubesat-project/CubeSat/wiki/Mission-Requirements)
-
 # Children Requirements Page
-
+## Space Segment
+[Structural Requirements](https://github.com/cubesat-project/CubeSat/wiki/Subsystem-Requirements#structural)
+[Thermal](https://github.com/cubesat-project/CubeSat/wiki/Subsystem-Requirements#thermal)
+[Attitude Determination and Control](https://github.com/cubesat-project/CubeSat/wiki/Subsystem-Requirements#attitude-determination-and-control)
+[On Board Data Handling](https://github.com/cubesat-project/CubeSat/wiki/Subsystem-Requirements#on-board-data-handling)
+[Communication](https://github.com/cubesat-project/CubeSat/wiki/Subsystem-Requirements#communications)
+[Payload](https://github.com/cubesat-project/CubeSat/wiki/Subsystem-Requirements#payload)
+[Power](https://github.com/cubesat-project/CubeSat/wiki/Subsystem-Requirements#power)
+## Ground Segment
+[Ground Station](https://github.com/cubesat-project/CubeSat/wiki/Subsystem-Requirements#ground-station)
 
