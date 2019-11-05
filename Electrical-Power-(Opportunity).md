@@ -8,10 +8,9 @@ Subsystem | Component | Power [mW] | Time [h] | Energy [mWh]
 COMMS | Transceiver | foo |
 C&DH | OB  | bar |
 ADCS | Magnetorquer x3 | baz |
-     | Gyroscope |
 Payload | Camera x2  | baz |
 Powwer | EPS | baz |
-       | Solar Panels (Production) |
+       
 # Current Status
 * [Power Model](https://github.com/cubesat-project/CubeSat/tree/master/EPS%20--%20Opportunity) is being iterated
 * [Power Budget](https://github.com/cubesat-project/CubeSat/tree/master/EPS%20--%20Opportunity) iterations being made as new data is sent in 
