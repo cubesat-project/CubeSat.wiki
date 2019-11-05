@@ -79,6 +79,8 @@
   </tr>
 </table>
 
+[Structural Page](https://github.com/cubesat-project/CubeSat/wiki/Structures-and-Thermal)
+
 ## Thermal
 <table>
   <tr>
@@ -134,6 +136,8 @@
   </tr>
 </table>
 
+[Thermal Page](https://github.com/cubesat-project/CubeSat/wiki/Structures-and-Thermal)
+
 ## Attitude Determination and Control
 <table>
   <tr>
@@ -188,6 +192,8 @@
     <td>By design, by review, by inspection</td>
   </tr>
 </table>
+
+[ADCS Page](https://github.com/cubesat-project/CubeSat/wiki/Attitude-Determination-and-Control)
 
 ## On Board Data Handling  
 <table>
@@ -298,6 +304,8 @@
   </tr>
 </table>
 
+[OBDH Page](https://github.com/cubesat-project/CubeSat/wiki/Onboard-Data-Handling)
+
 ## Communications 
 <table>
   <tr>
@@ -365,6 +373,8 @@
   </tr>
 </table>
 
+[Communications Page](https://github.com/cubesat-project/CubeSat/wiki/Space-Communications)
+
 ## Payload 
 <table>
   <tr>
@@ -404,6 +414,8 @@
     <td>by design, by inspection, by review</td>
   </tr>
 </table>
+
+[Payload Page](https://github.com/cubesat-project/CubeSat/wiki/Canadensys-VR-Camera)
 
 ## Power 
 <table>
@@ -460,6 +472,8 @@
   </tr>
 </table>
 
+[Power Page](https://github.com/cubesat-project/CubeSat/wiki/Electrical-Power)
+
 # Ground Segment
 ## Ground Station
 <table>
@@ -509,6 +523,8 @@
     <td></td>
   </tr>
 </table>
+
+[Groundstation Page](https://github.com/cubesat-project/CubeSat/wiki/Ground-Station)
 
 # Parent Requirements 
 [System Requirements](https://github.com/cubesat-project/CubeSat/wiki/System-Requirements#system-requirements)
