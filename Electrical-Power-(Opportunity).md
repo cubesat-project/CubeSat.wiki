@@ -12,6 +12,8 @@ ADCS | Gyroscope x3 | 12 | 0.85 | 10 |
 Payload | Camera x2  | 3000 | 0.00 | 0 |
 Power | EPS | 75 | 0.85 | 64 |
 Power | Solar Panels (Production) | 5631 | 0.85 | 4786.35 |
+**Consumed** | 1247
+**Produced** | 3350
        
 # Current Status
 * [Power Model](https://github.com/cubesat-project/CubeSat/tree/master/EPS%20--%20Opportunity) is being iterated
