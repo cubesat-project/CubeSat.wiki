@@ -1,4 +1,5 @@
 Information on the Electrical Power System for Opportunity
+# Budget
 
 # Current Status
 * [Power Model](https://github.com/cubesat-project/CubeSat/tree/master/EPS%20--%20Opportunity) is being iterated
