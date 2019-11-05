@@ -16,8 +16,8 @@
 | MECH - Thermal | 50 | 20 | 60 |
 | MECH - Deploy | 25 | 20 | 30 |
 | ELEC - EPS w/ Battery | 292 | 10 | 321 |
-| ELEC - Solar Panels | 388| ~14 | 441 |
+| ELEC - Solar Panels | 268| ~14 | 309 |
 | ELEC - Custom Boards| 352| ~17 | 409 |
 | ADCS | 110 | ~20 | 131.5 |
-| **TOTAL** | **2967** | **~15** | **3410** | 
+| **TOTAL** | **2847** | **~15** | **3278** | 
 
