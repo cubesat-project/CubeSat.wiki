@@ -1,6 +1,12 @@
 Information on the Electrical Power System for Opportunity
 # Budget
 
+dog | bird | cat
+----|------|----
+foo | foo  | foo
+bar | bar  | bar
+baz | baz  | baz
+
 # Current Status
 * [Power Model](https://github.com/cubesat-project/CubeSat/tree/master/EPS%20--%20Opportunity) is being iterated
 * [Power Budget](https://github.com/cubesat-project/CubeSat/tree/master/EPS%20--%20Opportunity) iterations being made as new data is sent in 
