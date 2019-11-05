@@ -377,8 +377,6 @@ Nominal Antenna Deployment State:
 ### Other Information
 [Link to Antenna ](https://gomspace.com/shop/subsystems/communication-systems/nanocom-ant430.aspx)
 
-![CubeSat Antenna GOMspace](https://gomspace.com/Storage/cache/img/Storage/plugin_files/shop/productimages/21/d5b936bdd0cba85e980bf91fae405afd.png)
-
 ## Transceiver
 ### Specs
 * GMSK and FSK modulation 
@@ -393,5 +391,3 @@ Nominal Antenna Deployment State:
 
 ### Other
 [Link to Transceiver](https://www.endurosat.com/products/cubesat-uhf-transceiver-type-ii/)
-
-![CubeSat Transceiver Endurosat](https://www.endurosat.com/wp-content/uploads/2017/04/cubesat-UHF-Transceiver-II-endurosat-2-700x467.jpg)
