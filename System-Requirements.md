@@ -477,9 +477,9 @@
   </tr>
 </table>
 
-# Parent Requirements Page
+# Parent Requirements
 [Mission Requirements](https://github.com/cubesat-project/CubeSat/wiki/Mission-Requirements)
-# Children Requirements Page
+# Children Requirements
 ## Space Segment
 [Structural Requirements](https://github.com/cubesat-project/CubeSat/wiki/Subsystem-Requirements#structural)
 
@@ -498,3 +498,5 @@
 ## Ground Segment
 [Ground Station](https://github.com/cubesat-project/CubeSat/wiki/Subsystem-Requirements#ground-station)
 
+# Requirements Document
+[Rev 0](https://github.com/cubesat-project/CubeSat/blob/master/Systems/Requirements/Requirements_WAC_Rev0.xlsx)
