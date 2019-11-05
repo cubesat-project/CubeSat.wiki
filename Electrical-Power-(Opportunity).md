@@ -57,12 +57,6 @@ Power | Solar Panels (Production) | 5631 | 0.00 | 0 |
 | | | |**Consumed** | 514
 | | | |**Produced** | 0
 
-
-
-# Current Status
-* [Power Model](https://github.com/cubesat-project/CubeSat/tree/master/EPS%20--%20Opportunity) is being iterated
-* [Power Budget](https://github.com/cubesat-project/CubeSat/tree/master/EPS%20--%20Opportunity) iterations being made as new data is sent in 
-
 ***
 
 # Parts List
