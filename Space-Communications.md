@@ -285,17 +285,113 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
 
 n = 97 for Endurosat Transceiver
 
+## Health Monitoring Data
+* OBC time 
+* GPS coordinates 
+* Sun Sensor Voltage + Currents 
+* Battery voltages 
+* Temperature Sensors 
+* Solar Panel voltages 
+* Magnetorquer current/voltage sensor
+* Magnetic compass sensor 
+* More to be defined and added 
+
 ## Transmit / Receive Diagrams 
 ### Video Aquisition 
-
+![Video](https://github.com/cubesat-project/CubeSat/blob/master/Space%20Segment/COMM/COMM%20--%20NickSummer2019/Ax25%20Protocol/Ax25_DownlinkStrategy.png)
 
 ### Firmware update 
+![Firmware](https://github.com/cubesat-project/CubeSat/blob/master/Space%20Segment/COMM/COMM%20--%20NickSummer2019/Ax25%20Protocol/Ax25_UpdateFirmware.png)
 
 # Equipment
-[Antenna](https://gomspace.com/shop/subsystems/communication-systems/nanocom-ant430.aspx)
+## Antenna
+### Specs:
+* Frequency range = 435MHz +- 5MHz
+* LHCP Forwards, RHCP Backwards
+* Peak Gain from Datasheet = 1.6 dBi 
+* Input Impedance = 50 ohms
+* Weight = 30 g
+
+### Antenna Simulation: 
+<table>
+  <tr>
+    <th>Monopole Offset (Degrees)</th>
+    <th>Maximum Gain (dB)</th>
+  </tr>
+  <tr>
+    <td>0</td>
+    <td>3.9</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td>3.37</td>
+  </tr>
+  <tr>
+    <td>20</td>
+    <td>3.23</td>
+  </tr>
+  <tr>
+    <td>30</td>
+    <td>3.07</td>
+  </tr>
+  <tr>
+    <td>40</td>
+    <td>2.89</td>
+  </tr>
+  <tr>
+    <td>45</td>
+    <td>2.2</td>
+  </tr>
+  <tr>
+    <td>50</td>
+    <td>2.15</td>
+  </tr>
+  <tr>
+    <td>60</td>
+    <td>1.69</td>
+  </tr>
+  <tr>
+    <td>70</td>
+    <td>1.28</td>
+  </tr>
+  <tr>
+    <td>80</td>
+    <td>0.74</td>
+  </tr>
+  <tr>
+    <td>90</td>
+    <td>0.23</td>
+  </tr>
+</table>
+
+Nominal Antenna Deployment State:
+* Angle = 45 degrees
+
+### Radiation Pattern 3D Simulation
+![Antenna Deployed](https://github.com/cubesat-project/CubeSat/blob/master/Space%20Segment/COMM/COMM%20--%20NickSummer2019/CubeSat/AnsysSetup.png)
+
+![Rad 1](https://github.com/cubesat-project/CubeSat/blob/master/Space%20Segment/COMM/COMM%20--%20NickSummer2019/CubeSat/RadPattern1.png)
+
+![Rad 2](https://github.com/cubesat-project/CubeSat/blob/master/Space%20Segment/COMM/COMM%20--%20NickSummer2019/CubeSat/RadPattern2.png)
+
+### Other Information
+[Link to Antenna ](https://gomspace.com/shop/subsystems/communication-systems/nanocom-ant430.aspx)
 
 ![CubeSat Antenna GOMspace](https://gomspace.com/Storage/cache/img/Storage/plugin_files/shop/productimages/21/d5b936bdd0cba85e980bf91fae405afd.png)
 
-[Transceiver](https://www.endurosat.com/products/cubesat-uhf-transceiver-type-ii/)
+## Transceiver
+### Specs
+* GMSK and FSK modulation 
+* Data Rate capabilities: 1.2kbps - 19.2 kbps 
+* Half Duplex
+* Frequency Range: 430 - 440 MHz
+* Output Power: 1W 
+* Noise Figure: 1.5dB 
+
+### GMSK Bit Error Rate Vs. SNR Graph
+![BER vs SNR](https://github.com/cubesat-project/CubeSat/blob/master/Space%20Segment/COMM/COMM%20--%20NickSummer2019/GraphRecognition/BERvsSNR_GMSK.PNG)
+
+### Other
+[Link to Transceiver](https://www.endurosat.com/products/cubesat-uhf-transceiver-type-ii/)
 
 ![CubeSat Transceiver Endurosat](https://www.endurosat.com/wp-content/uploads/2017/04/cubesat-UHF-Transceiver-II-endurosat-2-700x467.jpg)
