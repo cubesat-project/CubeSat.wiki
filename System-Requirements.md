@@ -14,10 +14,10 @@
     <th colspan="4">Space Segment Requirements</th>
   </tr>
   <tr>
-    <td>Requirement #</td>
-    <td>Requirement</td>
-    <td>Parent Req ID</td>
-    <td>Verification Strategy</td>
+    <th>Requirement Number</th>
+    <th>Requirement</th>
+    <th>Parent Req ID</th>
+    <th>Verification Strategy</th>
   </tr>
   <tr>
     <td>SY-SS01</td>
