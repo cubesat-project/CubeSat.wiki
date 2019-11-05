@@ -20,7 +20,7 @@ The Preliminary Design Review (PDR) will be hosted at Western University on 10-1
 * Draft of PDR PowerPoint Presentation
 
 # PDR 
-* PDR PowerPoint Presentation
+* [PDR PowerPoint Presentation](https://github.com/cubesat-project/CubeSat/blob/master/Presentations/PDR_WAC_Rev3.pptx)
 
 # PDR Documentation for CSA (PDR + 3 Weeks)
 * Revised draft BOM
