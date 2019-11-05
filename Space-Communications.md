@@ -8,6 +8,7 @@ The goal of the CubeSat project is for Western Engineering students to gain expe
 Work on the Link Budget is currently being maintained in the Grounstation Segment in 2019/220.
 
 ## Power Management
+### Uplink Budget
 <table>
   <tr>
     <th colspan="3">Uplink Budget</th>
@@ -127,6 +128,138 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
   <tr>
     <td>System link margin</td>
     <td>10.17</td>
+    <td>dB</td>
+  </tr>
+  <tr>
+    <th colspan="3">Data Rates</th>
+  </tr>
+  <tr>
+    <td>Actual data rate</td>
+    <td>9600</td>
+    <td>bps</td>
+  </tr>
+</table>
+
+### Downlink Budget
+<table>
+  <tr>
+    <th colspan="3">Downlink Budget</th>
+  </tr>
+  <tr>
+    <th colspan="3">Satellite Power Output </th>
+  </tr>
+  <tr>
+    <td>Transmitter power output</td>
+    <td>1.00</td>
+    <td>W</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>0.00</td>
+    <td>dBW</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>30.00</td>
+    <td>dBm</td>
+  </tr>
+  <tr>
+    <td>Sat. antenna Gain</td>
+    <td>1.5</td>
+    <td>dBi</td>
+  </tr>
+  <tr>
+    <td>Effective isotropic radiated power (EIRP)</td>
+    <td>1.11</td>
+    <td>dBW</td>
+  </tr>
+  <tr>
+    <th colspan="3">Downlink Path</th>
+  </tr>
+  <tr>
+    <td>Free-Space Path losses</td>
+    <td>150.50</td>
+    <td>dB</td>
+  </tr>
+  <tr>
+    <td>Atmospheric losses</td>
+    <td>1.862453476</td>
+    <td>dB</td>
+  </tr>
+  <tr>
+    <td>Ionospheric Losses</td>
+    <td>0.5</td>
+    <td>dB</td>
+  </tr>
+  <tr>
+    <td>Isotropic signal level at GS</td>
+    <td>-152.28</td>
+    <td>dBW</td>
+  </tr>
+  <tr>
+    <th colspan="3">Ground Station (SNR Method)</th>
+  </tr>
+  <tr>
+    <td>GS antenna gain</td>
+    <td>13.30</td>
+    <td>dBi</td>
+  </tr>
+  <tr>
+    <td>GS receiver bandwidth</td>
+    <td>25</td>
+    <td>KHz</td>
+  </tr>
+  <tr>
+    <td>Received noise power at GS</td>
+    <td>-127.77</td>
+    <td>dBm</td>
+  </tr>
+  <tr>
+    <td>Actual signal-to-noise ratio</td>
+    <td>16.74</td>
+    <td>dB</td>
+  </tr>
+  <tr>
+    <td>Required signal-to-noise ratio</td>
+    <td>13.15</td>
+    <td>dB</td>
+  </tr>
+  <tr>
+    <td>System link margin</td>
+    <td>3.59</td>
+    <td>dB</td>
+  </tr>
+  <tr>
+    <th colspan="3">Ground Station (Eb/No Method)</th>
+  </tr>
+  <tr>
+    <td>GS antenna gain</td>
+    <td>13.3</td>
+    <td>dBi</td>
+  </tr>
+  <tr>
+    <td>GS effective noise temperature</td>
+    <td>490.25</td>
+    <td>K</td>
+  </tr>
+  <tr>
+    <td>GS figure of merit (G/T)</td>
+    <td>-14.45</td>
+    <td>dB/K</td>
+  </tr>
+  <tr>
+    <td>System allowed BER</td>
+    <td>1.00E-05</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Eb/No threshold</td>
+    <td>13.15</td>
+    <td>dB</td>
+  </tr>
+  <tr>
+    <td>System link margin</td>
+    <td>8.72</td>
     <td>dB</td>
   </tr>
   <tr>
