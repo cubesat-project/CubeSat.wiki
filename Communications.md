@@ -6,7 +6,9 @@ Project Objectives The objective for the CubeSat project is to design and do pre
 Our specific subsystem team goals are to ensure that we’re able to communicate the maximum amount of data from the satellite to the ground station. We must coordinate with the ground systems team to ensure that this goal can be accomplished. We will be in charge of designing the antenna and the transmitter circuit used to transmit and receive data from the ground station. We will also work with the onboard computer, and ground systems team in order to coordinate the encoding and modulation schemes used for communications. We will be sending housekeeping data, and data from the camera on the downlink and we will receive instructions from the ground station team on the uplink.
 
 Antenna selected: https://gomspace.com/shop/subsystems/communication-systems/nanocom-ant430.aspx
+
 ![CubeSat Antenna GOMspace](https://gomspace.com/Storage/cache/img/Storage/plugin_files/shop/productimages/21/d5b936bdd0cba85e980bf91fae405afd.png)
 
 Transceiver selected: https://www.endurosat.com/products/cubesat-uhf-transceiver-type-ii/
+
 ![CubeSat Transceiver Endurosat](https://www.endurosat.com/wp-content/uploads/2017/04/cubesat-UHF-Transceiver-II-endurosat-2-700x467.jpg)
