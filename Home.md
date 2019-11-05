@@ -37,4 +37,5 @@ The CubeSat Project is currently in its **Preliminary Design Phase**. The Prelim
 
 ex: MassBudget_WAC_Rev3.xlsx 
 
-_ Please Use Camel Case Notation_
+* WAC = Western nunavut Arctic college CubeSat project
+* Rev = revision 
