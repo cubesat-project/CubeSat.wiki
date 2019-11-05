@@ -1,7 +1,7 @@
 Information on the Electrical Power System for Opportunity
 # Budget
 
-dog | bird | cat
+Subsystem | Component | Power [mW]
 ----|------|----
 foo | foo  | foo
 bar | bar  | bar
