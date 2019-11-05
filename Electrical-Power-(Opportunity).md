@@ -5,13 +5,13 @@ Information on the Electrical Power System for Opportunity
 
 Subsystem | Component | Power [mW] | Time [h] | Energy [mWh] 
 -----|------|-----|-----|-----
-COMMS | Transceiver | foo |
-C&DH | OB  | bar |
-ADCS | Magnetorquer x3 | baz |
-ADCS | Gyroscope x3 | baz |
-Payload | Camera x2  | baz |
-Powwer | EPS | baz |
-Powwer | Solar Panels (Production) | baz |
+COMMS | Transceiver | 82.5 | 0.85 |
+C&DH | OB  | 700 | 0.85 |
+ADCS | Magnetorquer x3 | 600 | 0.85 |
+ADCS | Gyroscope x3 | 12 | 0.85 |
+Payload | Camera x2  | 3000 | 0.00 |
+Power | EPS | 75 | 0.85 |
+Power | Solar Panels (Production) | 5631 | 0.85 |
        
 # Current Status
 * [Power Model](https://github.com/cubesat-project/CubeSat/tree/master/EPS%20--%20Opportunity) is being iterated
