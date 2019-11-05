@@ -31,4 +31,10 @@ The CubeSat Project is currently in its **Preliminary Design Phase**. The Prelim
 * EE Capstone (Ground Station Electronics)
 * Mission Control Software development
 
+*** 
+# Documentation Format
+[Title]_WAC_Rev[Num].file
 
+ex: MassBudget_WAC_Rev3.xlsx 
+
+_ Please Use Camel Case Notation_
