@@ -14,10 +14,10 @@
     <th class="tg-c3ow" colspan="4">Programmatic Requirements</th>
   </tr>
   <tr>
-    <td class="tg-0pky">Requirement #</td>
-    <td class="tg-0pky">Requirement</td>
-    <td class="tg-0pky">Parent Req ID</td>
-    <td class="tg-0pky">Verification Strategy</td>
+    <th class="tg-0pky">Requirement Number</th>
+    <th class="tg-0pky">Requirement</th>
+    <th class="tg-0pky">Parent Req ID</th>
+    <th class="tg-0pky">Verification Strategy</th>
   </tr>
   <tr>
     <td class="tg-0pky">MR-PR01</td>
