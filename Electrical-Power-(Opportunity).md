@@ -2,6 +2,7 @@ Information on the Electrical Power System for Opportunity
 # Budget
 
 * Nominal
+
 Subsystem | Component | Power [mW] | Time [h] | Energy [mWh] 
 -----|------|-----|-----|-----
 foo | foo  | foo
