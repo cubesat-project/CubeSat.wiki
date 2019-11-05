@@ -60,10 +60,10 @@ Power | Solar Panels (Production) | 5631 | 0.00 | 0 |
 ***
 
 # Parts List
-## Solar Panels
-[**[Solar Panel](https://cdn5.endurosat.com/modules-datasheets/Solar-Panel_1U_User_Manual_Rev1_5.pdf?fbclid=IwAR1ou6TspWIHuNfzwL2b905v_pi7o193VKCsXUj6App899TBLMAUjISv73c) Specifications**]
+## Solar Panels (Will be custom made)
+[**[Solar Panel](https://cubesat-project.slack.com/files/UANT28LUQ/FPUTZP3B5/solar_panel_info_and_assembly.docx?origin_team=T3QQK2K6U) Info for custom building**]
 
-### General Info 
+### General Info (for bought panels, use as example)
 * Each panel has two solar cells on it, and a total of 16 cells will be used. Therefore, 8 panels will be used on the CubeSat. Of the 8 panels, 7 will be regular X/Y panels, and 1 will be X/Y RBF (it contains the release before flight pin) 
 * Power Generation: Each Panel can generate a maximum of 2.4 W. At best case, we would have 4 panels facing the sun at a 45o angle and this would generate 6.788 W
 * Weight: 44g (for X/Y Panel) 45 g (for X/Y RBF Panel) 
