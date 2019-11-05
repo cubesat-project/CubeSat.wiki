@@ -476,3 +476,7 @@
     <td>By design, by inspection</td>
   </tr>
 </table>
+
+# Parent Requirements Page
+[Mission Requirements](https://github.com/cubesat-project/CubeSat/wiki/Mission-Requirements/_edit)ts
+
