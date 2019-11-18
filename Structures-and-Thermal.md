@@ -4,7 +4,7 @@
 3. [Mechanical Constraints from Nanoracks](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#mechanical-constraints-from-nanoracks)
 4. [Things to Consider](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#things-to-consider)
 5. [Structural Design](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#structural-design)
-* Axes definition
+    * Axes definition
 6. [Manufacturing](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#manufacturing)
 7. [Assembly](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#assembly)
 8. [Gold Engraving](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#gold-engraving)
@@ -93,12 +93,14 @@
 ***
 
 ## **Mechanical Constraints from Nanoracks**
+The document outlining the constraints can be found [here](http://nanoracks.com/wp-content/uploads/NanoRacks-CubeSat-Deployer-NRCSD-Interface-Definition-Document.pdf).
 * Maximum length: 227 mm
 * Maximum mass: 3.60 kg
 * There must be deployment switches that are either plunger type on the negative z face of the rails, or roller/lever type embedded in the rails
 * The CubeSat shall withstand a 1200N force across all rail ends in the Z-axis
 * The remove before flight (RBF) pin must be accessible from the positive y face of the deployer. 
 * The CubeSat will be launched from a NRCSD, and must have an XYZ coordinate system that matches that of the NRCSD. The positive Z-face of the CubeSat will enter the NRCSD first.
+![NRCSD Coordinate System](https://www.google.com/imgres?imgurl=https%3A%2F%2Fdirectory.eoportal.org%2Fdocuments%2F163813%2F513727%2FCubeSatDeployers_Auto3.jpeg&imgrefurl=https%3A%2F%2Fdirectory.eoportal.org%2Fweb%2Feoportal%2Fsatellite-missions%2Fc-missions%2Fcubesat-concept&docid=dFx0Id3hDynTtM&tbnid=xWkIa33LkG0hpM%3A&vet=10ahUKEwjlmM7En_TlAhVTqJ4KHTnCAKIQMwhPKA4wDg..i&w=457&h=349&bih=754&biw=1536&q=NRCSD%20Coordinate%20System&ved=0ahUKEwjlmM7En_TlAhVTqJ4KHTnCAKIQMwhPKA4wDg&iact=mrc&uact=8)
 * The CubeSat shall withstand a deployment velocity of 0.5 to 2 m/s upon ejection from the NRCSD, and a tipoff rate of up to 5 deg./sec/axis.
 * The CubeSat will have a center of mass that is within the following range relative to its geometric center: ±2mm in the X- and Y-direction, ±4mm in the Z-direction.
 * The CubeSat will have continuous rails in each of its four corners running along the Z-axis. These will be the only interface with the NRCSD. 
@@ -134,7 +136,8 @@
 | Cover Plates       | Milling                             | They cannot be laser cut due to the different  depths. They should not be hard to mill, just  some what time consuming. This will also  probably be somewhat expensive. - Maybe 3D printing: look into cost and if it is allowed in space. Be sure to consider that  the entire load from the deployer will be on  the rail ends. |
 | Solar Panel Plated | Laser cut                           | *Note: Design is not complete so this may change                                                                                                                                                                                                                                                                                  |
 ## Assembly
-
+1. Ensure all components are present
+2. 
 ## Gold Engraving
 * space allocated for the engraving is 55 mm x 55 mm x 5 mm
 * The interface with the engraving plate is going to be M3 button head bolts – the length of which will be determined after the height of the engraving is confirmed. Ideally 4 of them, one in each corner.
