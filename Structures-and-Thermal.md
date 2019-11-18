@@ -106,7 +106,7 @@ The document outlining the constraints can be found [here](http://nanoracks.com/
 * The CubeSat will have a center of mass that is within the following range relative to its geometric center: ±2mm in the X- and Y-direction, ±4mm in the Z-direction.
 * The CubeSat will have continuous rails in each of its four corners running along the Z-axis. These will be the only interface with the NRCSD. 
 
-#### **The rails are designed to meet the following specifications:**
+#### **The rails must meet the following specifications:**
 * The rails will have a width of 6mm
 * Rounded edges with a radius of 0.5mm ± 0.1mm
 * 2U length of 227mm. 
