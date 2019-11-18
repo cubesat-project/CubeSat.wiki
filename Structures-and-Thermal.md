@@ -100,7 +100,9 @@ The document outlining the constraints can be found [here](http://nanoracks.com/
 * The CubeSat shall withstand a 1200N force across all rail ends in the Z-axis
 * The remove before flight (RBF) pin must be accessible from the positive y face of the deployer. 
 * The CubeSat will be launched from a NRCSD, and must have an XYZ coordinate system that matches that of the NRCSD. The positive Z-face of the CubeSat will enter the NRCSD first.
-![NRCSD Coordinate System](https://www.google.com/imgres?imgurl=https%3A%2F%2Fdirectory.eoportal.org%2Fdocuments%2F163813%2F513727%2FCubeSatDeployers_Auto3.jpeg&imgrefurl=https%3A%2F%2Fdirectory.eoportal.org%2Fweb%2Feoportal%2Fsatellite-missions%2Fc-missions%2Fcubesat-concept&docid=dFx0Id3hDynTtM&tbnid=xWkIa33LkG0hpM%3A&vet=10ahUKEwjlmM7En_TlAhVTqJ4KHTnCAKIQMwhPKA4wDg..i&w=457&h=349&bih=754&biw=1536&q=NRCSD%20Coordinate%20System&ved=0ahUKEwjlmM7En_TlAhVTqJ4KHTnCAKIQMwhPKA4wDg&iact=mrc&uact=8)
+
+![NRCSD Coordinate System](https://directory.eoportal.org/documents/163813/513727/CubeSatDeployers_Auto3.jpeg)
+
 * The CubeSat shall withstand a deployment velocity of 0.5 to 2 m/s upon ejection from the NRCSD, and a tipoff rate of up to 5 deg./sec/axis.
 * The CubeSat will have a center of mass that is within the following range relative to its geometric center: ±2mm in the X- and Y-direction, ±4mm in the Z-direction.
 * The CubeSat will have continuous rails in each of its four corners running along the Z-axis. These will be the only interface with the NRCSD. 
