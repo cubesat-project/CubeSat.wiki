@@ -4,7 +4,6 @@
 3. [Mechanical Constraints from Nanoracks](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#mechanical-constraints-from-nanoracks)
 4. [Things to Consider](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#things-to-consider)
 5. [Structural Design](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#structural-design)
-    * Axes definition
 6. [Manufacturing](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#manufacturing)
 7. [Assembly](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#assembly)
 8. [Gold Engraving](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#gold-engraving)
@@ -16,7 +15,7 @@
 * Remove unnecessary ADCS components from structural model (photodiodes and GPS)
 * Add tuna can at end opposite to antenna 
 * Add solar panel model to structural model
-
+* Update axes in Solidworks model to match NRCSD requirements 
 ***
 
 ## **Requirements**
@@ -99,7 +98,7 @@ The document outlining the constraints can be found [here](http://nanoracks.com/
 * There must be deployment switches that are either plunger type on the negative z face of the rails, or roller/lever type embedded in the rails
 * The CubeSat shall withstand a 1200N force across all rail ends in the Z-axis
 * The remove before flight (RBF) pin must be accessible from the positive y face of the deployer. 
-* The CubeSat will be launched from a NRCSD, and must have an XYZ coordinate system that matches that of the NRCSD. The positive Z-face of the CubeSat will enter the NRCSD first.
+* The CubeSat will be launched from a NRCSD, and must have an XYZ coordinate system that matches that of the NRCSD shown below. The positive Z-face of the CubeSat will enter the NRCSD first.
 
 ![NRCSD Coordinate System](https://directory.eoportal.org/documents/163813/513727/CubeSatDeployers_Auto3.jpeg)
 
@@ -130,6 +129,7 @@ The document outlining the constraints can be found [here](http://nanoracks.com/
 
 ## Structural Design
 
+
 ## Manufacturing
 |      Component     |         Manufacturing Method        |                                                                                                                                                               Reason                                                                                                                                                              |
 |:------------------:|:-----------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
@@ -138,10 +138,68 @@ The document outlining the constraints can be found [here](http://nanoracks.com/
 | Cover Plates       | Milling                             | They cannot be laser cut due to the different  depths. They should not be hard to mill, just  some what time consuming. This will also  probably be somewhat expensive. - Maybe 3D printing: look into cost and if it is allowed in space. Be sure to consider that  the entire load from the deployer will be on  the rail ends. |
 | Solar Panel Plated | Laser cut                           | *Note: Design is not complete so this may change                                                                                                                                                                                                                                                                                  |
 ## Assembly
+**Note:** for all steps use epoxy when inserting bolts to hold bolts in place 
+
+**Steps**
 1. Ensure all components are present
-2. 
+2. Insert all helicoils. These will be inserted into: 
+    1.  Holes on the rails for mounting solar panels
+    2. Holes on the plated for mounting them to the rails
+3. Glue the square nuts onto the rails 
+    1. These are important because there will be solar panels that are put on at the end, and you will not have access to the inside to tighten the nuts.  
+    2. These go on the holes for the solar panels on the side of the rails with the mounting holes for the other plates so that the square nuts can butt up against the mounting plate tabs so they will not spin even if the glue breaks.  
+4. Mount all components to their mounting plates.  
+    1. For the -z camera, ensure that it is mounted before the ESP, as the ESP will cover the holes to mount the camera 
+    2. It is better practice to hold the bolt head still, and tighten the nut, as this puts less stress on the threads of the bolts.  
+    3. Mount the photo sensors to the top and bottom cover plates 
+    4. Mount the GPS antenna patch to the bottom cover plate  
+5. One layer at a time, mount the plates to the rails. This order is based on what is thought to give easiest access to the most nuts. With this order, the tabs will be accessible for 5/8 of the plates as you are mounting them, allowing the nuts to somewhat easily be tightened. 
+    1. Antenna
+    2. Top cover plate 
+        1. Ensure the wires for the photo sensor are passed through the hole in the antenna. 
+    3. Glue the first set of square nuts to the rails for the solar panels.
+    4. Camera 1
+        1. Attach the wire to the camera first 
+    5. Transceiver
+        1. Attach the coaxial cable to the transceiver  
+        2. Pass it down along the camera as you slide the transceiver along the rails 
+        3. Ensure that the cable from the camera gets passed up along the transceiver so it can get plugged into the OBC in the next step.  
+    6. OBC
+        1. Attach the camera and the photosensor cables.  
+        2. Don’t worry about the picoblade 12 connectors to the custom board yet, but attach any other cables that you can. 
+        3. Ensure that cables are not being pinched and that their bend radii are being met. Harness where possible.  
+        4. Use caution when connecting the PC 104 connectors. 
+    7. Engraving 
+    8. Glue the next set of square nuts onto the rails and add 3 PC 104 connectors to the OBC 
+    9. Add epoxy to the bottom of the engraving plate to prep it to hold the other end of the z magnetorquer. 
+    10. Add custom board 1 
+        1. Apart from the picoblade connectors to the OBC, connect any wires needed. 
+    11. Add a PC 104 connector on custom board 1 
+    12. Add custom board 2 
+        1. Ensure that it is secured to the bottom of the engraving plate 
+    13. Add a PC 104 connector 
+    14. Add the ESP and bottom camera plate 
+    15. Glue the last set of square nuts onto the rails 
+    16. Add the bottom cover plate 
+        1. Ensure the GPS antenna and the photosensor are attached first and that their wires are going towards the OBC/custom boards  
+        2. Ensure the deployment plungers are in place prior to mounting the plate. 
+6. Attach the deployment switches  
+    1. **NOTE:** may need to do this before mounting the bottom cover plate.
+7. Attach all the wires in the stack.  
+    1. Picoblade connectors from OBC to custom boards 
+    2. Camera to OBC/custom board 
+    3. Antenna to transceiver 
+    4. GPS antenna to GPS transceiver 
+    5. Solar panels to ESP (and OBC?)
+8. Perform all harnessing possible.  
+    1. Use wires and staking 
+    2. Add staking along the PC104 connectors to ensure they do not come apart during launch. 
+9.  Mount the solar panels that do not require the square nuts.
+10. Mount the solar panels that require the square nuts 
+11. Restrain the antenna into the deployment system. 
+ 
 ## Gold Engraving
-* space allocated for the engraving is 55 mm x 55 mm x 5 mm
+* Space allocated for the engraving is 55 mm x 55 mm x 5 mm
 * The interface with the engraving plate is going to be M3 button head bolts – the length of which will be determined after the height of the engraving is confirmed. Ideally 4 of them, one in each corner.
 
 ## Finite Element Analysis
