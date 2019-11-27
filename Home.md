@@ -22,9 +22,13 @@ The CubeSat Project is currently in its **Preliminary Design Phase**. The Prelim
 
 ## Space-Segment Team
 * MME Capstone (Detailed Thermal Analysis)
+** jwebb44@uwo.ca
 * MSE Capstone (Detailed Magnetorquer Design)
+** jvand265@uwo.ca
 * EE Capstone (Custom Electronics Boards)
+** awong589@uwo.ca
 * SE Capstone (Flight Software Design)
+** samey3@uwo.ca
 * EE Bootloader development
 
 ## Ground-Segment Team
