@@ -15,10 +15,15 @@ The CubeSat Project is currently in its **Preliminary Design Phase**. The Prelim
 
 ## Systems Engineering
 * Nick (Electronics and Communications)
+  * nmitch6@uwo.ca
 * Bryan (Structures and Thermal)
+  * bsoutw@uwo.ca
 * Alexis (Computing)
+  * apascua2@uwo.ca
 * Lauren (ADCS)
+  * lflanag4@uwo.ca
 * Chimira (Ground Segment)
+  * candres5@uwo.ca
 
 ## Space-Segment Team
 * MME Capstone (Detailed Thermal Analysis)
