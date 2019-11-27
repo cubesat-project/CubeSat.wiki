@@ -14,26 +14,21 @@ The CubeSat Project is currently in its **Preliminary Design Phase**. The Prelim
 * NAC Partner: Jason Carpenter
 
 ## Systems Engineering
-* Nick (Electronics and Communications)
-  * nmitch6@uwo.ca
-* Bryan (Structures and Thermal)
-  * bsoutw@uwo.ca
-* Alexis (Computing)
-  * apascua2@uwo.ca
-* Lauren (ADCS)
-  * lflanag4@uwo.ca
-* Chimira (Ground Segment)
-  * candres5@uwo.ca
+* Nick Mitchell (Electronics and Communications)
+* Bryan Southwell (Structures and Thermal)
+* Alexis Pascual (Computing)
+* Lauren Flanagan (ADCS)
+* Chimira Andres (Ground Segment)
 
 ## Space-Segment Team
 * MME Capstone (Detailed Thermal Analysis)
-  * jwebb44@uwo.ca
+  * Joshua Webb
 * MSE Capstone (Detailed Magnetorquer Design)
-  * jvand265@uwo.ca
+  * Josh Vander Doelen 
 * EE Capstone (Custom Electronics Boards)
-  * awong589@uwo.ca
+  * Andrew Wong
 * SE Capstone (Flight Software Design)
-  * samey3@uwo.ca
+  * Stephen Amey 
 * EE Bootloader development
 
 ## Ground-Segment Team
