@@ -1,4 +1,4 @@
-### _Ukpik-1_ Introduction
+### [Introduction](https://github.com/cubesat-project/CubeSat/wiki)
 * [Current Status](https://github.com/cubesat-project/CubeSat/wiki/A-Quick-Status-Report)
 
 ### Mission Overview
