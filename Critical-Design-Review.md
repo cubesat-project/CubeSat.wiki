@@ -10,3 +10,4 @@ As the name suggests, critical design review (CDR) expects that the final design
 * The technical, cost, schedule and programmatic risks have been appropriately identified and mitigated or are on track for timely mitigation;
 * The cost and schedule estimates indicate that the mission will be ready to launch and operate on time and within budget and that the control processes are adequate to ensure remaining within allocated resources; and
 * Government Policies, Security and international laws Requirements are on track to be met (RF and RSSSA licensing).
+
