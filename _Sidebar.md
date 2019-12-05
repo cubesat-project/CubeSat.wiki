@@ -15,7 +15,7 @@
 * [NISA Cameras](https://github.com/cubesat-project/CubeSat/wiki/Canadensys-VR-Camera)
 * [Custom Boards](https://github.com/cubesat-project/CubeSat/wiki/CubeSat-Custom-Boards)
 * [Power System](https://github.com/cubesat-project/CubeSat/wiki/Electrical-Power)
-*
+* [Onboard Computing](https://github.com/cubesat-project/CubeSat/wiki/Onboard-Data-Handling)
 
 ### Ground Segment
 * [Mission / Orbit Analysis](https://github.com/cubesat-project/CubeSat/wiki/Mission-Analysis)
