@@ -14,7 +14,7 @@
 * [ADCS (outdated)](https://github.com/cubesat-project/CubeSat/wiki/Attitude-Determination-and-Control)
 * [NISA Cameras](https://github.com/cubesat-project/CubeSat/wiki/Canadensys-VR-Camera)
 * [Custom Boards](https://github.com/cubesat-project/CubeSat/wiki/CubeSat-Custom-Boards)
-*
+* [Power System](https://github.com/cubesat-project/CubeSat/wiki/Electrical-Power)
 *
 
 ### Ground Segment
