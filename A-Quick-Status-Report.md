@@ -1,6 +1,8 @@
 # Near Term Technical Activities
-1. PDR RIDs
-2. Phase C Kick-Off
+1. PDR RIDs (9 of 53 closed)
+2. Submit revised SDP and BOM
+3. Submit revised Req's, PPT, etc 
+4. Phase C Kick-Off
 
 # Near Term Management Activities
 1. Apply for licenses
@@ -14,7 +16,7 @@
 
 ## Preliminary Design Definition
 * Preliminary Design Review October 10-11
-* Western / Nunavut Arctic College Fall Workshop **TBC**
+* Western / Nunavut Arctic College Winter Workshop **TBC**
 
 ## Detailed Design Definition
 * CubeSat system detailed design study **Sep 2019 - Aug 2020**
