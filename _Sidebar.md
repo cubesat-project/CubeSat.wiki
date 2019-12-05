@@ -2,7 +2,7 @@
 * [Current Status](https://github.com/cubesat-project/CubeSat/wiki/A-Quick-Status-Report)
 
 ### Mission Overview
-* 
+* [Mission Requirements](https://github.com/cubesat-project/CubeSat/wiki/Mission-Requirements)
 
 
 ### Systems Overview
