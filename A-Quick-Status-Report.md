@@ -1,5 +1,5 @@
 # Near Term Technical Activities
-1. PDR RIDs (9 of 53 closed)
+1. PDR RIDs (10 of 53 closed)
 2. Submit revised SDP and BOM
 3. Submit revised Req's, PPT, etc 
 4. Phase C Kick-Off
