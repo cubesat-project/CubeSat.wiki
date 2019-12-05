@@ -16,6 +16,7 @@
 * [Custom Boards](https://github.com/cubesat-project/CubeSat/wiki/CubeSat-Custom-Boards)
 * [Power System](https://github.com/cubesat-project/CubeSat/wiki/Electrical-Power)
 * [Onboard Computing](https://github.com/cubesat-project/CubeSat/wiki/Onboard-Data-Handling)
+* [Comms](https://github.com/cubesat-project/CubeSat/wiki/Space-Communications)
 
 ### Ground Segment
 * [Mission / Orbit Analysis](https://github.com/cubesat-project/CubeSat/wiki/Mission-Analysis)
