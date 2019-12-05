@@ -1,5 +1,6 @@
 ### [Introduction](https://github.com/cubesat-project/CubeSat/wiki)
 * [Current Status](https://github.com/cubesat-project/CubeSat/wiki/A-Quick-Status-Report)
+* [History](https://github.com/cubesat-project/CubeSat/wiki/The-Ongoing-History-of-Ukpik-1-CubeSat-Project)
 
 ### Mission Overview
 * [Mission Requirements](https://github.com/cubesat-project/CubeSat/wiki/Mission-Requirements)
@@ -24,8 +25,6 @@
 * [Mission / Orbit Analysis](https://github.com/cubesat-project/CubeSat/wiki/Mission-Analysis)
 * [Ground Station](https://github.com/cubesat-project/CubeSat/wiki/Ground-Station)
 * [Mission Operations](https://github.com/cubesat-project/CubeSat/wiki/Mission-Operations)
-* 
-*
 
 ### Programmatics
 * [CDR](https://github.com/cubesat-project/CubeSat/wiki/Critical-Design-Review)
