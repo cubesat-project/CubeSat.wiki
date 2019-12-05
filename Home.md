@@ -15,9 +15,9 @@ The CubeSat Project is currently in its **Preliminary Design Phase**. The Prelim
 
 ## Systems Engineering
 * Nick Mitchell (Electronics and Communications)
-* Bryan Southwell (Structures and Thermal)
+* Bryan Southwell (Thermal and Power)
 * Alexis Pascual (Computing)
-* Lauren Flanagan (ADCS)
+* Lauren Flanagan (ADCS and Structures)
 * Chimira Andres (Ground Segment)
 
 ## Space-Segment Team
@@ -30,6 +30,8 @@ The CubeSat Project is currently in its **Preliminary Design Phase**. The Prelim
 * SE Capstone (Flight Software Design)
   * Stephen Amey 
 * EE Bootloader development
+* MME Structures and Mechanisms
+  * Michael Ganotaki
 
 ## Ground-Segment Team
 * EE Capstone (Ground Station Electronics)
