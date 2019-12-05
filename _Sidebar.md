@@ -26,6 +26,7 @@
 
 ### Programmatics
 * [CDR](https://github.com/cubesat-project/CubeSat/wiki/Critical-Design-Review)
+* [PDR](https://github.com/cubesat-project/CubeSat/wiki/Preliminary-Design-Review)
 
 ### MISC
 * [Acronyms](https://github.com/cubesat-project/CubeSat/wiki/Acronym-Page)
