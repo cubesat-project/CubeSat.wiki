@@ -18,7 +18,7 @@
 *
 
 ### Ground Segment
-*
+* [Ground Station](https://github.com/cubesat-project/CubeSat/wiki/Ground-Station)
 *
 *
 *
