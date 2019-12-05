@@ -33,6 +33,6 @@ The ADCS will provide accuracy and stability to the spacecraft to ensure mission
 - Development of a model to simulate the CubeSat Attitude Determination and Control System during the detumbling operation mode.
 
 **Selected Components**
-Gyroscope: Precision Navigation and Pointing Gyroscope, CRM100, Silicon Sensing 
+Gyroscope: Silicon Sensing Three-axis PinPoint® gyro evaluation board CRM100 
 * https://www.siliconsensing.com/media/1158/crm100-00-0100-132_rev_10.pdf
 * http://www.radiant.su/files/images/Silicon%20Sensing/crm_100_200.pdf
