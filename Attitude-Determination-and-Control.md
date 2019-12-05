@@ -31,3 +31,8 @@ The ADCS will provide accuracy and stability to the spacecraft to ensure mission
           - https://www.cubesatshop.com/wp-content/uploads/2016/06/NewSpace-Magnetorquer-Rod_7b.pdf
 
 - Development of a model to simulate the CubeSat Attitude Determination and Control System during the detumbling operation mode.
+
+**Selected Components**
+Gyroscope: Precision Navigation and Pointing Gyroscope, CRM100, Silicon Sensing 
+* https://www.siliconsensing.com/media/1158/crm100-00-0100-132_rev_10.pdf
+* http://www.radiant.su/files/images/Silicon%20Sensing/crm_100_200.pdf
