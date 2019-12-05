@@ -1,5 +1,5 @@
 ### _Ukpik-1_ Introduction
-[Current Status](https://github.com/cubesat-project/CubeSat/wiki/A-Quick-Status-Report)
+* [Current Status](https://github.com/cubesat-project/CubeSat/wiki/A-Quick-Status-Report)
 
 ### Mission Overview
 
@@ -11,5 +11,5 @@
 
 
 ### MISC
-[Acronyms](https://github.com/cubesat-project/CubeSat/wiki/Acronym-Page)
-[Handy Tools](https://github.com/cubesat-project/CubeSat/wiki/Handy-Tools)
+* [Acronyms](https://github.com/cubesat-project/CubeSat/wiki/Acronym-Page)
+* [Handy Tools](https://github.com/cubesat-project/CubeSat/wiki/Handy-Tools)
