@@ -7,7 +7,7 @@
 ### Systems Overview
 * [Mass Budget](https://github.com/cubesat-project/CubeSat/wiki/Mass-Budget)
 *
-*
+* [AIT](https://github.com/cubesat-project/CubeSat/wiki/Assembly-and-Integration)
 
 ### Space Segment
 *
