@@ -8,7 +8,7 @@
 
 ### Systems Overview
 * [Mass Budget](https://github.com/cubesat-project/CubeSat/wiki/Mass-Budget)
-* [Bill of Material]()
+* [Bill of Material](https://github.com/cubesat-project/CubeSat/wiki/Bill-of-Materials)
 * [System Requirements](https://github.com/cubesat-project/CubeSat/wiki/System-Requirements)
 * [AIT](https://github.com/cubesat-project/CubeSat/wiki/Assembly-and-Integration)
 
