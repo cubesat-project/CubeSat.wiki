@@ -226,16 +226,22 @@
   </tr>
   <tr>
     <td>OBC-04</td>
-    <td>The on board computer shall have an appropriate operating system for the mission</td>
+    <td>The on board computer shall have a real time operating system for the mission</td>
     <td></td>
     <td>By design, by inspection, by review</td>
   </tr>
   <tr>
     <td>OBC-05</td>
-    <td>The on board computer shall have enough memory to store the flight software and all other housekeeping data</td>
+    <td>The on board computer shall have enough flash memory to store and run the flight software.</td>
     <td></td>
     <td>By design, by inspection, by review</td>
   </tr>
+  <tr>
+    <td>OBC-05</td>
+    <td>The on board computer shall have enough data storage capacity to store one image to be downlinked and housekeeping data for up to [x] days of operations.</td>
+    <td></td>
+    <td>By design, by inspection, by review</td>
+  </
   <tr>
     <td>OBC-06</td>
     <td>The on board computer shall be able to update its flight software</td>
