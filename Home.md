@@ -1,4 +1,4 @@
-The CubeSat Project is currently in its **Preliminary Design Phase**. The Preliminary Design Phase featured two parallel system designs, _Spirit_ and _Opportunity_, that were traded off in May 2019. _Opportunity_ was selected to proceed forward towards the preliminary design review. The current focus of work is completing a preliminary design of _Ukpik-1_ ahead of the PDR on 10 October 2019.
+The _Ukpik-1_ CubeSat Project is currently in its **Detailed Design Phase**. The current focus of work is completing a detailed design of _Ukpik-1_ ahead of the pre-CDR in Fall 2020 and the CDR in Winter 2021.
 
 ***
 # Project Members
@@ -20,22 +20,21 @@ The CubeSat Project is currently in its **Preliminary Design Phase**. The Prelim
 * Lauren Flanagan (ADCS and Structures)
 * Chimira Andres (Ground Segment)
 
-## Space-Segment Team
-* MME Capstone (Detailed Thermal Analysis)
-  * Joshua Webb
-* MSE Capstone (Detailed Magnetorquer Design)
-  * Josh Vander Doelen 
-* EE Capstone (Custom Electronics Boards)
-  * Andrew Wong
-* SE Capstone (Flight Software Design)
-  * Stephen Amey 
-* EE Bootloader development
-* MME Structures and Mechanisms
-  * Michael Ganotaki
+## Space-Segment Teams
+* Structural Design
+  * Lauren
+  * Michael
+* RF Communications
+  * Nick
+* Electrical Power System
+* Onboard Computer and Flight Software
+  * Alexis
+  * Stephen
+* Attitude Determination and Control
 
 ## Ground-Segment Team
-* EE Capstone (Ground Station Electronics)
 * Mission Control Software development
+* Ground Station development
 
 *** 
 # Documentation Format
