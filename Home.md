@@ -21,20 +21,22 @@ The _Ukpik-1_ CubeSat Project is currently in its **Detailed Design Phase**. The
 * Chimira Andres (Ground Segment)
 
 ## Space-Segment Teams
-* Structural Design
-  * Lauren
-  * Michael
-* RF Communications
-  * Nick
-* Electrical Power System
-* Onboard Computer and Flight Software
-  * Alexis
-  * Stephen
-* Attitude Determination and Control
+* Systems and Interface Control: Jill
+* Systems-level AIT Planning: Jill
+* Structural Design: Michael
+* Communications: Handong
+* Power System Modeling: Ashwin
+* Onboard Computer and Flight Software: Ruthy and Stephen
+* Electronics: Milpreet
 
 ## Ground-Segment Team
-* Mission Control Software development
-* Ground Station development
+* Orbit Analysis: Alyssa and Nadia
+* Mission Control Software development: Abdullah
+* Ground Station development: 
+
+## Assembly, Integration, and Testing
+* Software Test Planning:
+* Hardware Test Planning:
 
 *** 
 # Documentation Format
