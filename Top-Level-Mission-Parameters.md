@@ -27,8 +27,8 @@
 * Battery Capacity:
 * Communications Frequency: 
 * Communications Data Rate:
-* Computing Processor: 
-* Computing OS: 
+* Computing Processor: ARM Cortex M4/M7
+* Computing Language: C 
 * Antenna Deployment:
 * Attitude Rate Sensing:
 * Magnetic Compass Sensing:
