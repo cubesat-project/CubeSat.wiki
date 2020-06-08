@@ -10,15 +10,44 @@ system must react to interrupts given by the other subsystems by processing seri
 relaying relevant information to other subsystems.
 
 # Current Status
-An onboard computer that is compatible with both spirit and opportunity has been chosen, based on parts chosen by other teams. This includes EPS and Comms, and other peripherals for the camera and ADCS team. The prototype will be built using the Nucleo-F429ZI which has a similar processor as the Endurosat OBC. The prototype will consist of 3 Nucleo boards. One will act as the "camera" which will send an image to the "OBC" module, which will package the data into packets to be loaded over a CAN bus to the "communications" module which will reassemble the data.
+The initial flight software was built using the STM32Cube IDE, along with the FreeRTOS and FatFS middleware, for the Nucleo F429ZI board (ARM Cortex-M4). Additionally, a substitute camera and mock EPS module were created to further simulate the full hardware system.
 
-Chosen hardware: [Endurosat OBC](https://www.endurosat.com/products/cubesat-onboard-computer-obc/)
+The flight software runs multiple tasks using FreeRTOS, namely:
+* Querying of sensors and subsystems for data
+* Writing data to SD card
+* Passive and scheduled rotation modes (ADCS algorithms not implemented)
+* Scheduled image captures
+* Various commands
+* Logging of events
+* Packetizing/transmitting data
 
-Current prototyping (capstone) hardware: [NUCLEO-F429ZI](https://os.mbed.com/platforms/ST-Nucleo-F429ZI/)
+Final hardware: [Endurosat OBC](https://www.endurosat.com/products/cubesat-onboard-computer-obc/)
 
-[Set up development environment on MacOS](https://medium.com/@zlt1213/develop-stm32f4-discovery-board-on-mac-os-part-1-dca644816e5)
+Prototyping hardware: [NUCLEO-F429ZI](https://os.mbed.com/platforms/ST-Nucleo-F429ZI/)
 
-[Set up development environment on Windows](https://www.riuson.com/blog/post/setup-eclipse-stm32cubemx-on-windows-v2)
+Development IDE: [STM32Cube IDE](https://www.st.com/en/development-tools/stm32cubeide.html)
+
+
+A preliminary bootloader has also been created in order to verify what functionality can be achieved before designing the final version of the bootloader. Currently, the preliminary bootloader features:
+* Memory partitioned into bootloader and application
+* RAM memory partitioned to include SRAM (save data between restarts, e.g. count number of restarts and determine what to do based on that)
+* Jumping to application software that was flashed in by the IDE
+* Reading a binary file stored on an SD card
+* Erasing the onboard flash memory and flashing in a new binary file
+* Ability to further partition the flash memory (recovery partition?)
+
 
 # Current Challenges
-* Getting familiar with the prototype hardware's SDK
+Flight software:
+* Integration with bootloader
+* Adaptation to interface with ground station (changes to command format, implementation to return status codes on commands)
+* Implementation of new communication process for downloading files (e.g. re-transmission of corrupted packets)
+* Implementation of ability to upload a new binary file to the CubeSat
+* Eventual integration of interfacing with the actual hardware
+* Command to restart the Cubesat, e.g. software patch (must properly reset all board peripherals and hardware to a known state for the bootloader/software)
+
+Bootloader:
+* Figure out implementation of the rest of the basic functionality (e.g. jump to application flashed from SD card, currently has issues)
+* Create minimized code needed to achieve the individual basic functions that will be used by the actual bootloader
+* Devise an overall process for how a software patch should be applied to the CubeSat (file transfer, command behaviour, backups, etc.)
+* Create and implement final design of the bootloader
