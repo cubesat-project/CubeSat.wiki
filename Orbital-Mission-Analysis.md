@@ -33,6 +33,8 @@ What is STK?
 
 ### [STK-Level 1](https://help.agi.com/stk/index.htm#training/Day1Overview.htm%3FTocPath%3DTraining%7CLevel%25201%2520-%2520Beginner%2520Training%7C_____0)
 
+*insert screenshot of L1*
+
 ### [STK-Level 2](https://help.agi.com/stk/index.htm#training/Day1Overview.htm%3FTocPath%3DTraining%7CLevel%25201%2520-%2520Beginner%2520Training%7C_____0)
 
 ***
