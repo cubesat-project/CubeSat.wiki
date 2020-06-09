@@ -33,13 +33,13 @@ What is STK?
 
 ### [STK-Level 1](https://help.agi.com/stk/index.htm#training/Day1Overview.htm%3FTocPath%3DTraining%7CLevel%25201%2520-%2520Beginner%2520Training%7C_____0)
 
-There are 3 levels of Systems Tool Kit one can become certified in, level 1 covers the fundamental skills necessary to use the free version of STK. This certification level includes building basic scenarios, generating reports, and recording videos. Training at this level is necessary for orbit analysis for Ukpik-1.
+There are 3 levels of Systems Tool Kit certification, level 1 covers the fundamental skills necessary to use the free version of STK. This includes building basic scenarios, generating reports, and recording videos. Training at this level is necessary for orbit analysis for Ukpik-1.
 
-A brief overview of L1: 
+Tutorials included in L1 training: 
 * Create a New Scenario
-* Insert STK Objects; which includes ground sites, vehicles, and sensors
-* Modify STK Objects; customizing object properties such as range constrains and orbits
-* Compute Access; calculating object-to-object visibility, STK calculates the times an object can “see” another object based on properties and constraints
+* Insert STK Objects; ground sites, vehicles, and sensors
+* Modify STK Objects; to customize object properties such as range constrains and orbits
+* Compute Access; to calculate object-to-object visibility
 * Create Reports & Graphs
 * Send Connect Commands; the connect module holds a library of string commands to read, understand, and build
 * Make a Movie; to depict complex concepts/relationships which would be difficult to visualize using solely data
