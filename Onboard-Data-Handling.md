@@ -48,6 +48,10 @@ Bootloader Philisophy:
 * Bootloader must be able to jump into the program memory to begin operations
 
 ## Flight Software Tester
+
+Using a development board, a flight software tester will be developed to simulate the outputs of other subsystems. Through these simulations, the behaviour and responses of the flight software could be monitored and modified accordingly. The Flight Software Tester is still under development.
+
+
 # Current Challenges
 Flight software:
 * Integration with bootloader
