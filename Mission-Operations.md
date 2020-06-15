@@ -1,3 +1,9 @@
+### Current Status (Summer 2020)
+The user authentication platform will be switched from AWS Cognito to Google Firebase. The reasoning behind the switch is because AWS does not have a free tier for development and it will be too cost prohibitive once operations begin. 
+
+The MySQL database will be switched to Heroku for the same reasons listed above.
+
+
 ### Implemented Functionality
 - [x] Develop secure log-in portal for mission operators and administrators, utilizing AWS Cognito
 - [x] Administrative users can maintain all other system users. This entails viewing users, creating new users, deleting users, changing user permissions (i.e. modifying if user is an admin or not), and requesting that a user update their password on next login
