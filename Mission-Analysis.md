@@ -16,6 +16,16 @@ Satellite orbit factors of consideration:
 ## Keplerian Orbital Parameters
 ![](https://planetary.s3.amazonaws.com/assets/images/charts-diagrams/20140914_500px-Orbit1.png)
 
+### Describes the _**size and shape**_ of orbit:
+1. Semi-major axis (a)
+2. Eccentricity (e)
+### Describes the **_orientation_** of the orbit in space:
+3. Inclination (i)
+4. Right ascension of the ascending node (Ω)
+5. Argument of perigee (ω)
+### Describes the **_location of satellite_** within the orbit
+6. True anomaly (v)
+
 ## Computational Methodologies
 
 1. Encke’s formulation: Uses osculating orbit to integrate the difference between two-body acceleration and perturbed acceleration.
