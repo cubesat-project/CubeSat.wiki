@@ -73,6 +73,22 @@ Screenshot from STK Version 10, including the object browser, 2D graphics window
 ***
 ## CSA Webinar Notes (Orbit-related)
 
-### Webinar 15
+### Webinar 15: Intro to B-dot Control Law for Attitude Control Subsystem (ACS)
+* Why do we need attitude control? To orient the satellite in the direction we want.
+* Once ejected from the ISS, Ukpik-1 will be tumbling, this needs to stop for antennas, sensors, trackers, and solar panels to be effective.
+> Detumbling is the process of reducing initial angular velocity to a point where the sensors aboard the satellite are of use again.
+* How to detumble using the design of your satellite:
+1. Using 3 magnetorquers on mutually perpendicular axes, magnetorquers use Lorentz forces and work best at LEO (where Earth’s magnetic field is stronger).
+> To detumble, the magnetic moment should be in the negative direction.
+2. Using a permanent magnet (for a constant magnetic moment).
+> Doesn’t require power, however, its strength cannot be controlled and the magnet cannot be turned off, so it will interfere with the magnetometer readings.
+> To compensate for this a ‘bias’ could be added to the magnetometer reading that subtracts the readings from the permanent magnet.
+* We will also need a 3-axis magnetometer, which is equipped with sensors to read the local magnetic field direction and strength after the satellite has become stable.
+> IMPORTANT NOTE: Earth’s magnetic field is NOT uniform with geographic location, which is why we need a magnetometer.
+* B-dot Control Law for magnetorquers and magnetometers (note: these cannot be used simultaneously, because magnetorquers generate their own magnetic field).
+> All you need to use B-dot Control Law are regular readings of the magnetic field (a magnetometer).
+> B-dot = the change in magnetic field strength over time, directly proportional to angular velocity (ex. If the magnetometer readings are changing rapidly, the satellite is spinning fast).
+> The satellite should be able to detumble within 2-3 orbits of Earth (3-5 hours from launch).
+
 
 ### Webinar
