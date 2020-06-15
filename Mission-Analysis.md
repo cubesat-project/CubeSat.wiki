@@ -13,6 +13,9 @@ Satellite orbit factors of consideration:
 * Solar radiation pressure emitted as delayed infrared radiation (IR)
 * Solar radiation emitted by albedo reflected from the Earth
 
+## Keplerian Orbital Parameters
+![](https://planetary.s3.amazonaws.com/assets/images/charts-diagrams/20140914_500px-Orbit1.png)
+
 ## Computational Methodologies
 
 1. Encke’s formulation: Uses osculating orbit to integrate the difference between two-body acceleration and perturbed acceleration.
