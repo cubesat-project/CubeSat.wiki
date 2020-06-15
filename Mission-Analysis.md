@@ -31,12 +31,12 @@ Satellite orbit factors of consideration:
 1. **Encke’s formulation:** Uses osculating orbit to integrate the difference between two-body acceleration and perturbed acceleration.
  
 2. **Cowell’s formulation:** Uses perturbing acceleration factors for numerical integration using the equations of motion.
-* Runge-Batta technique for the single-step method: Evaluates the system of equations at several intermediate steps similarly to fourth-order Taylor series.
-* Adams-Bashforth-Moulton and Shampine-Gordon fourth-order method: Multi-step predictor-corrector methods.
+* _Runge-Batta technique for the single-step method:_ Evaluates the system of equations at several intermediate steps similarly to fourth-order Taylor series.
+* _Adams-Bashforth-Moulton and Shampine-Gordon fourth-order method:_ Multi-step predictor-corrector methods.
 
 3. **General Perturbation Techniques:** Uses analytical approximations of the satellite motion over a time interval with initial condition data.
-* Lagrange Variation of Parameters (VOP): Uses the generalized Lagrange planetary equations of motion for non-linear integral systems and changing orbital parameters in the two-body equations.
-* Gaussian Variation of Parameters (VOP): Shows the rate of change of the non-conservative forces expressed directly by the perturbing acceleration.
+* _Lagrange Variation of Parameters (VOP):_ Uses the generalized Lagrange planetary equations of motion for non-linear integral systems and changing orbital parameters in the two-body equations.
+* _Gaussian Variation of Parameters (VOP):_ Shows the rate of change of the non-conservative forces expressed directly by the perturbing acceleration.
 
 ***
 
