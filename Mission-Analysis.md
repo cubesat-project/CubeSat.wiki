@@ -58,7 +58,7 @@ Tutorials included in L1 training:
 * Make a Movie; to depict complex concepts/relationships which would otherwise be difficult to visualize
 
 Screenshot from STK Version 10, including the object browser, 2D graphics window, 3D graphics window, and timeline view.
-![](https://www.agi.com/AGI/media/Blogs/October%202012/STKsatsnap.png?ext=.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Systems_Tool_Kit_version_10_GUI_screenshot.jpg/1280px-Systems_Tool_Kit_version_10_GUI_screenshot.jpg)
 
 ### [STK-Level 2](https://help.agi.com/stk/index.htm#training/Day1Overview.htm%3FTocPath%3DTraining%7CLevel%25201%2520-%2520Beginner%2520Training%7C_____0)
 
