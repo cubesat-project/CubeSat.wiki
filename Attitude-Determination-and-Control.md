@@ -1,4 +1,4 @@
-Information on the Attitude Determination and Control System for both _Spirit_ and _Opportunity_
+Attitude Determination and Control
 
 **Brief Descriptions of Attitude Determination and Control System (ADCS)**
 
@@ -16,23 +16,34 @@ The ADCS will provide accuracy and stability to the spacecraft to ensure mission
 ------------------------------------------------------------------------------------------------------------------
 
 **Current Tasks:** 
-- Selected preliminary sensors:
-     - Normal Operation:
-          - New Space Sun Sensor - NCSS-SA05 (6):
-               - http://www.newspacesystems.com/wp-content/uploads/2018/02/NewSpace-Sun-Sensor_6a.pdf
-     - During Eclipse:
-          - Precision Navigation & Pointing Gyroscope - 400046-0300 (3):
-               - **please note that this model contains all three gyroscopes on one board**
-               - https://www.siliconsensing.com/media/1160/crm200-00-0100-132_rev_9.pdf
-          - 3-Axis Digital Magnetometer IC (1):
-               - https://www.rohm.com/datasheet/BM1422AGMV/bm1422agmv-e
-- Selected preliminary actuators:
-     - Magnetorquer Rod - NCTR-M002 (3):
-          - https://www.cubesatshop.com/wp-content/uploads/2016/06/NewSpace-Magnetorquer-Rod_7b.pdf
+- Develop pointing algorithm
+- Develop a model to simulate the CubeSat Attitude Determination and Control System during the operation modes.
+- Manufacture Magnetorquer Rods
 
-- Development of a model to simulate the CubeSat Attitude Determination and Control System during the detumbling operation mode.
+------------------------------------------------------------------------------------------------------------------
 
 **Selected Components**
-Gyroscope: Silicon Sensing Three-axis PinPoint® gyro evaluation board CRM100 
+
+## Gyroscope: Silicon Sensing Three-axis PinPoint® gyro evaluation board (CRM100 & 2x CRM200)
+* Default measurement range of ±75º/s 
+* Part Number: 400046-0300
 * https://www.siliconsensing.com/media/1158/crm100-00-0100-132_rev_10.pdf
 * http://www.radiant.su/files/images/Silicon%20Sensing/crm_100_200.pdf
+
+## Magnetorquer 
+* Manufactured in house 
+* Selected wire is enameled copper magnet wire:
+| Specification  |   Value   | Units |
+|----------------|:---------:|:-----:|
+| Part Number    | 32SNSP.5  |  n/a  |
+| Cost           |   12.57   |  $CAD |
+| AWG            |    32     |  n/a  |
+| Wire Length    |   762.6   |   m   |
+| Wire Diameter  |  0.2305   |   mm  |
+| Resistivity    |  1.68e-8  |   Ωm  |
+| Density        |   8960    | kg/m3 |
+* Selected core material is Nickel-Iron alloy 79Ni-4Mo-Fe
+| Material     | Density (kg/m3)  | Max. Permeability  | Coercive Force A/m |
+|--------------|------------------|--------------------|--------------------|
+| 79Ni-4Mo-Fe  | 8750             | 4e5 – 1e6          | 0.3 – 0.398        |
+* 
