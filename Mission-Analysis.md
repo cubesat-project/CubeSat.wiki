@@ -73,7 +73,7 @@ Screenshot from STK Version 10, including the object browser, 2D graphics window
 ***
 ## CSA Webinar Notes (Orbit-related)
 ### Webinar 2-3
-[Webinars2-3](Club 2019/Webinars/Webinars2-3Summary.pdf "Webinars2-3 Summary PDF")
+[Webinars2-3](Club 2019/Webinars/Webinars2-3Summary.pdf)
 ### Webinar 15: Intro to B-dot Control Law for Attitude Control Subsystem (ACS)
 * Why do we need attitude control? To orient the satellite in the direction we want.
 * Once ejected from the ISS, Ukpik-1 will be tumbling, this needs to stop for antennas, sensors, trackers, and solar panels to be effective.
