@@ -33,6 +33,7 @@ The ADCS will provide accuracy and stability to the spacecraft to ensure mission
 ## Magnetorquer 
 * Manufactured in house 
 * Selected wire is enameled copper magnet wire:
+
 | Specification  |   Value   | Units |
 |----------------|:---------:|:-----:|
 | Part Number    | 32SNSP.5  |  n/a  |
@@ -42,8 +43,9 @@ The ADCS will provide accuracy and stability to the spacecraft to ensure mission
 | Wire Diameter  |  0.2305   |   mm  |
 | Resistivity    |  1.68e-8  |   Ωm  |
 | Density        |   8960    | kg/m3 |
+
 * Selected core material is Nickel-Iron alloy 79Ni-4Mo-Fe
+
 | Material     | Density (kg/m3)  | Max. Permeability  | Coercive Force A/m |
 |--------------|------------------|--------------------|--------------------|
 | 79Ni-4Mo-Fe  | 8750             | 4e5 – 1e6          | 0.3 – 0.398        |
-* 
