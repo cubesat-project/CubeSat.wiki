@@ -63,3 +63,7 @@ The ADCS will provide accuracy and stability to the spacecraft to ensure mission
 |--------------|------------------|--------------------|--------------------|
 | 79Ni-4Mo-Fe  | 8750             | 4e5 – 1e6          | 0.3 – 0.398        |
 
+### Three-Axis Digital Compass
+*Two-three axis digital compasses are included on the OBC as peripherals. The two compasses are placed on
+opposite sides of the OBC
+*Measure direction and magnitude of Earth’s magnetic field. 
