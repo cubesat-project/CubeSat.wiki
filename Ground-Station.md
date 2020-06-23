@@ -1,6 +1,6 @@
 # Links To Parts 
 * [Transeiver](https://github.com/cubesat-project/CubeSat/tree/master/Ground%20Segment/COMMS%20--%20GS%202019/Link%20Budget/Equipment/SDR%20Transceiver%20Grounstation%20prelim%20Nick)
-* List still being worked on
+* List Under Construction 
 
 # Responsibilities
 ## Orbit Tracking System
