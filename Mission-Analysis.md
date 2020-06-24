@@ -43,6 +43,7 @@ Satellite orbit factors of consideration:
 ## Systems Tool Kit (STK)
 
 What is STK?
+STK is a physics-based software used to visualize the system’s model and evaluate its contextual performance. This package is offered by Analytics Graphics, Inc. (AGI). The software is not MacOs compatible and also no longer supported on Windows 7,8 and server 2008 R2. For any kind of analysis, users are required to first create or open what is known as a scenario upon starting STK. A scenario is an STK file where all the design and analysis takes a place. Based on the time period provided for a scenario, STK GUI will be displayed. Three main parts of the GUI are the following: a 3d graphics window to visualize the planet under analysis, a 2d graphics window with the same purpose and a timeline view window. From there, the user can add objects such as satellites, aircrafts and targets, and study their interactions. Each object has a set of properties (e.g. model for satellites) that can be further customized to fit the user’s purpose.
 
 ### [STK-Level 1](https://help.agi.com/stk/index.htm#training/Day1Overview.htm%3FTocPath%3DTraining%7CLevel%25201%2520-%2520Beginner%2520Training%7C_____0)
 
