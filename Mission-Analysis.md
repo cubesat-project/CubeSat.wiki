@@ -63,6 +63,39 @@ Screenshot from STK Version 10, including the object browser, 2D graphics window
 
 ### [STK-Level 2](https://help.agi.com/stk/index.htm#training/Day1Overview.htm%3FTocPath%3DTraining%7CLevel%25201%2520-%2520Beginner%2520Training%7C_____0)
 
+## Converting CAD Model for use in STK
+Software used:Blender 2.83
+### Scale and Align
+* Import .stl model into Blender
+* select model, ctrl+A, select "scale" and set Scale X,Y,Z to 1
+* Make sure you are in the "Layout" workspace at the top, select "Object" > "Set Origin" > "Geometry to Origin"
+* Set Rotation X to 90d to rotate CubeSat 90 degrees about x axis
+
+### Separating solar cells into their own objects in Blender
+* On the upper left corner, set the mode to "Edit Mode"
+* Click on "Face Select" next to the mode dropdown menu
+* Select all the solar panels on one face of the CubeSat
+* Press P or alternatively at the top click on "Mesh"> "Separate" > "Selection"
+* Repeat the process for the remaining 3 sides of the CubeSat
+* Now the objects should appear separately on the right, under "Scene Collection"
+* By double clicking on the object name in the list on the right, you can rename it
+
+### Add New Material for the CubSat body and solar cells
+* Select the body object (i.e. the object without any solar cells)
+* On the right, click on the "Materials Properties" icon and add a new material 
+* Do the same for each solar panel object, but set the "Base Color" to something different
+
+### Attach the child solar panels onto the   
+* Select the child (solar panel) and then the parent (CubeSat body), the parent should be contoured in a lighter colour than the child, indicating that that is the active object
+* Right click > "Parent" > "Object" 
+* You can now see on the right that the solar panel object appears as a sub-object of the CubeSat body object
+* Save as .blender file
+* Export as .gITF file (STK-compatible)
+
+### creating GMDF file
+* GMDF outlines the properties of your model (e.g. solar cell efficiency) and can be edited
+* to set up a GMDF file visit  https://github.com/AnalyticalGraphicsInc/gmdf
+
 ***
 
 ## Sun Angles and Sun Exposure
