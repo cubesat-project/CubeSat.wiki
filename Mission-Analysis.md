@@ -85,14 +85,14 @@ Software used:Blender 2.83
 * On the right, click on the "Materials Properties" icon and add a new material 
 * Do the same for each solar panel object, but set the "Base Color" to something different
 
-### Attach the child solar panels onto the   
+### Attach the Child Solar Panels onto the Parent CubeSat Body   
 * Select the child (solar panel) and then the parent (CubeSat body), the parent should be contoured in a lighter colour than the child, indicating that that is the active object
 * Right click > "Parent" > "Object" 
 * You can now see on the right that the solar panel object appears as a sub-object of the CubeSat body object
 * Save as .blender file
 * Export as .gITF file (STK-compatible)
 
-### creating GMDF file
+### Creating the GMDF File
 * GMDF outlines the properties of your model (e.g. solar cell efficiency) and can be edited
 * to set up a GMDF file visit  https://github.com/AnalyticalGraphicsInc/gmdf
 
