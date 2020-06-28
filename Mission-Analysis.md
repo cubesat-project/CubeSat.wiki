@@ -67,7 +67,7 @@ Screenshot from STK Version 10, including the object browser, 2D graphics window
 Software used:Blender 2.83
 ### Scale and Align
 * Import .stl model into Blender
-* select model, ctrl+A, select "scale" and set Scale X,Y,Z to 1
+* select model, ctrl+A, select "scale" and set Scale X,Y,Z
 * Make sure you are in the "Layout" workspace at the top, select "Object" > "Set Origin" > "Geometry to Origin"
 * Set Rotation X to 90d to rotate CubeSat 90 degrees about x axis
 
