@@ -220,7 +220,7 @@
   </tr>
   <tr>
     <td>OBC-03</td>
-    <td>The on board computer shall have an appropriate processor for the flight software</td>
+    <td>The on board computer shall have a processor capable of handling the most computationally expensive task of the flight software</td>
     <td></td>
     <td>By design, by inspection, by review</td>
   </tr>
