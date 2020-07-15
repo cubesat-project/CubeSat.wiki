@@ -1,4 +1,4 @@
-The _Ukpik-1_ CubeSat Project is currently in its **Detailed Design Phase**. The current focus of work is completing a detailed design of _Ukpik-1_ ahead of the pre-CDR in Fall 2020 and the CDR in Winter 2021.
+The _Ukpik-1_ CubeSat Project is currently in its **Detailed Design Phase**. The current focus of work is completing a detailed design of _Ukpik-1_ ahead of the pre-CDR scheduled for **1-4pm on 19 October 2020**,  and the CDR in Winter 2021.
 
 ***
 # Project Members
