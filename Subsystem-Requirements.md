@@ -232,7 +232,7 @@
   </tr>
   <tr>
     <td>OBC-05</td>
-    <td>The on board computer shall have enough flash memory to store and run the flight software.</td>
+    <td>The on board computer shall have at least 2MB of flash memory to load and run the flight software and the bootloader.</td>
     <td></td>
     <td>By design, by inspection, by review</td>
   </tr>
@@ -257,6 +257,12 @@
   <tr>
     <td>OBC-09</td>
     <td>The flight software shall handle concurrent outputs to all other subsystems</td>
+    <td></td>
+    <td>By design, by inspection, by review</td>
+  </tr>
+<tr>
+    <td>OBC-xx</td>
+    <td>The flight software shall have a Watchdog Timer to detect faults and allow for system recovery</td>
     <td></td>
     <td>By design, by inspection, by review</td>
   </tr>
