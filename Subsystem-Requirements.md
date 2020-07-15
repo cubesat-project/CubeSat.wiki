@@ -237,73 +237,73 @@
     <td>By design, by inspection, by review</td>
   </tr>
   <tr>
-    <td>OBC-05</td>
-    <td>The on board computer shall have enough data storage capacity to store one image to be downlinked and housekeeping data for up to [x] days of operations.</td>
+    <td>OBC-06</td>
+    <td>The on board computer shall have enough data storage capacity to store at least one image to be downlinked and housekeeping data for up to [x] days of operations.</td>
     <td></td>
     <td>By design, by inspection, by review</td>
   </
   <tr>
-    <td>OBC-06</td>
+    <td>OBC-07</td>
     <td>The on board computer shall be able to update its flight software</td>
     <td></td>
     <td>By design, by inspection, by review</td>
   </tr>
   <tr>
-    <td>OBC-07</td>
+    <td>OBC-08</td>
     <td>The flight software shall handle concurrent inputs from all other subsystems</td>
     <td></td>
     <td>By design, by inspection, by review</td>
   </tr>
   <tr>
-    <td>OBC-08</td>
+    <td>OBC-09</td>
     <td>The flight software shall handle concurrent outputs to all other subsystems</td>
     <td></td>
     <td>By design, by inspection, by review</td>
   </tr>
   <tr>
-    <td>OBC-09</td>
+    <td>OBC-10</td>
     <td>Bootloader must be able to load the appropriate program image into the program memory</td>
     <td></td>
     <td>By design, by inspection, by review</td>
   </tr>
   <tr>
-    <td>OBC-10</td>
+    <td>OBC-11</td>
     <td>Bootloader must be able to check integrity of program memory as well as RAM</td>
     <td></td>
     <td>By design, by inspection, by review</td>
   </tr>
   <tr>
-    <td>OBC-11</td>
+    <td>OBC-12</td>
     <td>Bootloader must be able to recover from software faults</td>
     <td></td>
     <td>By design, by inspection, by review</td>
   </tr>
   <tr>
-    <td>OBC-12</td>
+    <td>OBC-13</td>
     <td>Bootloader must be able to communicate with the ground station to receive updated program image packets</td>
     <td></td>
     <td>By design, by inspection, by review</td>
   </tr>
   <tr>
-    <td>OBC-13</td>
+    <td>OBC-14</td>
     <td>Bootloader must be able to assess the integrity of each packet before writing them into the flash memory</td>
     <td></td>
     <td>By design, by inspection, by review</td>
   </tr>
   <tr>
-    <td>OBC-14</td>
+    <td>OBC-15</td>
     <td>Bootloader must be able to assess the integrity of the whole program image</td>
     <td></td>
     <td>By design, by inspection, by review</td>
   </tr>
   <tr>
-    <td>OBC-15</td>
+    <td>OBC-16</td>
     <td>Bootloader must be able to write the program image into the program memory</td>
     <td></td>
     <td>By design, by inspection, by review</td>
   </tr>
   <tr>
-    <td>OBC-16</td>
+    <td>OBC-17</td>
     <td>Bootloader must be able to jump into the program memory to begin operations</td>
     <td></td>
     <td>By design, by inspection, by review</td>
