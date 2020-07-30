@@ -1,4 +1,4 @@
-The _Ukpik-1_ CubeSat Project is currently in its **Detailed Design Phase**. The current focus of work is completing a detailed design of _Ukpik-1_ ahead of the pre-CDR video conference scheduled for **1-4pm on 19 October 2020**,  and the pre-CDR is tentatively scheduled for 7-9 March 2021 at York University, which will be confirmed when the state of the world is known.
+The _Ukpik-1_ CubeSat Project is currently in its Phase C1 **Detailed Design Phase**. The current focus of work is completing a detailed design of _Ukpik-1_ ahead of the pre-CDR video conference scheduled for **1-4pm on 19 October 2020**,  and the CDR is tentatively scheduled for 7-9 March 2021 at York University, which will be confirmed when the state of the world is known.
 
 ***
 # Project Members
