@@ -30,7 +30,7 @@ The _Ukpik-1_ CubeSat Project is currently in its Phase C1 **Detailed Design Pha
 * Electronics: Milpreet
 
 ## Ground-Segment Team
-* Orbit Analysis: Alyssa and Nadia
+* Orbit Analysis: Alyssa, Nadia, and Xiyuan
 * Mission Control Software development: Abdullah
 * Ground Station development: 
 
