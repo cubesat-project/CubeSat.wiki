@@ -28,7 +28,6 @@ The ADCS will provide accuracy and stability to the spacecraft to ensure mission
 * Default measurement range of ±75º/s 
 * Part Number: 400046-0300
 * https://www.siliconsensing.com/media/1158/crm100-00-0100-132_rev_10.pdf
-* http://www.radiant.su/files/images/Silicon%20Sensing/crm_100_200.pdf
 
 ### Magnetorquer 
 * Manufactured in house with parameters: 
