@@ -8,16 +8,16 @@
 
 | Subsystem | Mass (g) | Margin (%) | Mass w/ Margin (g) |
 | ------------- |-------------:| -----:| -----:|
-| NISA Cameras | 300 | 10 | 330 |
+| NISA Cameras | 270 | 10 | 297 |
 | Engraving | 150 | 20 | 180 |
-| OBC      | 58 | 10 | 64 |
-| COMMS    | 178|   ~12 | 200 |
-| MECH - Structure | 1064 | ~17 | 1246 |
+| OBC      | 130 | 10 | 134 |
+| COMMS    | 172|   ~12 | 194 |
+| MECH - Structure | 1075 | ~17 | 1260 |
 | MECH - Thermal | 50 | 20 | 60 |
 | MECH - Deploy | 25 | 20 | 30 |
 | ELEC - EPS w/ Battery | 292 | 10 | 321 |
-| ELEC - Solar Panels | 268| ~14 | 309 |
-| ELEC - Custom Boards| 352| ~17 | 409 |
-| ADCS | 110 | ~20 | 131.5 |
-| **TOTAL** | **2847** | **~15** | **3278** | 
+| ELEC - Solar Panels | 288| ~14 | 334 |
+| ELEC - Custom Boards| 471| ~17 | 554 |
+| ADCS | 110 | ~20 | 132 |
+| **TOTAL** | **2025** | **~15** | **3506** | 
 
