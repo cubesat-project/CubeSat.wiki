@@ -6,55 +6,55 @@
 Subsystem | Component | Power [mW] | Time [h] | Energy [mWh] 
 -----|------|-----|-----|-----
 COMMS | Transceiver | 82.5 | 0.85 | 70 |
-C&DH | OB  | 700 | 0.85 | 594 |
-ADCS | Magnetorquer x3 | 600 | 0.85 | 509 |
+C&DH | OB  | 460 | 0.85 | 391 |
+ADCS | Magnetorquer x3 | 600 | 0.85 | 510 |
 ADCS | Gyroscope x3 | 12 | 0.85 | 10 |
 Payload | Camera x2  | 3000 | 0.00 | 0 |
 Power | EPS | 75 | 0.85 | 64 |
-Power | Solar Panels (Production) | 5631 | 0.85 | 4786.35 |
-| | | |**Consumed** | 1247
-| | | |**Produced** | 3350
+Power | Solar Panels (Production) | 2300 | 0.85 | 1955 |
+| | | |**Consumed** | 1045.08
+| | | |**Produced** | 1564
 
 * Transmitting
 
 Subsystem | Component | Power [mW] | Time [h] | Energy [mWh] 
 -----|------|-----|-----|-----
-COMMS | Transceiver | 1362 | 0.15 | 172.5 |
-C&DH | OB  | 700 | 0.15 | 105 |
+COMMS | Transceiver | 1340 | 0.15 | 172.5 |
+C&DH | OB  | 460 | 0.15 | 69 |
 ADCS | Magnetorquer x3 | 600 | 0.15 | 90 |
 ADCS | Gyroscope x3 | 12 | 0.15 | 1.8 |
 Payload | Camera x2  | 3000 | 0.00 | 0 |
 Power | EPS | 75 | 0.15 | 11 |
-Power | Solar Panels (Production) | 5631 | 0.15 | 591.3 |
-| | | |**Consumed** | 380
-| | | |**Produced** | 413
+Power | Solar Panels (Production) | 2300 | 0.15 | 345 |
+| | | |**Consumed** | 344.55
+| | | |**Produced** | 276
 
 * Imaging
 
 Subsystem | Component | Power [mW] | Time [h] | Energy [mWh] 
 -----|------|-----|-----|-----
 COMMS | Transceiver | 82.5 | 0.001 | 0.0825 |
-C&DH | OB  | 700 | 0.001 | 0.7 |
+C&DH | OB  | 460 | 0.001 | 0.46 |
 ADCS | Magnetorquer x3 | 600 | 0.001 | 0.6 |
 ADCS | Gyroscope x3 | 12 | 0.001 | 0.012 |
 Payload | Camera x2  | 3000 | 0.001 | 3 |
 Power | EPS | 75 | 0.001 | 0.075 |
 Power | Solar Panels (Production) | 5631 | 0.001 | 5.631 |
-| | | |**Consumed** | 4.47
-| | | |**Produced** | 3.94
+| | | |**Consumed** | 4.23
+| | | |**Produced** | 1.84
 
 * Eclipse
 
 Subsystem | Component | Power [mW] | Time [h] | Energy [mWh] 
 -----|------|-----|-----|-----
-COMMS | Transceiver | 82.5 | 0.35 | 28.8 |
-C&DH | OB  | 700 | 0.35 | 245 |
-ADCS | Magnetorquer x3 | 600 | 0.35 | 210 |
-ADCS | Gyroscope x3 | 12 | 0.35 | 4.2 |
+COMMS | Transceiver | 82.5 | 0.5 | 41.25 |
+C&DH | OB  | 460 | 0.5 | 230 |
+ADCS | Magnetorquer x3 | 600 | 0.5 | 300 |
+ADCS | Gyroscope x3 | 12 | 0.5 | 6 |
 Payload | Camera x2  | 3000 | 0.00 | 0 |
-Power | EPS | 75 | 0.35 | 26 |
+Power | EPS | 75 | 0.5 | 38 |
 Power | Solar Panels (Production) | 5631 | 0.00 | 0 |
-| | | |**Consumed** | 514
+| | | |**Consumed** | 614.75
 | | | |**Produced** | 0
 
 ***
