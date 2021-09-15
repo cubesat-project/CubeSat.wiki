@@ -17,12 +17,12 @@ The CubeSat does not have strict pointing requirements. Because of this, a passi
 * Quantity: 1
 * Material: NdFeB, Grade N42
 * Plating/Coating: Ni-Cu-Ni (Nickel)
-* Dimensions: 3.175 mm dia. x 38.1 mm length
-* Mass: 2.26 g
-* Selected Magnet: https://www.kjmagnetics.com/proddetail.asp?prod=D2X8
+* Dimensions: 3.175 mm dia. x 50.8 mm length
+* Mass: 3.02 g
+* Selected Magnet: https://www.kjmagnetics.com/proddetail.asp?prod=D2Y0
 
 ### Hysteresis Rods
-* Quantity: 4
+* Quantity: 4 (2 in x-direction, 2 in y-direction)
 * Material: Hy-Mu 80
 * Dimensions: 1 mm dia. x 50 mm length
 * Mass: 0.3435 g
