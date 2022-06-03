@@ -8,7 +8,9 @@
 7. [Assembly](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#assembly)
 8. [Gold Engraving](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#gold-engraving)
 9. [Finite Element Analysis](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#finite-element-analysis)
-10. [CAD Drawings](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#finite-element-analysis)
+10. [CAD Drawings](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#CAD-Drawings)
+11. [Thermal](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#Thermal)
+
 
 ***
 
@@ -281,7 +283,33 @@ UHF | Ultra-High Frequency Transceiver
 ## CAD Drawing 
 ![Redesign CubeSat_TunaCan_correctOrientation](https://user-images.githubusercontent.com/35971793/171923480-866f4a4f-1959-4c64-9268-80edd03b2b8e.jpg)
 
+## Thermal  
+**Background**
 
+The CubeSat uses both passive and active thermal control to keep component temperatures within operational and survival ranges. It also features a set of temperature sensors for telemetry. Passive thermal control involves the use of AZ-93 paint to coat the endplates of the CubeSat, allowing it to both efficiently radiate heat from those faces and reflect solar radiation. The Electrical Power System (EPS) batteries use a set of built-in heaters operated by thermostats to keep them from freezing at low temperatures. Additional temperature sensors are incorporated to the solar panels, which will be exposed to direct sunlight.
 
+**Passive Thermal Control**
 
+The thermo-optical properties of the AZ-93 paint, applied to the endplates of the CubeSat, are provided in the table below.
 
+Property | Value
+-- | --
+Thermal Emissivity | 0.91 +/- 0.02
+Solar Absorptivity | 0.15 +/- 0.02
+
+**Active Thermal Control**
+
+The Endurosat EPS battery is equipped with three heaters, drawing 100, 150, and 200 mA. The heater controller turns on heaters as needed to regulate battery temperature using a temperature hysteresis algorithm.
+
+**Temperature Sensors** 
+
+Temperature sensors are located on all thermally critical components of the CubeSat to provide telemetry.
+
+Component | Quantity | Location
+-- | -- | --
+Solar panels | 4 | On panel backing, one TMP122-EP sensor each.
+OBC | 1 | On CPU.
+UHF | 1 | Inside unit.
+NISA cameras | 6 | Inside cameras, three each.
+EPS | 4 | On battery cells, one each.
+Total | 16 |  
