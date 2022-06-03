@@ -8,6 +8,7 @@
 7. [Assembly](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#assembly)
 8. [Gold Engraving](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#gold-engraving)
 9. [Finite Element Analysis](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#finite-element-analysis)
+10. [CAD Drawings](https://github.com/cubesat-project/Project/wiki/Structures-and-Thermal-(Opportunity)#finite-element-analysis)
 
 ***
 
@@ -185,11 +186,10 @@ The document outlining the constraints can be found [here](http://nanoracks.com/
 **Note:** for all steps use epoxy when inserting bolts to hold bolts in place 
 
 **Steps**
-1. Ensure all components are present
-2. Insert all helicoils. These will be inserted into: 
-    1.  Holes on the rails for mounting solar panels
-    2. Holes on the plated for mounting them to the rails
-3. Glue the square nuts onto the rails 
+1. Bottom Cover Plate
+*  Start the assembly process with the Bottom Cover Plate and placing it face down on a flat surface
+2. Threaded Rods 
+* Screw in the 4 threaded rods all the way into each corner of the Bottom Cover Plate 
     1. These are important because there will be solar panels that are put on at the end, and you will not have access to the inside to tighten the nuts.  
     2. These go on the holes for the solar panels on the side of the rails with the mounting holes for the other plates so that the square nuts can butt up against the mounting plate tabs so they will not spin even if the glue breaks.  
 4. Mount all components to their mounting plates.  
@@ -247,6 +247,10 @@ The document outlining the constraints can be found [here](http://nanoracks.com/
 * The interface with the engraving plate is going to be M3 button head bolts – the length of which will be determined after the height of the engraving is confirmed. Ideally 4 of them, one in each corner.
 
 ## Finite Element Analysis
+* In Progress.
+
+## CAD Drawing 
+![Redesign CubeSat_TunaCan_correctOrientation](https://user-images.githubusercontent.com/35971793/171923480-866f4a4f-1959-4c64-9268-80edd03b2b8e.jpg)
 
 
 
