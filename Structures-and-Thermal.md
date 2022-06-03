@@ -28,64 +28,108 @@
     <th class="tg-5j4b">Verification Strategy</th>
   </tr>
   <tr>
-    <td class="tg-0lax">STR-01</td>
-    <td class="tg-0lax">The structure shall conform to launcher interface specifications</td>
-    <td class="tg-0lax">SY-SS16, SY-SS06</td>
-    <td class="tg-0lax">By design, by inspection, by review</td>
+    <td class="tg-0lax">TH-01</td>
+    <td class="tg-0lax">The CubeSat's components shall be shielded from extreme temperatures</td>
+    <td class="tg-0lax">SY-SS17</td>
+    <td class="tg-0lax">   
+      <li>Extreme temperatures defined as temperatures which induce component failure</li>
+         <li>Success is indicated when components do not reach extreme temperatures in NX thermal simulation results and in thermal chamber testing</li>
+</td>
   </tr>
   <tr>
-    <td class="tg-0lax">STR-02</td>
-    <td class="tg-0lax">The structure shall be 2U form factor</td>
-    <td class="tg-0lax">SY-SS01</td>
-    <td class="tg-0lax">By design, by inspection, by review</td>
+    <td class="tg-0lax">TH-02</td>
+    <td class="tg-0lax">The Cubesat shall have temperature sensors</td>
+    <td class="tg-0lax">SY-SS17</td>
+    <td class="tg-0lax">  
+      <li> Inspect physical location of temperature sensors </li>
+      <li> Success is indicated by connection of temperature sensors to OBC </li> </td>
   </tr>
   <tr>
-    <td class="tg-0lax">STR-03</td>
-    <td class="tg-0lax">The CubeSat shall survive the launch and deployment environment</td>
-    <td class="tg-0lax">SY-SS02, SY-SS16</td>
-    <td class="tg-0lax">By design, by inspection, by review</td>
+    <td class="tg-0lax">TH-03</td>
+    <td class="tg-0lax">Subsystem components shall remain within operating temperatures when operating</td>
+    <td class="tg-0lax">SY-SS17</td>
+    <td class="tg-0lax">  
+     <li> Operating temperatures defined by component specs </li>  
+     <li> Success is indicated when components remain within operating temperatures while operating in NX thermal simulation results and in thermal chamber testing </li> </td>
   </tr>
   <tr>
-    <td class="tg-0lax">STR-04</td>
-    <td class="tg-0lax">The CubeSat shall have remove before flight switches</td>
-    <td class="tg-0lax">SY-SS03</td>
-    <td class="tg-0lax">By design, by inspection, by review</td>
+    <td class="tg-0lax">TH-04</td>
+    <td class="tg-0lax">Subsystem components shall remain within survival temperatures when not operating</td>
+    <td class="tg-0lax">SY-SS17</td>
+    <td class="tg-0lax">  
+     <li> Survival temperatures defined by component specs </li> 
+     <li> Success is indicated when components remain within survival temperatures while not operating in NX thermal simulation results and in thermal chamber testing </li> </td>
   </tr>
   <tr>
-    <td class="tg-0lax">STR-05</td>
-    <td class="tg-0lax">The structure shall house all CubeSat subsystems</td>
-    <td class="tg-0lax">SY-SS01</td>
-    <td class="tg-0lax">By design, by inspection, by review</td>
+    <td class="tg-0lax">TH-05</td>
+    <td class="tg-0lax">CubeSat temperature levels shall be regulated passively</td>
+    <td class="tg-0lax">SY-SS17</td>
+    <td class="tg-0lax"><li> No active thermal regulation techniques will be considered </li> 
+     <li> Success is indicated by completion of thermal management system integrated into CubeSat with only passive components </li></td>
   </tr>
   <tr>
-    <td class="tg-0lax">STR-06</td>
-    <td class="tg-0lax">The structure shall not outgass</td>
-    <td class="tg-0lax">SY-SS07</td>
-    <td class="tg-0lax">By design, by inspection, by review</td>
+    <td class="tg-0lax">TH-06</td>
+    <td class="tg-0lax">The spacecraft thermal control system must use battery heaters to control internal temperatures according to battery specifications</td>
+    <td class="tg-0lax">SY-SS17, MR-PR05</td>
+    <td class="tg-0lax"> 
+     <li> Success is indicated upon incorporation of battery heaters to manage internal temperatures. </li>
+     <li> Success is indicated when battery heaters successfullly manage temperatures in NX thermal simulations and thermal chamber testing</li></td>
   </tr>
   <tr>
-    <td class="tg-0lax">STR-07</td>
-    <td class="tg-0lax">The CubeSat shall have deployment switches</td>
-    <td class="tg-0lax">SY-SS04</td>
-    <td class="tg-0lax">By design, by inspection, by review</td>
+    <td class="tg-0lax">TH-07</td>
+    <td class="tg-0lax">Heaters used for the purpose of meeting performance specifications must be oversized by a minimum of 25%</td>
+    <td class="tg-0lax">SY-SS17, MR-PR05</td>
+    <td class="tg-0lax"><li> Performance spec determined through NX simulation and component operating/survival temperatures </li>
+     <li> Success indicated by integrating of 25% oversized heaters into CubeSat stack </li></td>
   </tr>
   <tr>
-    <td class="tg-0lax">STR-08</td>
-    <td class="tg-0lax">The structure shall meet Nanoracks dimension requirements</td>
-    <td class="tg-0lax">SY-SS02</td>
-    <td class="tg-0lax">By design, by inspection, by review</td>
+    <td class="tg-0lax">TH-08</td>
+    <td class="tg-0lax">Sufficient telemetry and housekeeping information must be provided for monitoring of thermal status</td>
+    <td class="tg-0lax">SY-SS09</td>
+    <td class="tg-0lax"><li>Connect thermistors, boot up OBC, check for thermal data </li>
+     <li> Success is indicated when OBC receives thermal data </li> </td>
   </tr>
   <tr>
-    <td class="tg-0lax">STR-09</td>
-    <td class="tg-0lax">The CubeSat shall be constructed from 6060 Aluminum </td>
-    <td class="tg-0lax">SY-SS21</td>
-    <td class="tg-0lax">By design, by inspection, by review</td>
+    <td class="tg-0lax">TH-09</td>
+    <td class="tg-0lax">The CubeSat must be capable of withstanding the temperature extremes outlined in Table 4.5.1.1 (TBC) defined in [AD6] </td>
+    <td class="tg-0lax">SY-SS17</td>
+    <td class="tg-0lax"><li>Extreme temperatures defined as temperatures which induce component failure </li>
+     <li> Success is indicated when components do not reach extreme temperatures in NX thermal simulation results and in thermal chamber testing </li></td>
   </tr>
   <tr>
-    <td class="tg-0lax">STR-10</td>
-    <td class="tg-0lax">The CubeSat shall adhere to integration and testing guidelines</td>
-    <td class="tg-0lax">SY-SS14, SY-SS15</td>
-    <td class="tg-0lax">By design, by inspection, by review</td>
+    <td class="tg-0lax">TH-10</td>
+    <td class="tg-0lax">Thermal simulations must be performed using Siemens NX</td>
+    <td class="tg-0lax">MR-PR05</td>
+    <td class="tg-0lax">
+     <li>Success is indicated when NX thermal test results are used to implement thermal management</li>
+</td>
+  </tr>
+
+  <tr>
+    <td class="tg-0lax">TH-11</td>
+    <td class="tg-0lax">Removable covers must normally be removed for thermal vacuum testing</td>
+    <td class="tg-0lax">SY-SS65, SY-SS66</td>
+    <td class="tg-0lax">   
+      <li>Removable covers will be inspected to be removable</li>
+      <li>Success is indicated when they are removed</li>
+</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">TH-12</td>
+    <td class="tg-0lax">TThe Ukpik-1 satellite must pass the Thermal Cycling Tests as per Table 4.5.2.1 (TBC) defined in [AD6]</td>
+    <td class="tg-0lax">SY-SS65, SY-SS66</td>
+    <td class="tg-0lax">   
+      <li>NX simulations will be used to simulate the orbital environment as closely as possible to the thermal cycling tests defined in Table 4.5.2.1. NX results will then source our thermal design. Success is indicated when NX simulations show passing these test is very likely, and ultimately determined once the CubeSat passes the thermal cycling tests.</li>
+</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">TH-13</td>
+    <td class="tg-0lax">The CubeSat must be capable of withstanding the expected thermal environments for all mission phases, which are enveloped by the on-orbit, EVR phase prior to deployment. The expected thermal environments for all phases of the mission leading up to deployment are below in Table 4-3.6-1.</td>
+    <td class="tg-0lax">SY-SS17</td>
+    <td class="tg-0lax">   
+      <li> NX Thermal simulations and thermal chambers to test thermal susbsystem design and sizing</li>
+      <li> Success is indicated when CubeSat withstands expected thermal environements in NX thermal simulation results and in thermal chamber testing </li>
+</td>
   </tr>
 </table>
 
