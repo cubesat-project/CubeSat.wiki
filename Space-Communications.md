@@ -368,11 +368,11 @@ Nominal Antenna Deployment State:
 * Angle = 45 degrees
 
 ### Radiation Pattern 3D Simulation
-![Antenna Deployed](https://github.com/cubesat-project/CubeSat/blob/master/Space%20Segment/COMM/COMM%20--%20NickSummer2019/CubeSat/AnsysSetup.png)
+![Antenna Deployed](https://github.com/cubesat-project/CubeSat/blob/5ab15e470560d12cee8d3e635b73f6cd79e15fbb/Ground%20Segment/COMMS%20--%20GS%202022/Antenna%20Simulations/AnsysCubeSatFrame.png)
 
-![Rad 1](https://github.com/cubesat-project/CubeSat/blob/master/Space%20Segment/COMM/COMM%20--%20NickSummer2019/CubeSat/RadPattern1.png)
+![Rad 1](https://github.com/cubesat-project/CubeSat/blob/5ab15e470560d12cee8d3e635b73f6cd79e15fbb/Ground%20Segment/COMMS%20--%20GS%202022/Antenna%20Simulations/AnsysTotalGain.png)
 
-![Rad 2](https://github.com/cubesat-project/CubeSat/blob/master/Space%20Segment/COMM/COMM%20--%20NickSummer2019/CubeSat/RadPattern2.png)
+![Rad 2](https://github.com/cubesat-project/CubeSat/blob/5ab15e470560d12cee8d3e635b73f6cd79e15fbb/Ground%20Segment/COMMS%20--%20GS%202022/Antenna%20Simulations/AnsysTotalGain_withFrame.png)
 
 ### Other Information
 [Link to Antenna ](https://gomspace.com/shop/subsystems/communication-systems/nanocom-ant430.aspx)
