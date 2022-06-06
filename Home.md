@@ -14,11 +14,12 @@ The _Ukpik-1_ CubeSat Project is currently in its Phase C1 **Detailed Design Pha
 * NAC Partner: Jason Carpenter
 
 ## Systems Engineering
-* Nick Mitchell (Electronics and Communications)
-* Bryan Southwell (Thermal and Power)
-* Alexis Pascual (Computing)
-* Lauren Flanagan (ADCS and Structures)
-* Chimira Andres (Ground Segment)
+* Mackenzie Essington, Delaney Stevens (Electronics and Communications)
+* Jin Sia (Thermal and Power)
+* Wen Bo, Nicole Martensson (Structural)
+* Alexis Pascual (OBC)
+* Hira Nadeem (ADCS)
+* Stephen Amey (Custom Boards)
 
 ## Space-Segment Teams
 * Systems and Interface Control: Jill
