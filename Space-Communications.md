@@ -3,7 +3,7 @@ The goal of the CubeSat project is for Western Engineering students to gain expe
 
 # Link Budget
 ## Document Link 
-[Link Budget](https://github.com/cubesat-project/CubeSat/blob/master/Ground%20Segment/COMMS%20--%20GS%202019/Link%20Budget/UHF-LinkBudget-Western.xlsx)
+[Link Budget](https://github.com/cubesat-project/CubeSat/blob/5ab15e470560d12cee8d3e635b73f6cd79e15fbb/Ground%20Segment/COMMS%20--%20GS%202022/Link%20Budget/UHF-LinkBudget-Western%20(1).xlsx)
 
 Work on the Link Budget is regularly updated on a different platform, however the most up-to-date version (06-06-2022) is linked. 
 
