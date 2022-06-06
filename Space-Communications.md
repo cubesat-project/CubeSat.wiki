@@ -5,7 +5,7 @@ The goal of the CubeSat project is for Western Engineering students to gain expe
 ## Document Link 
 [Link Budget](https://github.com/cubesat-project/CubeSat/blob/master/Ground%20Segment/COMMS%20--%20GS%202019/Link%20Budget/UHF-LinkBudget-Western.xlsx)
 
-Work on the Link Budget is currently being maintained in the Grounstation Segment in 2019/220.
+Work on the Link Budget is regularly updated on a different platform, however the most up-to-date version (06-06-2022) is linked. 
 
 ## Power Management
 ### Uplink Budget
@@ -38,7 +38,7 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
   </tr>
   <tr>
     <td>Effective isotropic radiated power (EIRP)</td>
-    <td>12.90</td>
+    <td>12.52</td>
     <td>dBW</td>
   </tr>
   <tr>
@@ -56,7 +56,7 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
   </tr>
   <tr>
     <td>Isotropic signal level at satellite</td>
-    <td>-140.49</td>
+    <td>-140.87</td>
     <td>dBW</td>
   </tr>
   <tr>
@@ -84,7 +84,7 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
   </tr>
   <tr>
     <td>Signal-to-Noise Power Ratio at G.S. Rcvr:</td>
-    <td>19.71</td>
+    <td>19.33</td>
     <td>dB</td>
   </tr>
   <tr>
@@ -94,7 +94,7 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
   </tr>
   <tr>
     <td>System Link Margin</td>
-    <td>5.81</td>
+    <td>5.43</td>
     <td>dB</td>
   </tr>
   <tr>
@@ -127,7 +127,7 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
   </tr>
   <tr>
     <td>System link margin</td>
-    <td>10.17</td>
+    <td>9.79</td>
     <td>dB</td>
   </tr>
   <tr>
@@ -170,7 +170,7 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
   </tr>
   <tr>
     <td>Effective isotropic radiated power (EIRP)</td>
-    <td>1.11</td>
+    <td>1.05</td>
     <td>dBW</td>
   </tr>
   <tr>
@@ -193,7 +193,7 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
   </tr>
   <tr>
     <td>Isotropic signal level at GS</td>
-    <td>-152.28</td>
+    <td>-152.34</td>
     <td>dBW</td>
   </tr>
   <tr>
@@ -216,7 +216,7 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
   </tr>
   <tr>
     <td>Actual signal-to-noise ratio</td>
-    <td>16.74</td>
+    <td>16.68</td>
     <td>dB</td>
   </tr>
   <tr>
@@ -226,7 +226,7 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
   </tr>
   <tr>
     <td>System link margin</td>
-    <td>3.59</td>
+    <td>3.53</td>
     <td>dB</td>
   </tr>
   <tr>
@@ -259,7 +259,7 @@ Work on the Link Budget is currently being maintained in the Grounstation Segmen
   </tr>
   <tr>
     <td>System link margin</td>
-    <td>8.72</td>
+    <td>8.67/td>
     <td>dB</td>
   </tr>
   <tr>
@@ -308,7 +308,7 @@ n = 97 for Endurosat Transceiver
 ### Specs:
 * Frequency range = 435MHz +- 5MHz
 * LHCP Forwards, RHCP Backwards
-* Peak Gain from Datasheet = 1.6 dBi 
+* Peak Gain = 1.6 dBi 
 * Input Impedance = 50 ohms
 * Weight = 30 g
 
@@ -379,12 +379,14 @@ Nominal Antenna Deployment State:
 
 ## Transceiver
 ### Specs
+* Frequency Range: 430 - 440 MHz
 * GMSK and FSK modulation 
+* Noise Figure: 1.5dB
 * Data Rate capabilities: 1.2kbps - 19.2 kbps 
 * Half Duplex
-* Frequency Range: 430 - 440 MHz
 * Output Power: 1W 
-* Noise Figure: 1.5dB 
+* Weight = 90g
+ 
 
 ### GMSK Bit Error Rate Vs. SNR Graph
 ![BER vs SNR](https://github.com/cubesat-project/CubeSat/blob/master/Space%20Segment/COMM/COMM%20--%20NickSummer2019/GraphRecognition/BERvsSNR_GMSK.PNG)
