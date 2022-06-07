@@ -1,4 +1,5 @@
-1. 1. Information on the Electrical Power System for Opportunity
+The Electrical and Power System is responsible for generating, regulating, and distributing the power throughout the CubeSat bus. The chosen component for the EPS module is the [EnduroSat EPS 1 Plus](https://www.endurosat.com/cubesat-store/cubesat-power-modules/eps-power-module-i-plus/)
+
 # Budget
 
 * Nominal
