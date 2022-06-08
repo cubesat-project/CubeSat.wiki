@@ -61,13 +61,13 @@ Contains the following sensor information:
 ### OBC (Onboard Computing) Update I-Frame
 * Information frame transmitting from ground station up to satellite to update or patch onboard computer flight software
 
-End Transmission S-Frame:
+### End Transmission S-Frame:
 There will be 2 types of end transmission S-Frames: 
 1.	Supervisory frame used to transmit to the Satellite to end transmission at the end of the current command. 
 2.	Supervisory frame used to transmit to the Satellite to end transmission at the end of a transmission period. This happens when the satellite is no longer in communication range of the groundstation. 
-Downlink Image Command:
-Diagram:
- 
+## Downlink Image Command:
+### Diagram:
+ FILL IMAGE
 Description:
 1.	1x Start I-Frame transmitted from ground station to begin a communication sequence with an image transmission command (other functionalities work in similar manor)
 2.	7x   Camera downlink image I-Frames w from satellite to collect payload camera data.  
