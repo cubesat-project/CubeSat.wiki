@@ -65,9 +65,11 @@ Contains the following sensor information:
 There will be 2 types of end transmission S-Frames: 
 1.	Supervisory frame used to transmit to the Satellite to end transmission at the end of the current command. 
 2.	Supervisory frame used to transmit to the Satellite to end transmission at the end of a transmission period. This happens when the satellite is no longer in communication range of the groundstation. 
+
+
 ## Downlink Image Command:
 ### Diagram:
- FILL IMAGE
+![Downlink_Image](https://user-images.githubusercontent.com/74801436/172659314-aed636e8-f373-4ac7-8dbb-2fb5147f1036.png)
 ### Description:
 1.	1x Start I-Frame transmitted from ground station to begin a communication sequence with an image transmission command (other functionalities work in similar manor)
 2.	7x   Camera downlink image I-Frames w from satellite to collect payload camera data.  
@@ -77,7 +79,7 @@ There will be 2 types of end transmission S-Frames:
 
 ## OBC Update Command:
 ### Diagram: 
- Fill
+![OBC_Update](https://user-images.githubusercontent.com/74801436/172659613-dead4df1-28ad-474f-a6c3-7edeeb1dfbe7.png)
 ### Description:
 
 1.	1x Start I-Frame transmitted from ground station to begin a communication sequence with OBC patch command
@@ -88,7 +90,7 @@ There will be 2 types of end transmission S-Frames:
  
 ## Image Acquisition Command: 
 ### Diagram: 
- FILL 
+![Acquire_Image](https://user-images.githubusercontent.com/74801436/172659722-5d3a4bd1-13ff-4d53-8ba0-8a18db26b97f.png)
 ### Description:
 
 1.	1x Start I-Frame transmitted from ground station to begin a communication sequence with Acquire Image command
@@ -99,7 +101,8 @@ There will be 2 types of end transmission S-Frames:
  
 ## Telemetry and Housekeeping Data Command:
 ### Diagram:
- 
+![Telemetry_Housekeeping](https://user-images.githubusercontent.com/74801436/172659766-c88e670d-bb8f-4b86-bac4-e2c2067e6f5f.png)
+
 ### Description:
 1.	1x Start I-Frame transmitted from ground station to begin a communication sequence with a telemetry and tracking transmission command (other functionalities work in similar manor)
 2.	7x   TT&C I-Frames transmitted from satellite to collect housekeeping data.  
@@ -110,13 +113,16 @@ There will be 2 types of end transmission S-Frames:
 ## Stop Communication Command:
 ### Diagram: 
  
+![Stop_Comms](https://user-images.githubusercontent.com/74801436/172659835-5a0fa154-f925-4d1c-803c-a70230373c6e.png)
+
 ### Description:
 
 1.	1x Start I-Frame transmitted from ground station to send Stop Communication command. 
 This will prevent the transmission of any RF signals from the Ukpik-1 satellite until a restart command is received. The satellite will still be able to listen to signals via the receiver. 
 ## Restart Transmission Command: 
 ### Diagram: 
- FILL
+![Ax25_RestartTransmissionCommand drawio](https://user-images.githubusercontent.com/74801436/172659884-8142ffb4-1b6b-44bf-8755-69429dca2169.png)
+
 ### Description:
 1.	1x start I-Frame transmitted from ground station to send the restart transmission communication command.
 2.	1x acknowledge frame from the Ukpik-1 satellite (since it is now able to transmit again).
