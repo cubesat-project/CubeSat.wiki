@@ -1,7 +1,7 @@
 ### [Introduction](https://github.com/cubesat-project/CubeSat/wiki)
 * [Current Status](https://github.com/cubesat-project/CubeSat/wiki/A-Quick-Status-Report)
 * [History](https://github.com/cubesat-project/CubeSat/wiki/The-Ongoing-History-of-Ukpik-1-CubeSat-Project)
-* [Onboaring](https://github.com/cubesat-project/CubeSat/wiki/Onboarding)
+* [Onboarding](https://github.com/cubesat-project/CubeSat/wiki/Onboarding)
 
 ### [Mission Overview](https://github.com/cubesat-project/CubeSat/wiki/Top-Level-Mission-Parameters)
 * [Mission Requirements](https://github.com/cubesat-project/CubeSat/wiki/Mission-Requirements)
