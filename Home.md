@@ -26,5 +26,6 @@ The _Ukpik-1_ CubeSat Project is currently in its Phase C1 **Detailed Design Pha
 * Solai (Santosh) Solaiyappan
 * Delaney Stevens
 * Nicole Martensson
+* Sara Mohamed
 * Sina Driss
 
