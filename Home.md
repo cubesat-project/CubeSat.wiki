@@ -1,4 +1,4 @@
-The _Ukpik-1_ CubeSat Project is currently in its Phase C1 **Detailed Design Phase**. The current focus of work is completing a detailed design of _Ukpik-1_ ahead of the pre-CDR video conference scheduled for **1-4pm on 19 October 2020**,  and the CDR is tentatively scheduled for 7-9 March 2021 at York University, which will be confirmed when the state of the world is known.
+The _Ukpik-1_ CubeSat Project is scheduled to launch in January 2023 and begin operations in April 2023. The primary objective of this project is to educate and train CubeSat team members in CubeSat design and operation, including amateur radio. Members of the public who are not on the team are also invited to participate in this educational opportunity. This project's ground station will be made available for others to use in order to learn about and practice amateur radio operations.
 
 ***
 # Project Members
