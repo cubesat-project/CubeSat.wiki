@@ -11,39 +11,20 @@ The _Ukpik-1_ CubeSat Project is currently in its Phase C1 **Detailed Design Pha
 * Co-Investigator: Dr. Tornabene
 * Co-Investigator: Dr. Bourassa
 * Co-Investigator: Dr. Patel
-* NAC Partner: Jason Carpenter
+* Nunavut Arctic College Partner: Jason Carpenter
 
-## Systems Engineering
-* Mackenzie Essington, Delaney Stevens (Electronics and Communications)
+## System Leads
 * Jin Sia (Thermal and Power)
-* Wen Bo, Nicole Martensson (Structural)
-* Alexis Pascual (OBC)
+* Wen Bo (Structural)
+* Mackenzie Essington (Electronics and Communications)
+* Ruthy Sarah Brito, Alexis Pascual (OBC)
 * Hira Nadeem (ADCS)
 * Stephen Amey (Custom Boards)
+* Nima Abbaszadeh, Steffen Shaigec (Science and Payload)
 
-## Space-Segment Teams
-* Systems and Interface Control: Jill
-* Systems-level AIT Planning: Jill
-* Structural Design: Michael
-* Communications: Handong
-* Power System Modeling: Ashwin
-* Onboard Computer and Flight Software: Ruthy and Stephen
-* Electronics: Milpreet
+## Team Members
+* Solai (Santosh) Solaiyappan
+* Delaney Stevens
+* Nicole Martensson
+* Sina Driss
 
-## Ground-Segment Team
-* Orbit Analysis: Alyssa, Nadia, and Xiyuan
-* Mission Control Software development: Abdullah
-* Ground Station development: 
-
-## Assembly, Integration, and Testing
-* Software Test Planning:
-* Hardware Test Planning:
-
-*** 
-# Documentation Format
-[Title]_WAC_Rev[Num].file
-
-ex: MassBudget_WAC_Rev3.xlsx 
-
-* WAC = Western nunavut Arctic college CubeSat project
-* Rev = revision 
