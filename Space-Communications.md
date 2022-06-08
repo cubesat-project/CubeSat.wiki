@@ -272,37 +272,6 @@ Work on the Link Budget is regularly updated on a different platform, however th
   </tr>
 </table>
 
-# Communication Protocol 
-## AX.25 
-* Modulo 8
-* 7 frames of information before an acknowledge is required 
-* Information per packet: 776 bits (84.35%) 
-* Overhead: 144 bits (15.65%) 
-* Network Protocol --> not implemented 
-
-## Frame Structure
-![Packet Structure](https://d3jh33bzyw1wep.cloudfront.net/s3/W1siZiIsIjIwMTkvMDEvMjQvMTUvMTAvMTQvODgzL2NvZGUxLlBORyJdXQ)
-
-n = 97 for Endurosat Transceiver
-
-## Health Monitoring Data
-* OBC time 
-* GPS coordinates 
-* Sun Sensor Voltage + Currents 
-* Battery voltages 
-* Temperature Sensors 
-* Solar Panel voltages 
-* Magnetorquer current/voltage sensor
-* Magnetic compass sensor 
-* More to be defined and added 
-
-## Transmit / Receive Diagrams 
-### Video Aquisition 
-![Video](https://github.com/cubesat-project/CubeSat/blob/master/Space%20Segment/COMM/COMM%20--%20NickSummer2019/Ax25%20Protocol/Ax25_DownlinkStrategy.png)
-
-### Firmware update 
-![Firmware](https://github.com/cubesat-project/CubeSat/blob/master/Space%20Segment/COMM/COMM%20--%20NickSummer2019/Ax25%20Protocol/Ax25_UpdateFirmware.png)
-
 # Equipment
 ## Antenna
 ### Specs:
