@@ -73,7 +73,7 @@ There will be 2 types of end transmission S-Frames:
 ### Description:
 1.	1x Start I-Frame transmitted from ground station to begin a communication sequence with an image transmission command (other functionalities work in similar manor)
 2.	7x   Camera downlink image I-Frames w from satellite to collect payload camera data.  
-3.	1x acknowledge S-Frame transmitted from ground station to acknowledge received info and decide what next action is based on the 4 possible actions provided in [HERE](https://github.com/cubesat-project/CubeSat/wiki/_new#_Acknowledge_S-Frame_(ARQ))
+3.	1x acknowledge S-Frame transmitted from ground station to acknowledge received info and decide what next action is based on the 4 possible actions provided in [HERE](https://github.com/cubesat-project/CubeSat/wiki/Communications-Software#acknowledge-s-frame-arq)
 4.	Continue with steps 2 and 3 until done with command or time to transmit runs out.
 5.	1x End Command Transmission S-Frame that will end the current command sequence. 
 
