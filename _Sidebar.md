@@ -21,6 +21,7 @@
 * [Power System](https://github.com/cubesat-project/CubeSat/wiki/Electrical-Power)
 * [Onboard Computing](https://github.com/cubesat-project/CubeSat/wiki/Onboard-Data-Handling)
 * [Communications](https://github.com/cubesat-project/CubeSat/wiki/Space-Communications)
+* [Software Communications] (https://github.com/cubesat-project/CubeSat/wiki/Communications-Software)
 * [Structures and Thermal](https://github.com/cubesat-project/CubeSat/wiki/Structures-and-Thermal)
 
 ### Ground Segment
