@@ -1,5 +1,6 @@
 # Background Information
-The goal of the CubeSat project is for Western Engineering students to gain experience in the space domain, working alongside the Nunavut Arctic College and the Canadian Space Agency to develop a CubeSat. As part of the communications team, we are developing the communications system for a nanosatellite (CubeSat), located in Earth’s orbit. This communication system will operate in the Ultra High Frequency (UHF) range, which is 300MHz - 3GHz. The main objective of the CubeSat transmitter is to send pictures, 360° immersive video, and health monitoring data to a ground station on Earth. The main objective of the CubeSat receiver is to receive commands from the groundstation. 
+
+The communications team is developing a communications system that will establish and maintain the link between a newly built ground station and the CubeSat in space, with the purpose of raising awareness and excitement for amateur radio. The new ground station will be the first of its kind in London, Ontario, and will enable team members, as well as other Western University students and outreach partners, to study and practice amateur radio outside the classroom. This communication system will operate in the Ultra High Frequency (UHF) range, which is 300MHz - 3GHz. Specifically, we are pursuing the 435-438MHz amateur satellite band.
 
 # Link Budget
 ## Document Link 
