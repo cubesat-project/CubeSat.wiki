@@ -68,16 +68,17 @@ There will be 2 types of end transmission S-Frames:
 ## Downlink Image Command:
 ### Diagram:
  FILL IMAGE
-Description:
+### Description:
 1.	1x Start I-Frame transmitted from ground station to begin a communication sequence with an image transmission command (other functionalities work in similar manor)
 2.	7x   Camera downlink image I-Frames w from satellite to collect payload camera data.  
 3.	1x acknowledge S-Frame transmitted from ground station to acknowledge received info and decide what next action is based on the 4 possible actions provided in [HERE](https://github.com/cubesat-project/CubeSat/wiki/_new#_Acknowledge_S-Frame_(ARQ))
 4.	Continue with steps 2 and 3 until done with command or time to transmit runs out.
 5.	1x End Command Transmission S-Frame that will end the current command sequence. 
-OBC Update Command:
-Diagram: 
- 
-Description:
+
+## OBC Update Command:
+### Diagram: 
+ Fill
+### Description:
 
 1.	1x Start I-Frame transmitted from ground station to begin a communication sequence with OBC patch command
 2.	1x acknowledge S-Frame transmitted from satellite to acknowledge received info and decide what next action is based on the 4 possible actions provided in [HERE](https://github.com/cubesat-project/CubeSat/wiki/_new#_Acknowledge_S-Frame_(ARQ))
@@ -85,10 +86,10 @@ Description:
 4.	Continue with steps 2 and 3 until done with command or time to transmit runs out.
 5.	1x End Command Transmission S-Frame that will end the current command sequence. 
  
-Image Acquisition Command: 
-Diagram: 
- 
-Description:
+## Image Acquisition Command: 
+### Diagram: 
+ FILL 
+### Description:
 
 1.	1x Start I-Frame transmitted from ground station to begin a communication sequence with Acquire Image command
 2.	1x acknowledge S-Frame transmitted from satellite to acknowledge received info and decide what next action is based on the 4 possible actions provided in [HERE](https://github.com/cubesat-project/CubeSat/wiki/_new#_Acknowledge_S-Frame_(ARQ))
@@ -96,140 +97,27 @@ Description:
 4.	1x acknowledge S-Frame transmitted from satellite to acknowledge received info and decide what next action is based on the 4 possible actions provided in [HERE](https://github.com/cubesat-project/CubeSat/wiki/_new#_Acknowledge_S-Frame_(ARQ))
 5.	1x End Command Transmission S-Frame that will end the current command sequence. 
  
-Telemetry and Housekeeping Data Command:
-Diagram:
+## Telemetry and Housekeeping Data Command:
+### Diagram:
  
-Description:
+### Description:
 1.	1x Start I-Frame transmitted from ground station to begin a communication sequence with a telemetry and tracking transmission command (other functionalities work in similar manor)
 2.	7x   TT&C I-Frames transmitted from satellite to collect housekeeping data.  
 3.	1x acknowledge S-Frame transmitted from ground station to acknowledge received info and decide what next action is based on the 4 possible actions provided in [HERE](https://github.com/cubesat-project/CubeSat/wiki/_new#_Acknowledge_S-Frame_(ARQ))
 4.	Continue with steps 2 and 3 until done with command or time to transmit runs out.
 5.	1x End Command Transmission S-Frame that will end the current command sequence. 
  
-Stop Communication Command:
-Diagram: 
+## Stop Communication Command:
+### Diagram: 
  
-Description:
+### Description:
 
 1.	1x Start I-Frame transmitted from ground station to send Stop Communication command. 
 This will prevent the transmission of any RF signals from the Ukpik-1 satellite until a restart command is received. The satellite will still be able to listen to signals via the receiver. 
-Restart Transmission Command: 
-Diagram: 
- 
-Description:
+## Restart Transmission Command: 
+### Diagram: 
+ FILL
+### Description:
 1.	1x start I-Frame transmitted from ground station to send the restart transmission communication command.
 2.	1x acknowledge frame from the Ukpik-1 satellite (since it is now able to transmit again).
 3.	1x end command I frame to terminate this command sequence.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
