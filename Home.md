@@ -1,4 +1,4 @@
-The _Ukpik-1_ CubeSat Project is scheduled to launch in January 2023 and begin operations in April 2023. The primary objective of this project is to educate and train CubeSat team members in CubeSat design and operation, including amateur radio. Members of the public who are not on the team are also invited to participate in this educational opportunity. This project's ground station will be made available for others to use in order to learn about and practice amateur radio operations.
+The _Ukpik-1_ CubeSat Project is scheduled to launch in January 2023 and begin operations in April 2023. The goal of the CubeSat project is for Western Engineering students to gain experience in the space domain, working alongside the Nunavut Arctic College and the Canadian Space Agency to develop a CubeSat. Members of the public who are not on the team are also invited to participate in this educational opportunity. This project's ground station will be made available for others to use in order to learn about and practise amateur radio operations.
 
 ***
 # Project Members
