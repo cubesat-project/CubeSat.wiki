@@ -174,7 +174,7 @@ The document outlining the constraints can be found [here](http://nanoracks.com/
 ***
 
 
-## Structural Design
+## **Structural Design**
 
 
 ## Manufacturing
@@ -184,7 +184,7 @@ The document outlining the constraints can be found [here](http://nanoracks.com/
 | Rails              | Milling                             | The mounting holes for the plates must be in  specific locations and the outer bend radius is  specified by nanoracks. It will be expensive,  but I don’t know how else to achieve the bend  radius of 0.5 mm. Stock material has a larger  bend radius                                                                           |
 | Cover Plates       | Milling                             | They cannot be laser cut due to the different  depths. They should not be hard to mill, just  some what time consuming. This will also  probably be somewhat expensive. - Maybe 3D printing: look into cost and if it is allowed in space. Be sure to consider that  the entire load from the deployer will be on  the rail ends. |
 | Solar Panel Plated | Laser cut                           | *Note: Design is not complete so this may change                                                                                                                                                                                                                                                                                  |
-## Assembly
+## **Assembly**
 **List of Acronyms**
 
 EPS | Electrical Power System
@@ -273,17 +273,17 @@ UHF | Ultra-High Frequency Transceiver
 32. Solar Panels 
 
  
-## Gold Engraving
+## **Gold Engraving**
 * Space allocated for the engraving is 55 mm x 55 mm x 5 mm
 * The interface with the engraving plate is going to be M3 button head bolts – the length of which will be determined after the height of the engraving is confirmed. Ideally 4 of them, one in each corner.
 
-## Finite Element Analysis
+## **Finite Element Analysis**
 * In Progress.
 
 ## CAD Drawing 
 ![Redesign CubeSat_TunaCan_correctOrientation](https://user-images.githubusercontent.com/35971793/171923480-866f4a4f-1959-4c64-9268-80edd03b2b8e.jpg)
 
-## Thermal  
+## **Thermal**  
 **Background**
 
 The CubeSat uses both passive and active thermal control to keep component temperatures within operational and survival ranges. It also features a set of temperature sensors for telemetry. Passive thermal control involves the use of AZ-93 paint to coat the endplates of the CubeSat, allowing it to both efficiently radiate heat from those faces and reflect solar radiation. The Electrical Power System (EPS) batteries use a set of built-in heaters operated by thermostats to keep them from freezing at low temperatures. Additional temperature sensors are incorporated to the solar panels, which will be exposed to direct sunlight.
