@@ -386,8 +386,5 @@ Nominal Antenna Deployment State:
 * Weight = 90g
  
 
-### GMSK Bit Error Rate Vs. SNR Graph
-![BER vs SNR](https://github.com/cubesat-project/CubeSat/blob/master/Space%20Segment/COMM/COMM%20--%20NickSummer2019/GraphRecognition/BERvsSNR_GMSK.PNG)
-
 ### Other
 [Link to Transceiver](https://www.endurosat.com/products/cubesat-uhf-transceiver-type-ii/)
