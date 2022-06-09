@@ -282,7 +282,11 @@ Work on the Link Budget is regularly updated on a different platform, however th
 * Input Impedance = 50 ohms
 * Weight = 30 g
 
-### Antenna Simulation: 
+## Antenna Simulation: 
+### Iteration 1
+
+
+
 <table>
   <tr>
     <th>Monopole Offset (Degrees)</th>
@@ -334,11 +338,35 @@ Work on the Link Budget is regularly updated on a different platform, however th
   </tr>
 </table>
 
+<img src = "https://github.com/cubesat-project/CubeSat/blob/master/Ground%20Segment/COMMS%20--%20GS%202022/Antenna%20Simulations/Iteration%201/Monopole_10deg.png" width = "550" height = "450">
+<br/>
+<img src = "https://github.com/cubesat-project/CubeSat/blob/master/Ground%20Segment/COMMS%20--%20GS%202022/Antenna%20Simulations/Iteration%201/Monopole_45deg.png"  width = "450" height = "350">
+
+<br/>
+
+### Iteration 2
+Refer [here](https://github.com/cubesat-project/CubeSat/blob/master/Ground%20Segment/COMMS%20--%20GS%202022/Antenna%20Simulations/Ansys%20Ukpik-1%20Report.docx) for more information between Iteration 2 vs Iteration 1.
+
+
+
+
 Nominal Antenna Deployment State:
 * Angle = 45 degrees
 
-### Radiation Pattern 3D Simulation
-![Antenna Deployed](https://github.com/cubesat-project/CubeSat/blob/5ab15e470560d12cee8d3e635b73f6cd79e15fbb/Ground%20Segment/COMMS%20--%20GS%202022/Antenna%20Simulations/AnsysCubeSatFrame.png)
+
+<table>
+  <tr>
+    <th>Monopole Offset (Degrees)</th>
+    <th>Maximum Gain (dB)</th>
+  </tr>
+  <tr>
+    <td>45</td>
+    <td>1.2</td>
+</tr>
+<table>
+
+
+![Iteration 2 - frame](https://github.com/cubesat-project/CubeSat/blob/master/Ground%20Segment/COMMS%20--%20GS%202022/Antenna%20Simulations/AnsysCubeSatFrame.png)
 
 ![Rad 1](https://github.com/cubesat-project/CubeSat/blob/5ab15e470560d12cee8d3e635b73f6cd79e15fbb/Ground%20Segment/COMMS%20--%20GS%202022/Antenna%20Simulations/AnsysTotalGain.png)
 
