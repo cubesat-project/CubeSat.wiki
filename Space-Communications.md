@@ -1,6 +1,6 @@
 # Background Information
 
-The communications team is developing a communications system that will establish and maintain the link between a newly built ground station and the CubeSat in space, with the purpose of raising awareness and excitement for amateur radio. The new ground station will be the first of its kind in London, Ontario, and will enable team members, as well as other Western University students and outreach partners, to study and practice amateur radio outside the classroom. This communication system will operate in the Ultra High Frequency (UHF) range, which is 300MHz - 3GHz. Specifically, we are pursuing the 435-438MHz amateur satellite band.
+The communications team is developing a communications system that will establish and maintain the link between a newly built ground station and the CubeSat in space, with the purpose of raising awareness and excitement for amateur radio. The new ground station will enable CubeSat team members, as well as other Western University students and outreach partners, to study and practice amateur radio outside the classroom. This communication system will operate in the Ultra High Frequency (UHF) range, which is 300MHz - 3GHz. Specifically, we are pursuing the 435-438MHz amateur satellite band.
 
 # Link Budget
 ## Document Link 
