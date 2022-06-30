@@ -5,12 +5,9 @@ The _Ukpik-1_ CubeSat Project is scheduled to launch in January 2023 and begin o
 
 ## Project Leadership
 * Principle Investigator: Dr. Sabarinathan
-* Co-Investigator / Project Manager: Dr. Cross
+* Project Manager: Alexis Pascual
 * Co-Investigator: Dr. McIsaac
 * Co-Investigator: Dr. Osinski
-* Co-Investigator: Dr. Tornabene
-* Co-Investigator: Dr. Bourassa
-* Co-Investigator: Dr. Patel
 * Nunavut Arctic College Partner: Jason Carpenter
 
 ## System Leads
