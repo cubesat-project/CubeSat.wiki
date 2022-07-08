@@ -372,6 +372,10 @@ Nominal Antenna Deployment State:
 
 ![Rad 2](https://github.com/cubesat-project/CubeSat/blob/5ab15e470560d12cee8d3e635b73f6cd79e15fbb/Ground%20Segment/COMMS%20--%20GS%202022/Antenna%20Simulations/AnsysTotalGain_withFrame.png)
 
+![Azumith Pattern](https://github.com/cubesat-project/CubeSat/blob/master/Ground%20Segment/COMMS%20--%20GS%202022/Antenna%20Simulations/Azumith%20pattern.PNG)
+
+![Elevation Pattern](https://github.com/cubesat-project/CubeSat/blob/master/Ground%20Segment/COMMS%20--%20GS%202022/Antenna%20Simulations/Elevation%20pattern.PNG)
+
 ### Other Information
 [Link to Antenna ](https://gomspace.com/shop/subsystems/communication-systems/nanocom-ant430.aspx)
 
